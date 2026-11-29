@@ -1,0 +1,232 @@
+[
+  {
+    "id": "hp-police-shivajinagar",
+    "name": "Shivajinagar Police Headquarters",
+    "type": "police_station",
+    "lng": 73.8512,
+    "lat": 18.5305,
+    "is24x7": true,
+    "contact": "020-25536263",
+    "address": "FC Road, Shivajinagar"
+  },
+  {
+    "id": "hp-police-deccan",
+    "name": "Deccan Gymkhana Police Station",
+    "type": "police_station",
+    "lng": 73.8428,
+    "lat": 18.5179,
+    "is24x7": true,
+    "contact": "020-25675005",
+    "address": "Prabhat Road, Deccan"
+  },
+  {
+    "id": "hp-police-kothrud",
+    "name": "Kothrud Police Station",
+    "type": "police_station",
+    "lng": 73.8112,
+    "lat": 18.5054,
+    "is24x7": true,
+    "contact": "020-25381833",
+    "address": "Paud Road, Kothrud"
+  },
+  {
+    "id": "hp-police-hinjawadi",
+    "name": "Hinjawadi IT Park Police Station",
+    "type": "police_station",
+    "lng": 73.7441,
+    "lat": 18.5925,
+    "is24x7": true,
+    "contact": "020-22934005",
+    "address": "Phase 1, Hinjawadi"
+  },
+  {
+    "id": "hp-police-chatushrungi",
+    "name": "Chatushrungi Police Station (SPPU/Aundh)",
+    "type": "police_station",
+    "lng": 73.8265,
+    "lat": 18.5398,
+    "is24x7": true,
+    "contact": "020-25654344",
+    "address": "Senapati Bapat Road"
+  },
+  {
+    "id": "hp-police-viman-nagar",
+    "name": "Vimantal Airport Police Chowki",
+    "type": "police_station",
+    "lng": 73.9135,
+    "lat": 18.5678,
+    "is24x7": true,
+    "contact": "020-26630100",
+    "address": "Viman Nagar Main Road"
+  },
+  {
+    "id": "hp-police-hadapsar",
+    "name": "Hadapsar Police Station",
+    "type": "police_station",
+    "lng": 73.9312,
+    "lat": 18.5042,
+    "is24x7": true,
+    "contact": "020-26870033",
+    "address": "Gadital, Hadapsar"
+  },
+  {
+    "id": "hp-police-swargate",
+    "name": "Swargate Police Station",
+    "type": "police_station",
+    "lng": 73.8598,
+    "lat": 18.5005,
+    "is24x7": true,
+    "contact": "020-24440050",
+    "address": "Jedhe Chowk, Swargate"
+  },
+  {
+    "id": "hp-police-koregaon-park",
+    "name": "Koregaon Park Police Chowki",
+    "type": "police_station",
+    "lng": 73.8965,
+    "lat": 18.5385,
+    "is24x7": true,
+    "contact": "020-26122822",
+    "address": "North Main Road, Lane 4"
+  },
+  {
+    "id": "hp-hosp-sassoon",
+    "name": "Sassoon General Govt Hospital (Trauma Hub)",
+    "type": "hospital",
+    "lng": 73.8718,
+    "lat": 18.5255,
+    "is24x7": true,
+    "contact": "020-26128000",
+    "address": "Near Pune Railway Station"
+  },
+  {
+    "id": "hp-hosp-kem",
+    "name": "KEM Hospital Rasta Peth",
+    "type": "hospital",
+    "lng": 73.8682,
+    "lat": 18.5188,
+    "is24x7": true,
+    "contact": "020-66037300",
+    "address": "Rasta Peth, Pune"
+  },
+  {
+    "id": "hp-hosp-ruby-hall",
+    "name": "Ruby Hall Clinic 24x7 Emergency",
+    "type": "hospital",
+    "lng": 73.8782,
+    "lat": 18.5338,
+    "is24x7": true,
+    "contact": "020-66455100",
+    "address": "Sassoon Road"
+  },
+  {
+    "id": "hp-hosp-jehangir",
+    "name": "Jehangir Hospital Emergency Care",
+    "type": "hospital",
+    "lng": 73.8762,
+    "lat": 18.5312,
+    "is24x7": true,
+    "contact": "020-66811000",
+    "address": "Near Pune Station"
+  },
+  {
+    "id": "hp-hosp-sahyadri-deccan",
+    "name": "Sahyadri Super Speciality Hospital",
+    "type": "hospital",
+    "lng": 73.8375,
+    "lat": 18.5132,
+    "is24x7": true,
+    "contact": "020-67213000",
+    "address": "Karve Road, Deccan"
+  },
+  {
+    "id": "hp-hosp-kamla-nehru",
+    "name": "PMC Kamla Nehru Hospital",
+    "type": "hospital",
+    "lng": 73.8615,
+    "lat": 18.5142,
+    "is24x7": true,
+    "contact": "020-24578100",
+    "address": "Mangalwar Peth"
+  },
+  {
+    "id": "hp-pharm-apollo-fc",
+    "name": "Apollo Pharmacy 24x7 FC Road",
+    "type": "pharmacy",
+    "lng": 73.8422,
+    "lat": 18.5238,
+    "is24x7": true,
+    "contact": "020-25531088",
+    "address": "Opposite Fergusson Main Gate"
+  },
+  {
+    "id": "hp-pharm-wellness-kothrud",
+    "name": "Wellness Forever 24x7 Paud Road",
+    "type": "pharmacy",
+    "lng": 73.8152,
+    "lat": 18.5085,
+    "is24x7": true,
+    "contact": "020-25442000",
+    "address": "Near Ideal Colony, Paud Road"
+  },
+  {
+    "id": "hp-pharm-noble-camp",
+    "name": "Noble Medical 24x7 MG Road",
+    "type": "pharmacy",
+    "lng": 73.8795,
+    "lat": 18.5192,
+    "is24x7": true,
+    "contact": "020-26135000",
+    "address": "MG Road, Camp"
+  },
+  {
+    "id": "hp-pharm-medplus-viman",
+    "name": "MedPlus 24x7 Viman Nagar",
+    "type": "pharmacy",
+    "lng": 73.9155,
+    "lat": 18.5632,
+    "is24x7": true,
+    "contact": "020-26634500",
+    "address": "Datta Mandir Chowk, Viman Nagar"
+  },
+  {
+    "id": "hp-pharm-wellness-wakad",
+    "name": "Wellness Forever 24x7 Wakad",
+    "type": "pharmacy",
+    "lng": 73.7668,
+    "lat": 18.5982,
+    "is24x7": true,
+    "contact": "020-27401122",
+    "address": "Dutta Mandir Road, Wakad"
+  },
+  {
+    "id": "hp-metro-civil-court",
+    "name": "Civil Court Metro Interchange Hub",
+    "type": "metro_station",
+    "lng": 73.8572,
+    "lat": 18.5284,
+    "is24x7": false,
+    "contact": "1800-270-5551",
+    "address": "Shivajinagar Interchange"
+  },
+  {
+    "id": "hp-metro-vanaz",
+    "name": "Vanaz Metro Safe Zone",
+    "type": "metro_station",
+    "lng": 73.8039,
+    "lat": 18.5042,
+    "is24x7": false,
+    "contact": "1800-270-5551",
+    "address": "Paud Road, Kothrud"
+  },
+  {
+    "id": "hp-metro-ramwadi",
+    "name": "Ramwadi Metro Safe Zone",
+    "type": "metro_station",
+    "lng": 73.9102,
+    "lat": 18.5558,
+    "is24x7": false,
+    "contact": "1800-270-5551",
+    "address": "Ahmednagar Road"
+  }
+]

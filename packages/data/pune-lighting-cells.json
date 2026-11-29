@@ -1,0 +1,3726 @@
+[
+  {
+    "cellId": "cell-73.7-18.46",
+    "center": [
+      73.7,
+      18.46
+    ],
+    "daytimeLux": 35.0,
+    "lateNightLux": 8.4,
+    "openShopsLive": 2,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.22,
+    "status": "hazardous_low_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.7-18.472",
+    "center": [
+      73.7,
+      18.472
+    ],
+    "daytimeLux": 35.0,
+    "lateNightLux": 8.4,
+    "openShopsLive": 3,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.22,
+    "status": "hazardous_low_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.7-18.484",
+    "center": [
+      73.7,
+      18.484
+    ],
+    "daytimeLux": 35.0,
+    "lateNightLux": 8.4,
+    "openShopsLive": 1,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.22,
+    "status": "hazardous_low_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.7-18.496",
+    "center": [
+      73.7,
+      18.496
+    ],
+    "daytimeLux": 35.0,
+    "lateNightLux": 8.4,
+    "openShopsLive": 2,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.22,
+    "status": "hazardous_low_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.7-18.508",
+    "center": [
+      73.7,
+      18.508
+    ],
+    "daytimeLux": 35.0,
+    "lateNightLux": 8.4,
+    "openShopsLive": 3,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.22,
+    "status": "hazardous_low_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.7-18.52",
+    "center": [
+      73.7,
+      18.52
+    ],
+    "daytimeLux": 62.7,
+    "lateNightLux": 20.0,
+    "openShopsLive": 8,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.56,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.7-18.532",
+    "center": [
+      73.7,
+      18.532
+    ],
+    "daytimeLux": 62.7,
+    "lateNightLux": 20.0,
+    "openShopsLive": 8,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.56,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.7-18.544",
+    "center": [
+      73.7,
+      18.544
+    ],
+    "daytimeLux": 62.5,
+    "lateNightLux": 20.0,
+    "openShopsLive": 8,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.56,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.7-18.556",
+    "center": [
+      73.7,
+      18.556
+    ],
+    "daytimeLux": 62.2,
+    "lateNightLux": 19.8,
+    "openShopsLive": 8,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.56,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.7-18.568",
+    "center": [
+      73.7,
+      18.568
+    ],
+    "daytimeLux": 61.8,
+    "lateNightLux": 19.7,
+    "openShopsLive": 7,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.55,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.7-18.58",
+    "center": [
+      73.7,
+      18.58
+    ],
+    "daytimeLux": 61.3,
+    "lateNightLux": 19.4,
+    "openShopsLive": 7,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.55,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.7-18.592",
+    "center": [
+      73.7,
+      18.592
+    ],
+    "daytimeLux": 60.6,
+    "lateNightLux": 19.2,
+    "openShopsLive": 7,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.54,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.7-18.604",
+    "center": [
+      73.7,
+      18.604
+    ],
+    "daytimeLux": 59.9,
+    "lateNightLux": 18.9,
+    "openShopsLive": 7,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.53,
+    "status": "low_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.7-18.616",
+    "center": [
+      73.7,
+      18.616
+    ],
+    "daytimeLux": 35.0,
+    "lateNightLux": 8.4,
+    "openShopsLive": 2,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.22,
+    "status": "hazardous_low_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.715-18.46",
+    "center": [
+      73.715,
+      18.46
+    ],
+    "daytimeLux": 36.5,
+    "lateNightLux": 9.0,
+    "openShopsLive": 2,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.22,
+    "status": "hazardous_low_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.715-18.472",
+    "center": [
+      73.715,
+      18.472
+    ],
+    "daytimeLux": 36.5,
+    "lateNightLux": 9.0,
+    "openShopsLive": 3,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.22,
+    "status": "hazardous_low_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.715-18.484",
+    "center": [
+      73.715,
+      18.484
+    ],
+    "daytimeLux": 36.5,
+    "lateNightLux": 9.0,
+    "openShopsLive": 1,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.22,
+    "status": "hazardous_low_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.715-18.496",
+    "center": [
+      73.715,
+      18.496
+    ],
+    "daytimeLux": 36.5,
+    "lateNightLux": 9.0,
+    "openShopsLive": 2,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.22,
+    "status": "hazardous_low_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.715-18.508",
+    "center": [
+      73.715,
+      18.508
+    ],
+    "daytimeLux": 36.5,
+    "lateNightLux": 9.0,
+    "openShopsLive": 3,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.22,
+    "status": "hazardous_low_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.715-18.52",
+    "center": [
+      73.715,
+      18.52
+    ],
+    "daytimeLux": 64.8,
+    "lateNightLux": 20.9,
+    "openShopsLive": 8,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.58,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.715-18.532",
+    "center": [
+      73.715,
+      18.532
+    ],
+    "daytimeLux": 64.8,
+    "lateNightLux": 20.9,
+    "openShopsLive": 8,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.58,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.715-18.544",
+    "center": [
+      73.715,
+      18.544
+    ],
+    "daytimeLux": 64.6,
+    "lateNightLux": 20.8,
+    "openShopsLive": 8,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.58,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.715-18.556",
+    "center": [
+      73.715,
+      18.556
+    ],
+    "daytimeLux": 64.3,
+    "lateNightLux": 20.7,
+    "openShopsLive": 8,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.58,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.715-18.568",
+    "center": [
+      73.715,
+      18.568
+    ],
+    "daytimeLux": 63.8,
+    "lateNightLux": 20.5,
+    "openShopsLive": 8,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.57,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.715-18.58",
+    "center": [
+      73.715,
+      18.58
+    ],
+    "daytimeLux": 63.2,
+    "lateNightLux": 20.3,
+    "openShopsLive": 8,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.57,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.715-18.592",
+    "center": [
+      73.715,
+      18.592
+    ],
+    "daytimeLux": 90.5,
+    "lateNightLux": 31.7,
+    "openShopsLive": 25,
+    "openShopsLateNight": 4,
+    "cctvCoverageRatio": 0.81,
+    "status": "good_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.715-18.604",
+    "center": [
+      73.715,
+      18.604
+    ],
+    "daytimeLux": 90.5,
+    "lateNightLux": 31.7,
+    "openShopsLive": 16,
+    "openShopsLateNight": 2,
+    "cctvCoverageRatio": 0.81,
+    "status": "good_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.715-18.616",
+    "center": [
+      73.715,
+      18.616
+    ],
+    "daytimeLux": 36.5,
+    "lateNightLux": 9.0,
+    "openShopsLive": 2,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.22,
+    "status": "hazardous_low_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.73-18.46",
+    "center": [
+      73.73,
+      18.46
+    ],
+    "daytimeLux": 64.5,
+    "lateNightLux": 20.8,
+    "openShopsLive": 8,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.58,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.73-18.472",
+    "center": [
+      73.73,
+      18.472
+    ],
+    "daytimeLux": 65.3,
+    "lateNightLux": 21.1,
+    "openShopsLive": 8,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.59,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.73-18.484",
+    "center": [
+      73.73,
+      18.484
+    ],
+    "daytimeLux": 65.9,
+    "lateNightLux": 21.4,
+    "openShopsLive": 9,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.6,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.73-18.496",
+    "center": [
+      73.73,
+      18.496
+    ],
+    "daytimeLux": 66.4,
+    "lateNightLux": 21.6,
+    "openShopsLive": 9,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.6,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.73-18.508",
+    "center": [
+      73.73,
+      18.508
+    ],
+    "daytimeLux": 66.7,
+    "lateNightLux": 21.7,
+    "openShopsLive": 9,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.61,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.73-18.52",
+    "center": [
+      73.73,
+      18.52
+    ],
+    "daytimeLux": 66.9,
+    "lateNightLux": 21.8,
+    "openShopsLive": 9,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.61,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.73-18.532",
+    "center": [
+      73.73,
+      18.532
+    ],
+    "daytimeLux": 66.9,
+    "lateNightLux": 21.8,
+    "openShopsLive": 9,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.61,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.73-18.544",
+    "center": [
+      73.73,
+      18.544
+    ],
+    "daytimeLux": 66.7,
+    "lateNightLux": 21.7,
+    "openShopsLive": 9,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.61,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.73-18.556",
+    "center": [
+      73.73,
+      18.556
+    ],
+    "daytimeLux": 66.3,
+    "lateNightLux": 21.6,
+    "openShopsLive": 9,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.6,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.73-18.568",
+    "center": [
+      73.73,
+      18.568
+    ],
+    "daytimeLux": 65.8,
+    "lateNightLux": 21.3,
+    "openShopsLive": 9,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.6,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.73-18.58",
+    "center": [
+      73.73,
+      18.58
+    ],
+    "daytimeLux": 65.2,
+    "lateNightLux": 21.1,
+    "openShopsLive": 8,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.59,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.73-18.592",
+    "center": [
+      73.73,
+      18.592
+    ],
+    "daytimeLux": 92.0,
+    "lateNightLux": 32.3,
+    "openShopsLive": 25,
+    "openShopsLateNight": 4,
+    "cctvCoverageRatio": 0.81,
+    "status": "good_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.73-18.604",
+    "center": [
+      73.73,
+      18.604
+    ],
+    "daytimeLux": 92.0,
+    "lateNightLux": 32.3,
+    "openShopsLive": 16,
+    "openShopsLateNight": 2,
+    "cctvCoverageRatio": 0.81,
+    "status": "good_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.73-18.616",
+    "center": [
+      73.73,
+      18.616
+    ],
+    "daytimeLux": 38.0,
+    "lateNightLux": 9.7,
+    "openShopsLive": 2,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.22,
+    "status": "hazardous_low_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.745-18.46",
+    "center": [
+      73.745,
+      18.46
+    ],
+    "daytimeLux": 66.3,
+    "lateNightLux": 21.5,
+    "openShopsLive": 9,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.6,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.745-18.472",
+    "center": [
+      73.745,
+      18.472
+    ],
+    "daytimeLux": 67.2,
+    "lateNightLux": 21.9,
+    "openShopsLive": 9,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.61,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.745-18.484",
+    "center": [
+      73.745,
+      18.484
+    ],
+    "daytimeLux": 67.9,
+    "lateNightLux": 22.2,
+    "openShopsLive": 9,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.62,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.745-18.496",
+    "center": [
+      73.745,
+      18.496
+    ],
+    "daytimeLux": 68.4,
+    "lateNightLux": 22.4,
+    "openShopsLive": 9,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.62,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.745-18.508",
+    "center": [
+      73.745,
+      18.508
+    ],
+    "daytimeLux": 68.8,
+    "lateNightLux": 22.6,
+    "openShopsLive": 9,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.63,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.745-18.52",
+    "center": [
+      73.745,
+      18.52
+    ],
+    "daytimeLux": 69.0,
+    "lateNightLux": 22.7,
+    "openShopsLive": 9,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.63,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.745-18.532",
+    "center": [
+      73.745,
+      18.532
+    ],
+    "daytimeLux": 69.0,
+    "lateNightLux": 22.7,
+    "openShopsLive": 9,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.63,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.745-18.544",
+    "center": [
+      73.745,
+      18.544
+    ],
+    "daytimeLux": 68.7,
+    "lateNightLux": 22.6,
+    "openShopsLive": 9,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.63,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.745-18.556",
+    "center": [
+      73.745,
+      18.556
+    ],
+    "daytimeLux": 68.3,
+    "lateNightLux": 22.4,
+    "openShopsLive": 9,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.62,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.745-18.568",
+    "center": [
+      73.745,
+      18.568
+    ],
+    "daytimeLux": 67.8,
+    "lateNightLux": 22.2,
+    "openShopsLive": 9,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.62,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.745-18.58",
+    "center": [
+      73.745,
+      18.58
+    ],
+    "daytimeLux": 67.0,
+    "lateNightLux": 21.8,
+    "openShopsLive": 9,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.61,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.745-18.592",
+    "center": [
+      73.745,
+      18.592
+    ],
+    "daytimeLux": 93.5,
+    "lateNightLux": 33.0,
+    "openShopsLive": 25,
+    "openShopsLateNight": 4,
+    "cctvCoverageRatio": 0.81,
+    "status": "good_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.745-18.604",
+    "center": [
+      73.745,
+      18.604
+    ],
+    "daytimeLux": 93.5,
+    "lateNightLux": 33.0,
+    "openShopsLive": 16,
+    "openShopsLateNight": 2,
+    "cctvCoverageRatio": 0.81,
+    "status": "good_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.745-18.616",
+    "center": [
+      73.745,
+      18.616
+    ],
+    "daytimeLux": 39.5,
+    "lateNightLux": 10.3,
+    "openShopsLive": 2,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.22,
+    "status": "hazardous_low_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.76-18.46",
+    "center": [
+      73.76,
+      18.46
+    ],
+    "daytimeLux": 68.0,
+    "lateNightLux": 22.3,
+    "openShopsLive": 9,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.62,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.76-18.472",
+    "center": [
+      73.76,
+      18.472
+    ],
+    "daytimeLux": 69.0,
+    "lateNightLux": 22.7,
+    "openShopsLive": 9,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.63,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.76-18.484",
+    "center": [
+      73.76,
+      18.484
+    ],
+    "daytimeLux": 69.8,
+    "lateNightLux": 23.0,
+    "openShopsLive": 10,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.64,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.76-18.496",
+    "center": [
+      73.76,
+      18.496
+    ],
+    "daytimeLux": 70.4,
+    "lateNightLux": 23.3,
+    "openShopsLive": 10,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.65,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.76-18.508",
+    "center": [
+      73.76,
+      18.508
+    ],
+    "daytimeLux": 70.9,
+    "lateNightLux": 23.5,
+    "openShopsLive": 10,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.65,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.76-18.52",
+    "center": [
+      73.76,
+      18.52
+    ],
+    "daytimeLux": 71.1,
+    "lateNightLux": 23.6,
+    "openShopsLive": 10,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.65,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.76-18.532",
+    "center": [
+      73.76,
+      18.532
+    ],
+    "daytimeLux": 71.1,
+    "lateNightLux": 23.5,
+    "openShopsLive": 10,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.65,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.76-18.544",
+    "center": [
+      73.76,
+      18.544
+    ],
+    "daytimeLux": 70.8,
+    "lateNightLux": 23.4,
+    "openShopsLive": 10,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.65,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.76-18.556",
+    "center": [
+      73.76,
+      18.556
+    ],
+    "daytimeLux": 70.3,
+    "lateNightLux": 23.2,
+    "openShopsLive": 10,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.64,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.76-18.568",
+    "center": [
+      73.76,
+      18.568
+    ],
+    "daytimeLux": 69.7,
+    "lateNightLux": 23.0,
+    "openShopsLive": 10,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.64,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.76-18.58",
+    "center": [
+      73.76,
+      18.58
+    ],
+    "daytimeLux": 68.8,
+    "lateNightLux": 22.6,
+    "openShopsLive": 9,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.63,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.76-18.592",
+    "center": [
+      73.76,
+      18.592
+    ],
+    "daytimeLux": 67.8,
+    "lateNightLux": 22.2,
+    "openShopsLive": 9,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.62,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.76-18.604",
+    "center": [
+      73.76,
+      18.604
+    ],
+    "daytimeLux": 66.8,
+    "lateNightLux": 21.7,
+    "openShopsLive": 9,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.61,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.76-18.616",
+    "center": [
+      73.76,
+      18.616
+    ],
+    "daytimeLux": 65.6,
+    "lateNightLux": 21.2,
+    "openShopsLive": 9,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.59,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.775-18.46",
+    "center": [
+      73.775,
+      18.46
+    ],
+    "daytimeLux": 69.6,
+    "lateNightLux": 22.9,
+    "openShopsLive": 10,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.64,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.775-18.472",
+    "center": [
+      73.775,
+      18.472
+    ],
+    "daytimeLux": 70.7,
+    "lateNightLux": 23.4,
+    "openShopsLive": 10,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.65,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.775-18.484",
+    "center": [
+      73.775,
+      18.484
+    ],
+    "daytimeLux": 71.6,
+    "lateNightLux": 23.8,
+    "openShopsLive": 10,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.66,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.775-18.496",
+    "center": [
+      73.775,
+      18.496
+    ],
+    "daytimeLux": 72.4,
+    "lateNightLux": 24.1,
+    "openShopsLive": 10,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.67,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.775-18.508",
+    "center": [
+      73.775,
+      18.508
+    ],
+    "daytimeLux": 72.9,
+    "lateNightLux": 24.3,
+    "openShopsLive": 11,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.67,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.775-18.52",
+    "center": [
+      73.775,
+      18.52
+    ],
+    "daytimeLux": 73.2,
+    "lateNightLux": 24.4,
+    "openShopsLive": 11,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.67,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.775-18.532",
+    "center": [
+      73.775,
+      18.532
+    ],
+    "daytimeLux": 73.2,
+    "lateNightLux": 24.4,
+    "openShopsLive": 11,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.67,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.775-18.544",
+    "center": [
+      73.775,
+      18.544
+    ],
+    "daytimeLux": 72.8,
+    "lateNightLux": 24.3,
+    "openShopsLive": 11,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.67,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.775-18.556",
+    "center": [
+      73.775,
+      18.556
+    ],
+    "daytimeLux": 104.5,
+    "lateNightLux": 37.6,
+    "openShopsLive": 34,
+    "openShopsLateNight": 6,
+    "cctvCoverageRatio": 0.92,
+    "status": "optimal_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.775-18.568",
+    "center": [
+      73.775,
+      18.568
+    ],
+    "daytimeLux": 104.5,
+    "lateNightLux": 37.6,
+    "openShopsLive": 35,
+    "openShopsLateNight": 6,
+    "cctvCoverageRatio": 0.92,
+    "status": "optimal_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.775-18.58",
+    "center": [
+      73.775,
+      18.58
+    ],
+    "daytimeLux": 70.5,
+    "lateNightLux": 23.3,
+    "openShopsLive": 10,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.65,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.775-18.592",
+    "center": [
+      73.775,
+      18.592
+    ],
+    "daytimeLux": 69.4,
+    "lateNightLux": 22.9,
+    "openShopsLive": 10,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.63,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.775-18.604",
+    "center": [
+      73.775,
+      18.604
+    ],
+    "daytimeLux": 68.2,
+    "lateNightLux": 22.4,
+    "openShopsLive": 9,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.62,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.775-18.616",
+    "center": [
+      73.775,
+      18.616
+    ],
+    "daytimeLux": 66.9,
+    "lateNightLux": 21.8,
+    "openShopsLive": 9,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.61,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.79-18.46",
+    "center": [
+      73.79,
+      18.46
+    ],
+    "daytimeLux": 71.1,
+    "lateNightLux": 23.6,
+    "openShopsLive": 10,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.65,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.79-18.472",
+    "center": [
+      73.79,
+      18.472
+    ],
+    "daytimeLux": 72.3,
+    "lateNightLux": 24.1,
+    "openShopsLive": 10,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.67,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.79-18.484",
+    "center": [
+      73.79,
+      18.484
+    ],
+    "daytimeLux": 73.4,
+    "lateNightLux": 24.5,
+    "openShopsLive": 11,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.68,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.79-18.496",
+    "center": [
+      73.79,
+      18.496
+    ],
+    "daytimeLux": 74.3,
+    "lateNightLux": 24.9,
+    "openShopsLive": 11,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.69,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.79-18.508",
+    "center": [
+      73.79,
+      18.508
+    ],
+    "daytimeLux": 74.9,
+    "lateNightLux": 25.2,
+    "openShopsLive": 11,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.69,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.79-18.52",
+    "center": [
+      73.79,
+      18.52
+    ],
+    "daytimeLux": 75.3,
+    "lateNightLux": 25.3,
+    "openShopsLive": 11,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.7,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.79-18.532",
+    "center": [
+      73.79,
+      18.532
+    ],
+    "daytimeLux": 75.2,
+    "lateNightLux": 25.3,
+    "openShopsLive": 11,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.7,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.79-18.544",
+    "center": [
+      73.79,
+      18.544
+    ],
+    "daytimeLux": 74.9,
+    "lateNightLux": 25.1,
+    "openShopsLive": 11,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.69,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.79-18.556",
+    "center": [
+      73.79,
+      18.556
+    ],
+    "daytimeLux": 74.2,
+    "lateNightLux": 24.8,
+    "openShopsLive": 11,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.69,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.79-18.568",
+    "center": [
+      73.79,
+      18.568
+    ],
+    "daytimeLux": 73.2,
+    "lateNightLux": 24.5,
+    "openShopsLive": 11,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.68,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.79-18.58",
+    "center": [
+      73.79,
+      18.58
+    ],
+    "daytimeLux": 72.1,
+    "lateNightLux": 24.0,
+    "openShopsLive": 10,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.66,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.79-18.592",
+    "center": [
+      73.79,
+      18.592
+    ],
+    "daytimeLux": 70.9,
+    "lateNightLux": 23.5,
+    "openShopsLive": 10,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.65,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.79-18.604",
+    "center": [
+      73.79,
+      18.604
+    ],
+    "daytimeLux": 69.5,
+    "lateNightLux": 22.9,
+    "openShopsLive": 10,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.64,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.79-18.616",
+    "center": [
+      73.79,
+      18.616
+    ],
+    "daytimeLux": 68.1,
+    "lateNightLux": 22.3,
+    "openShopsLive": 9,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.62,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.805-18.46",
+    "center": [
+      73.805,
+      18.46
+    ],
+    "daytimeLux": 72.3,
+    "lateNightLux": 24.1,
+    "openShopsLive": 10,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.67,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.805-18.472",
+    "center": [
+      73.805,
+      18.472
+    ],
+    "daytimeLux": 73.7,
+    "lateNightLux": 24.7,
+    "openShopsLive": 11,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.68,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.805-18.484",
+    "center": [
+      73.805,
+      18.484
+    ],
+    "daytimeLux": 75.0,
+    "lateNightLux": 25.2,
+    "openShopsLive": 11,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.69,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.805-18.496",
+    "center": [
+      73.805,
+      18.496
+    ],
+    "daytimeLux": 76.1,
+    "lateNightLux": 25.7,
+    "openShopsLive": 12,
+    "openShopsLateNight": 2,
+    "cctvCoverageRatio": 0.71,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.805-18.508",
+    "center": [
+      73.805,
+      18.508
+    ],
+    "daytimeLux": 89.5,
+    "lateNightLux": 31.3,
+    "openShopsLive": 16,
+    "openShopsLateNight": 2,
+    "cctvCoverageRatio": 0.81,
+    "status": "good_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.805-18.52",
+    "center": [
+      73.805,
+      18.52
+    ],
+    "daytimeLux": 77.4,
+    "lateNightLux": 26.2,
+    "openShopsLive": 12,
+    "openShopsLateNight": 2,
+    "cctvCoverageRatio": 0.72,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.805-18.532",
+    "center": [
+      73.805,
+      18.532
+    ],
+    "daytimeLux": 77.3,
+    "lateNightLux": 26.2,
+    "openShopsLive": 12,
+    "openShopsLateNight": 2,
+    "cctvCoverageRatio": 0.72,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.805-18.544",
+    "center": [
+      73.805,
+      18.544
+    ],
+    "daytimeLux": 76.8,
+    "lateNightLux": 26.0,
+    "openShopsLive": 12,
+    "openShopsLateNight": 2,
+    "cctvCoverageRatio": 0.71,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.805-18.556",
+    "center": [
+      73.805,
+      18.556
+    ],
+    "daytimeLux": 75.9,
+    "lateNightLux": 25.6,
+    "openShopsLive": 11,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.7,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.805-18.568",
+    "center": [
+      73.805,
+      18.568
+    ],
+    "daytimeLux": 74.8,
+    "lateNightLux": 25.1,
+    "openShopsLive": 11,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.69,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.805-18.58",
+    "center": [
+      73.805,
+      18.58
+    ],
+    "daytimeLux": 73.5,
+    "lateNightLux": 24.6,
+    "openShopsLive": 11,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.68,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.805-18.592",
+    "center": [
+      73.805,
+      18.592
+    ],
+    "daytimeLux": 72.1,
+    "lateNightLux": 24.0,
+    "openShopsLive": 10,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.66,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.805-18.604",
+    "center": [
+      73.805,
+      18.604
+    ],
+    "daytimeLux": 70.6,
+    "lateNightLux": 23.4,
+    "openShopsLive": 10,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.65,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.805-18.616",
+    "center": [
+      73.805,
+      18.616
+    ],
+    "daytimeLux": 69.1,
+    "lateNightLux": 22.7,
+    "openShopsLive": 10,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.63,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.82-18.46",
+    "center": [
+      73.82,
+      18.46
+    ],
+    "daytimeLux": 73.3,
+    "lateNightLux": 24.5,
+    "openShopsLive": 11,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.68,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.82-18.472",
+    "center": [
+      73.82,
+      18.472
+    ],
+    "daytimeLux": 74.8,
+    "lateNightLux": 25.1,
+    "openShopsLive": 11,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.69,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.82-18.484",
+    "center": [
+      73.82,
+      18.484
+    ],
+    "daytimeLux": 76.3,
+    "lateNightLux": 25.7,
+    "openShopsLive": 12,
+    "openShopsLateNight": 2,
+    "cctvCoverageRatio": 0.71,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.82-18.496",
+    "center": [
+      73.82,
+      18.496
+    ],
+    "daytimeLux": 77.6,
+    "lateNightLux": 26.3,
+    "openShopsLive": 12,
+    "openShopsLateNight": 2,
+    "cctvCoverageRatio": 0.72,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.82-18.508",
+    "center": [
+      73.82,
+      18.508
+    ],
+    "daytimeLux": 91.0,
+    "lateNightLux": 31.9,
+    "openShopsLive": 16,
+    "openShopsLateNight": 2,
+    "cctvCoverageRatio": 0.81,
+    "status": "good_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.82-18.52",
+    "center": [
+      73.82,
+      18.52
+    ],
+    "daytimeLux": 79.4,
+    "lateNightLux": 27.1,
+    "openShopsLive": 12,
+    "openShopsLateNight": 2,
+    "cctvCoverageRatio": 0.74,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.82-18.532",
+    "center": [
+      73.82,
+      18.532
+    ],
+    "daytimeLux": 79.4,
+    "lateNightLux": 27.0,
+    "openShopsLive": 12,
+    "openShopsLateNight": 2,
+    "cctvCoverageRatio": 0.74,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.82-18.544",
+    "center": [
+      73.82,
+      18.544
+    ],
+    "daytimeLux": 78.6,
+    "lateNightLux": 26.7,
+    "openShopsLive": 12,
+    "openShopsLateNight": 2,
+    "cctvCoverageRatio": 0.73,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.82-18.556",
+    "center": [
+      73.82,
+      18.556
+    ],
+    "daytimeLux": 77.4,
+    "lateNightLux": 26.2,
+    "openShopsLive": 12,
+    "openShopsLateNight": 2,
+    "cctvCoverageRatio": 0.72,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.82-18.568",
+    "center": [
+      73.82,
+      18.568
+    ],
+    "daytimeLux": 76.0,
+    "lateNightLux": 25.6,
+    "openShopsLive": 12,
+    "openShopsLateNight": 2,
+    "cctvCoverageRatio": 0.71,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.82-18.58",
+    "center": [
+      73.82,
+      18.58
+    ],
+    "daytimeLux": 74.5,
+    "lateNightLux": 25.0,
+    "openShopsLive": 11,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.69,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.82-18.592",
+    "center": [
+      73.82,
+      18.592
+    ],
+    "daytimeLux": 73.0,
+    "lateNightLux": 24.4,
+    "openShopsLive": 11,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.67,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.82-18.604",
+    "center": [
+      73.82,
+      18.604
+    ],
+    "daytimeLux": 71.4,
+    "lateNightLux": 23.7,
+    "openShopsLive": 10,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.66,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.82-18.616",
+    "center": [
+      73.82,
+      18.616
+    ],
+    "daytimeLux": 69.8,
+    "lateNightLux": 23.0,
+    "openShopsLive": 10,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.64,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.835-18.46",
+    "center": [
+      73.835,
+      18.46
+    ],
+    "daytimeLux": 73.8,
+    "lateNightLux": 24.7,
+    "openShopsLive": 11,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.68,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.835-18.472",
+    "center": [
+      73.835,
+      18.472
+    ],
+    "daytimeLux": 75.4,
+    "lateNightLux": 25.4,
+    "openShopsLive": 11,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.7,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.835-18.484",
+    "center": [
+      73.835,
+      18.484
+    ],
+    "daytimeLux": 77.1,
+    "lateNightLux": 26.1,
+    "openShopsLive": 12,
+    "openShopsLateNight": 2,
+    "cctvCoverageRatio": 0.72,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.835-18.496",
+    "center": [
+      73.835,
+      18.496
+    ],
+    "daytimeLux": 78.7,
+    "lateNightLux": 26.8,
+    "openShopsLive": 12,
+    "openShopsLateNight": 2,
+    "cctvCoverageRatio": 0.73,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.835-18.508",
+    "center": [
+      73.835,
+      18.508
+    ],
+    "daytimeLux": 80.2,
+    "lateNightLux": 27.4,
+    "openShopsLive": 13,
+    "openShopsLateNight": 2,
+    "cctvCoverageRatio": 0.75,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.835-18.52",
+    "center": [
+      73.835,
+      18.52
+    ],
+    "daytimeLux": 110.5,
+    "lateNightLux": 40.1,
+    "openShopsLive": 31,
+    "openShopsLateNight": 5,
+    "cctvCoverageRatio": 0.92,
+    "status": "optimal_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.835-18.532",
+    "center": [
+      73.835,
+      18.532
+    ],
+    "daytimeLux": 110.5,
+    "lateNightLux": 40.1,
+    "openShopsLive": 32,
+    "openShopsLateNight": 5,
+    "cctvCoverageRatio": 0.92,
+    "status": "optimal_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.835-18.544",
+    "center": [
+      73.835,
+      18.544
+    ],
+    "daytimeLux": 80.0,
+    "lateNightLux": 27.3,
+    "openShopsLive": 13,
+    "openShopsLateNight": 2,
+    "cctvCoverageRatio": 0.75,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.835-18.556",
+    "center": [
+      73.835,
+      18.556
+    ],
+    "daytimeLux": 78.4,
+    "lateNightLux": 26.6,
+    "openShopsLive": 12,
+    "openShopsLateNight": 2,
+    "cctvCoverageRatio": 0.73,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.835-18.568",
+    "center": [
+      73.835,
+      18.568
+    ],
+    "daytimeLux": 76.8,
+    "lateNightLux": 26.0,
+    "openShopsLive": 12,
+    "openShopsLateNight": 2,
+    "cctvCoverageRatio": 0.71,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.835-18.58",
+    "center": [
+      73.835,
+      18.58
+    ],
+    "daytimeLux": 75.2,
+    "lateNightLux": 25.3,
+    "openShopsLive": 11,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.7,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.835-18.592",
+    "center": [
+      73.835,
+      18.592
+    ],
+    "daytimeLux": 73.5,
+    "lateNightLux": 24.6,
+    "openShopsLive": 11,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.68,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.835-18.604",
+    "center": [
+      73.835,
+      18.604
+    ],
+    "daytimeLux": 71.9,
+    "lateNightLux": 23.9,
+    "openShopsLive": 10,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.66,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.835-18.616",
+    "center": [
+      73.835,
+      18.616
+    ],
+    "daytimeLux": 70.2,
+    "lateNightLux": 23.2,
+    "openShopsLive": 10,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.64,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.85-18.46",
+    "center": [
+      73.85,
+      18.46
+    ],
+    "daytimeLux": 73.9,
+    "lateNightLux": 24.7,
+    "openShopsLive": 11,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.68,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.85-18.472",
+    "center": [
+      73.85,
+      18.472
+    ],
+    "daytimeLux": 75.5,
+    "lateNightLux": 25.4,
+    "openShopsLive": 11,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.7,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.85-18.484",
+    "center": [
+      73.85,
+      18.484
+    ],
+    "daytimeLux": 77.2,
+    "lateNightLux": 26.1,
+    "openShopsLive": 12,
+    "openShopsLateNight": 2,
+    "cctvCoverageRatio": 0.72,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.85-18.496",
+    "center": [
+      73.85,
+      18.496
+    ],
+    "daytimeLux": 78.9,
+    "lateNightLux": 26.8,
+    "openShopsLive": 12,
+    "openShopsLateNight": 2,
+    "cctvCoverageRatio": 0.74,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.85-18.508",
+    "center": [
+      73.85,
+      18.508
+    ],
+    "daytimeLux": 80.5,
+    "lateNightLux": 27.5,
+    "openShopsLive": 13,
+    "openShopsLateNight": 2,
+    "cctvCoverageRatio": 0.75,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.85-18.52",
+    "center": [
+      73.85,
+      18.52
+    ],
+    "daytimeLux": 104.0,
+    "lateNightLux": 37.4,
+    "openShopsLive": 31,
+    "openShopsLateNight": 5,
+    "cctvCoverageRatio": 0.92,
+    "status": "optimal_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.85-18.532",
+    "center": [
+      73.85,
+      18.532
+    ],
+    "daytimeLux": 104.0,
+    "lateNightLux": 37.4,
+    "openShopsLive": 32,
+    "openShopsLateNight": 5,
+    "cctvCoverageRatio": 0.92,
+    "status": "optimal_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.85-18.544",
+    "center": [
+      73.85,
+      18.544
+    ],
+    "daytimeLux": 80.2,
+    "lateNightLux": 27.4,
+    "openShopsLive": 13,
+    "openShopsLateNight": 2,
+    "cctvCoverageRatio": 0.75,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.85-18.556",
+    "center": [
+      73.85,
+      18.556
+    ],
+    "daytimeLux": 78.6,
+    "lateNightLux": 26.7,
+    "openShopsLive": 12,
+    "openShopsLateNight": 2,
+    "cctvCoverageRatio": 0.73,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.85-18.568",
+    "center": [
+      73.85,
+      18.568
+    ],
+    "daytimeLux": 76.9,
+    "lateNightLux": 26.0,
+    "openShopsLive": 12,
+    "openShopsLateNight": 2,
+    "cctvCoverageRatio": 0.72,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.85-18.58",
+    "center": [
+      73.85,
+      18.58
+    ],
+    "daytimeLux": 75.3,
+    "lateNightLux": 25.3,
+    "openShopsLive": 11,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.7,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.85-18.592",
+    "center": [
+      73.85,
+      18.592
+    ],
+    "daytimeLux": 73.6,
+    "lateNightLux": 24.6,
+    "openShopsLive": 11,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.68,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.85-18.604",
+    "center": [
+      73.85,
+      18.604
+    ],
+    "daytimeLux": 71.9,
+    "lateNightLux": 23.9,
+    "openShopsLive": 10,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.66,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.85-18.616",
+    "center": [
+      73.85,
+      18.616
+    ],
+    "daytimeLux": 70.2,
+    "lateNightLux": 23.2,
+    "openShopsLive": 10,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.64,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.865-18.46",
+    "center": [
+      73.865,
+      18.46
+    ],
+    "daytimeLux": 73.5,
+    "lateNightLux": 24.6,
+    "openShopsLive": 11,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.68,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.865-18.472",
+    "center": [
+      73.865,
+      18.472
+    ],
+    "daytimeLux": 75.1,
+    "lateNightLux": 25.2,
+    "openShopsLive": 11,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.7,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.865-18.484",
+    "center": [
+      73.865,
+      18.484
+    ],
+    "daytimeLux": 76.6,
+    "lateNightLux": 25.9,
+    "openShopsLive": 12,
+    "openShopsLateNight": 2,
+    "cctvCoverageRatio": 0.71,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.865-18.496",
+    "center": [
+      73.865,
+      18.496
+    ],
+    "daytimeLux": 78.1,
+    "lateNightLux": 26.5,
+    "openShopsLive": 12,
+    "openShopsLateNight": 2,
+    "cctvCoverageRatio": 0.73,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.865-18.508",
+    "center": [
+      73.865,
+      18.508
+    ],
+    "daytimeLux": 79.3,
+    "lateNightLux": 27.0,
+    "openShopsLive": 12,
+    "openShopsLateNight": 2,
+    "cctvCoverageRatio": 0.74,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.865-18.52",
+    "center": [
+      73.865,
+      18.52
+    ],
+    "daytimeLux": 80.1,
+    "lateNightLux": 27.3,
+    "openShopsLive": 13,
+    "openShopsLateNight": 2,
+    "cctvCoverageRatio": 0.75,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.865-18.532",
+    "center": [
+      73.865,
+      18.532
+    ],
+    "daytimeLux": 80.0,
+    "lateNightLux": 27.3,
+    "openShopsLive": 13,
+    "openShopsLateNight": 2,
+    "cctvCoverageRatio": 0.75,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.865-18.544",
+    "center": [
+      73.865,
+      18.544
+    ],
+    "daytimeLux": 79.1,
+    "lateNightLux": 26.9,
+    "openShopsLive": 12,
+    "openShopsLateNight": 2,
+    "cctvCoverageRatio": 0.74,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.865-18.556",
+    "center": [
+      73.865,
+      18.556
+    ],
+    "daytimeLux": 77.8,
+    "lateNightLux": 26.4,
+    "openShopsLive": 12,
+    "openShopsLateNight": 2,
+    "cctvCoverageRatio": 0.72,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.865-18.568",
+    "center": [
+      73.865,
+      18.568
+    ],
+    "daytimeLux": 76.4,
+    "lateNightLux": 25.8,
+    "openShopsLive": 12,
+    "openShopsLateNight": 2,
+    "cctvCoverageRatio": 0.71,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.865-18.58",
+    "center": [
+      73.865,
+      18.58
+    ],
+    "daytimeLux": 74.8,
+    "lateNightLux": 25.1,
+    "openShopsLive": 11,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.69,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.865-18.592",
+    "center": [
+      73.865,
+      18.592
+    ],
+    "daytimeLux": 73.2,
+    "lateNightLux": 24.4,
+    "openShopsLive": 11,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.68,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.865-18.604",
+    "center": [
+      73.865,
+      18.604
+    ],
+    "daytimeLux": 71.6,
+    "lateNightLux": 23.8,
+    "openShopsLive": 10,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.66,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.865-18.616",
+    "center": [
+      73.865,
+      18.616
+    ],
+    "daytimeLux": 70.0,
+    "lateNightLux": 23.1,
+    "openShopsLive": 10,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.64,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.88-18.46",
+    "center": [
+      73.88,
+      18.46
+    ],
+    "daytimeLux": 72.7,
+    "lateNightLux": 24.2,
+    "openShopsLive": 11,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.67,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.88-18.472",
+    "center": [
+      73.88,
+      18.472
+    ],
+    "daytimeLux": 74.1,
+    "lateNightLux": 24.8,
+    "openShopsLive": 11,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.68,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.88-18.484",
+    "center": [
+      73.88,
+      18.484
+    ],
+    "daytimeLux": 75.5,
+    "lateNightLux": 25.4,
+    "openShopsLive": 11,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.7,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.88-18.496",
+    "center": [
+      73.88,
+      18.496
+    ],
+    "daytimeLux": 76.6,
+    "lateNightLux": 25.9,
+    "openShopsLive": 12,
+    "openShopsLateNight": 2,
+    "cctvCoverageRatio": 0.71,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.88-18.508",
+    "center": [
+      73.88,
+      18.508
+    ],
+    "daytimeLux": 77.6,
+    "lateNightLux": 26.3,
+    "openShopsLive": 12,
+    "openShopsLateNight": 2,
+    "cctvCoverageRatio": 0.72,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.88-18.52",
+    "center": [
+      73.88,
+      18.52
+    ],
+    "daytimeLux": 78.1,
+    "lateNightLux": 26.5,
+    "openShopsLive": 12,
+    "openShopsLateNight": 2,
+    "cctvCoverageRatio": 0.73,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.88-18.532",
+    "center": [
+      73.88,
+      18.532
+    ],
+    "daytimeLux": 78.0,
+    "lateNightLux": 26.5,
+    "openShopsLive": 12,
+    "openShopsLateNight": 2,
+    "cctvCoverageRatio": 0.73,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.88-18.544",
+    "center": [
+      73.88,
+      18.544
+    ],
+    "daytimeLux": 77.4,
+    "lateNightLux": 26.2,
+    "openShopsLive": 12,
+    "openShopsLateNight": 2,
+    "cctvCoverageRatio": 0.72,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.88-18.556",
+    "center": [
+      73.88,
+      18.556
+    ],
+    "daytimeLux": 76.5,
+    "lateNightLux": 25.8,
+    "openShopsLive": 12,
+    "openShopsLateNight": 2,
+    "cctvCoverageRatio": 0.71,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.88-18.568",
+    "center": [
+      73.88,
+      18.568
+    ],
+    "daytimeLux": 75.2,
+    "lateNightLux": 25.3,
+    "openShopsLive": 11,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.7,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.88-18.58",
+    "center": [
+      73.88,
+      18.58
+    ],
+    "daytimeLux": 73.9,
+    "lateNightLux": 24.7,
+    "openShopsLive": 11,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.68,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.88-18.592",
+    "center": [
+      73.88,
+      18.592
+    ],
+    "daytimeLux": 72.4,
+    "lateNightLux": 24.1,
+    "openShopsLive": 10,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.67,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.88-18.604",
+    "center": [
+      73.88,
+      18.604
+    ],
+    "daytimeLux": 70.9,
+    "lateNightLux": 23.5,
+    "openShopsLive": 10,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.65,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.88-18.616",
+    "center": [
+      73.88,
+      18.616
+    ],
+    "daytimeLux": 69.4,
+    "lateNightLux": 22.8,
+    "openShopsLive": 10,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.63,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.895-18.46",
+    "center": [
+      73.895,
+      18.46
+    ],
+    "daytimeLux": 71.5,
+    "lateNightLux": 23.7,
+    "openShopsLive": 10,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.66,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.895-18.472",
+    "center": [
+      73.895,
+      18.472
+    ],
+    "daytimeLux": 72.8,
+    "lateNightLux": 24.3,
+    "openShopsLive": 11,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.67,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.895-18.484",
+    "center": [
+      73.895,
+      18.484
+    ],
+    "daytimeLux": 73.9,
+    "lateNightLux": 24.8,
+    "openShopsLive": 11,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.68,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.895-18.496",
+    "center": [
+      73.895,
+      18.496
+    ],
+    "daytimeLux": 74.9,
+    "lateNightLux": 25.2,
+    "openShopsLive": 11,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.69,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.895-18.508",
+    "center": [
+      73.895,
+      18.508
+    ],
+    "daytimeLux": 75.6,
+    "lateNightLux": 25.5,
+    "openShopsLive": 11,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.7,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.895-18.52",
+    "center": [
+      73.895,
+      18.52
+    ],
+    "daytimeLux": 76.0,
+    "lateNightLux": 25.6,
+    "openShopsLive": 11,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.7,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.895-18.532",
+    "center": [
+      73.895,
+      18.532
+    ],
+    "daytimeLux": 75.9,
+    "lateNightLux": 25.6,
+    "openShopsLive": 11,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.7,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.895-18.544",
+    "center": [
+      73.895,
+      18.544
+    ],
+    "daytimeLux": 108.5,
+    "lateNightLux": 39.3,
+    "openShopsLive": 33,
+    "openShopsLateNight": 5,
+    "cctvCoverageRatio": 0.92,
+    "status": "optimal_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.895-18.556",
+    "center": [
+      73.895,
+      18.556
+    ],
+    "daytimeLux": 108.5,
+    "lateNightLux": 39.3,
+    "openShopsLive": 34,
+    "openShopsLateNight": 6,
+    "cctvCoverageRatio": 0.92,
+    "status": "optimal_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.895-18.568",
+    "center": [
+      73.895,
+      18.568
+    ],
+    "daytimeLux": 73.8,
+    "lateNightLux": 24.7,
+    "openShopsLive": 11,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.68,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.895-18.58",
+    "center": [
+      73.895,
+      18.58
+    ],
+    "daytimeLux": 72.6,
+    "lateNightLux": 24.2,
+    "openShopsLive": 11,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.67,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.895-18.592",
+    "center": [
+      73.895,
+      18.592
+    ],
+    "daytimeLux": 71.3,
+    "lateNightLux": 23.6,
+    "openShopsLive": 10,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.65,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.895-18.604",
+    "center": [
+      73.895,
+      18.604
+    ],
+    "daytimeLux": 69.9,
+    "lateNightLux": 23.1,
+    "openShopsLive": 10,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.64,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.895-18.616",
+    "center": [
+      73.895,
+      18.616
+    ],
+    "daytimeLux": 68.5,
+    "lateNightLux": 22.5,
+    "openShopsLive": 9,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.62,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.91-18.46",
+    "center": [
+      73.91,
+      18.46
+    ],
+    "daytimeLux": 70.1,
+    "lateNightLux": 23.2,
+    "openShopsLive": 10,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.64,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.91-18.472",
+    "center": [
+      73.91,
+      18.472
+    ],
+    "daytimeLux": 71.3,
+    "lateNightLux": 23.6,
+    "openShopsLive": 10,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.65,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.91-18.484",
+    "center": [
+      73.91,
+      18.484
+    ],
+    "daytimeLux": 72.2,
+    "lateNightLux": 24.0,
+    "openShopsLive": 10,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.66,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.91-18.496",
+    "center": [
+      73.91,
+      18.496
+    ],
+    "daytimeLux": 73.0,
+    "lateNightLux": 24.4,
+    "openShopsLive": 11,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.67,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.91-18.508",
+    "center": [
+      73.91,
+      18.508
+    ],
+    "daytimeLux": 73.6,
+    "lateNightLux": 24.6,
+    "openShopsLive": 11,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.68,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.91-18.52",
+    "center": [
+      73.91,
+      18.52
+    ],
+    "daytimeLux": 73.9,
+    "lateNightLux": 24.7,
+    "openShopsLive": 11,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.68,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.91-18.532",
+    "center": [
+      73.91,
+      18.532
+    ],
+    "daytimeLux": 73.8,
+    "lateNightLux": 24.7,
+    "openShopsLive": 11,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.68,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.91-18.544",
+    "center": [
+      73.91,
+      18.544
+    ],
+    "daytimeLux": 110.0,
+    "lateNightLux": 39.9,
+    "openShopsLive": 33,
+    "openShopsLateNight": 5,
+    "cctvCoverageRatio": 0.92,
+    "status": "optimal_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.91-18.556",
+    "center": [
+      73.91,
+      18.556
+    ],
+    "daytimeLux": 110.0,
+    "lateNightLux": 39.9,
+    "openShopsLive": 34,
+    "openShopsLateNight": 6,
+    "cctvCoverageRatio": 0.92,
+    "status": "optimal_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.91-18.568",
+    "center": [
+      73.91,
+      18.568
+    ],
+    "daytimeLux": 72.1,
+    "lateNightLux": 24.0,
+    "openShopsLive": 10,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.66,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.91-18.58",
+    "center": [
+      73.91,
+      18.58
+    ],
+    "daytimeLux": 71.1,
+    "lateNightLux": 23.6,
+    "openShopsLive": 10,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.65,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.91-18.592",
+    "center": [
+      73.91,
+      18.592
+    ],
+    "daytimeLux": 69.9,
+    "lateNightLux": 23.1,
+    "openShopsLive": 10,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.64,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.91-18.604",
+    "center": [
+      73.91,
+      18.604
+    ],
+    "daytimeLux": 68.7,
+    "lateNightLux": 22.5,
+    "openShopsLive": 9,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.63,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.91-18.616",
+    "center": [
+      73.91,
+      18.616
+    ],
+    "daytimeLux": 67.3,
+    "lateNightLux": 22.0,
+    "openShopsLive": 9,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.61,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.925-18.46",
+    "center": [
+      73.925,
+      18.46
+    ],
+    "daytimeLux": 68.6,
+    "lateNightLux": 22.5,
+    "openShopsLive": 9,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.63,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.925-18.472",
+    "center": [
+      73.925,
+      18.472
+    ],
+    "daytimeLux": 69.6,
+    "lateNightLux": 22.9,
+    "openShopsLive": 10,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.64,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.925-18.484",
+    "center": [
+      73.925,
+      18.484
+    ],
+    "daytimeLux": 70.4,
+    "lateNightLux": 23.3,
+    "openShopsLive": 10,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.65,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.925-18.496",
+    "center": [
+      73.925,
+      18.496
+    ],
+    "daytimeLux": 71.1,
+    "lateNightLux": 23.6,
+    "openShopsLive": 10,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.65,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.925-18.508",
+    "center": [
+      73.925,
+      18.508
+    ],
+    "daytimeLux": 71.5,
+    "lateNightLux": 23.8,
+    "openShopsLive": 10,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.66,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.925-18.52",
+    "center": [
+      73.925,
+      18.52
+    ],
+    "daytimeLux": 71.8,
+    "lateNightLux": 23.8,
+    "openShopsLive": 10,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.66,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.925-18.532",
+    "center": [
+      73.925,
+      18.532
+    ],
+    "daytimeLux": 71.8,
+    "lateNightLux": 23.8,
+    "openShopsLive": 10,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.66,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.925-18.544",
+    "center": [
+      73.925,
+      18.544
+    ],
+    "daytimeLux": 103.5,
+    "lateNightLux": 37.2,
+    "openShopsLive": 33,
+    "openShopsLateNight": 5,
+    "cctvCoverageRatio": 0.92,
+    "status": "optimal_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.925-18.556",
+    "center": [
+      73.925,
+      18.556
+    ],
+    "daytimeLux": 103.5,
+    "lateNightLux": 37.2,
+    "openShopsLive": 34,
+    "openShopsLateNight": 6,
+    "cctvCoverageRatio": 0.92,
+    "status": "optimal_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.925-18.568",
+    "center": [
+      73.925,
+      18.568
+    ],
+    "daytimeLux": 70.3,
+    "lateNightLux": 23.2,
+    "openShopsLive": 10,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.64,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.925-18.58",
+    "center": [
+      73.925,
+      18.58
+    ],
+    "daytimeLux": 69.4,
+    "lateNightLux": 22.9,
+    "openShopsLive": 10,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.63,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.925-18.592",
+    "center": [
+      73.925,
+      18.592
+    ],
+    "daytimeLux": 68.4,
+    "lateNightLux": 22.4,
+    "openShopsLive": 9,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.62,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.925-18.604",
+    "center": [
+      73.925,
+      18.604
+    ],
+    "daytimeLux": 67.3,
+    "lateNightLux": 21.9,
+    "openShopsLive": 9,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.61,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.925-18.616",
+    "center": [
+      73.925,
+      18.616
+    ],
+    "daytimeLux": 66.0,
+    "lateNightLux": 21.4,
+    "openShopsLive": 9,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.6,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.94-18.46",
+    "center": [
+      73.94,
+      18.46
+    ],
+    "daytimeLux": 66.9,
+    "lateNightLux": 21.8,
+    "openShopsLive": 9,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.61,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.94-18.472",
+    "center": [
+      73.94,
+      18.472
+    ],
+    "daytimeLux": 67.8,
+    "lateNightLux": 22.2,
+    "openShopsLive": 9,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.62,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.94-18.484",
+    "center": [
+      73.94,
+      18.484
+    ],
+    "daytimeLux": 68.5,
+    "lateNightLux": 22.5,
+    "openShopsLive": 9,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.62,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.94-18.496",
+    "center": [
+      73.94,
+      18.496
+    ],
+    "daytimeLux": 69.1,
+    "lateNightLux": 22.7,
+    "openShopsLive": 10,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.63,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.94-18.508",
+    "center": [
+      73.94,
+      18.508
+    ],
+    "daytimeLux": 69.5,
+    "lateNightLux": 22.9,
+    "openShopsLive": 10,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.64,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.94-18.52",
+    "center": [
+      73.94,
+      18.52
+    ],
+    "daytimeLux": 69.7,
+    "lateNightLux": 23.0,
+    "openShopsLive": 10,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.64,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.94-18.532",
+    "center": [
+      73.94,
+      18.532
+    ],
+    "daytimeLux": 69.7,
+    "lateNightLux": 23.0,
+    "openShopsLive": 10,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.64,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.94-18.544",
+    "center": [
+      73.94,
+      18.544
+    ],
+    "daytimeLux": 69.4,
+    "lateNightLux": 22.9,
+    "openShopsLive": 10,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.63,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.94-18.556",
+    "center": [
+      73.94,
+      18.556
+    ],
+    "daytimeLux": 69.0,
+    "lateNightLux": 22.7,
+    "openShopsLive": 10,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.63,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.94-18.568",
+    "center": [
+      73.94,
+      18.568
+    ],
+    "daytimeLux": 68.4,
+    "lateNightLux": 22.4,
+    "openShopsLive": 9,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.62,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.94-18.58",
+    "center": [
+      73.94,
+      18.58
+    ],
+    "daytimeLux": 67.6,
+    "lateNightLux": 22.1,
+    "openShopsLive": 9,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.62,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.94-18.592",
+    "center": [
+      73.94,
+      18.592
+    ],
+    "daytimeLux": 66.7,
+    "lateNightLux": 21.7,
+    "openShopsLive": 9,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.61,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.94-18.604",
+    "center": [
+      73.94,
+      18.604
+    ],
+    "daytimeLux": 65.7,
+    "lateNightLux": 21.3,
+    "openShopsLive": 9,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.59,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.94-18.616",
+    "center": [
+      73.94,
+      18.616
+    ],
+    "daytimeLux": 64.6,
+    "lateNightLux": 20.8,
+    "openShopsLive": 8,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.58,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.955-18.46",
+    "center": [
+      73.955,
+      18.46
+    ],
+    "daytimeLux": 36.5,
+    "lateNightLux": 9.0,
+    "openShopsLive": 2,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.22,
+    "status": "hazardous_low_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.955-18.472",
+    "center": [
+      73.955,
+      18.472
+    ],
+    "daytimeLux": 36.5,
+    "lateNightLux": 9.0,
+    "openShopsLive": 3,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.22,
+    "status": "hazardous_low_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.955-18.484",
+    "center": [
+      73.955,
+      18.484
+    ],
+    "daytimeLux": 66.6,
+    "lateNightLux": 21.7,
+    "openShopsLive": 9,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.6,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.955-18.496",
+    "center": [
+      73.955,
+      18.496
+    ],
+    "daytimeLux": 67.1,
+    "lateNightLux": 21.9,
+    "openShopsLive": 9,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.61,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.955-18.508",
+    "center": [
+      73.955,
+      18.508
+    ],
+    "daytimeLux": 67.4,
+    "lateNightLux": 22.0,
+    "openShopsLive": 9,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.61,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.955-18.52",
+    "center": [
+      73.955,
+      18.52
+    ],
+    "daytimeLux": 67.6,
+    "lateNightLux": 22.1,
+    "openShopsLive": 9,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.61,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.955-18.532",
+    "center": [
+      73.955,
+      18.532
+    ],
+    "daytimeLux": 67.6,
+    "lateNightLux": 22.1,
+    "openShopsLive": 9,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.61,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.955-18.544",
+    "center": [
+      73.955,
+      18.544
+    ],
+    "daytimeLux": 67.4,
+    "lateNightLux": 22.0,
+    "openShopsLive": 9,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.61,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.955-18.556",
+    "center": [
+      73.955,
+      18.556
+    ],
+    "daytimeLux": 67.0,
+    "lateNightLux": 21.8,
+    "openShopsLive": 9,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.61,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.955-18.568",
+    "center": [
+      73.955,
+      18.568
+    ],
+    "daytimeLux": 66.5,
+    "lateNightLux": 21.6,
+    "openShopsLive": 9,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.6,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.955-18.58",
+    "center": [
+      73.955,
+      18.58
+    ],
+    "daytimeLux": 65.8,
+    "lateNightLux": 21.3,
+    "openShopsLive": 9,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.6,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.955-18.592",
+    "center": [
+      73.955,
+      18.592
+    ],
+    "daytimeLux": 65.0,
+    "lateNightLux": 21.0,
+    "openShopsLive": 8,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.59,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.955-18.604",
+    "center": [
+      73.955,
+      18.604
+    ],
+    "daytimeLux": 64.0,
+    "lateNightLux": 20.6,
+    "openShopsLive": 8,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.58,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.955-18.616",
+    "center": [
+      73.955,
+      18.616
+    ],
+    "daytimeLux": 63.0,
+    "lateNightLux": 20.2,
+    "openShopsLive": 8,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.57,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.97-18.46",
+    "center": [
+      73.97,
+      18.46
+    ],
+    "daytimeLux": 38.0,
+    "lateNightLux": 9.7,
+    "openShopsLive": 2,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.22,
+    "status": "hazardous_low_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.97-18.472",
+    "center": [
+      73.97,
+      18.472
+    ],
+    "daytimeLux": 38.0,
+    "lateNightLux": 9.7,
+    "openShopsLive": 3,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.22,
+    "status": "hazardous_low_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.97-18.484",
+    "center": [
+      73.97,
+      18.484
+    ],
+    "daytimeLux": 64.6,
+    "lateNightLux": 20.8,
+    "openShopsLive": 8,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.58,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.97-18.496",
+    "center": [
+      73.97,
+      18.496
+    ],
+    "daytimeLux": 65.0,
+    "lateNightLux": 21.0,
+    "openShopsLive": 8,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.59,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.97-18.508",
+    "center": [
+      73.97,
+      18.508
+    ],
+    "daytimeLux": 65.3,
+    "lateNightLux": 21.1,
+    "openShopsLive": 8,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.59,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.97-18.52",
+    "center": [
+      73.97,
+      18.52
+    ],
+    "daytimeLux": 65.5,
+    "lateNightLux": 21.2,
+    "openShopsLive": 8,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.59,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.97-18.532",
+    "center": [
+      73.97,
+      18.532
+    ],
+    "daytimeLux": 65.5,
+    "lateNightLux": 21.2,
+    "openShopsLive": 8,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.59,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.97-18.544",
+    "center": [
+      73.97,
+      18.544
+    ],
+    "daytimeLux": 65.3,
+    "lateNightLux": 21.1,
+    "openShopsLive": 8,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.59,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.97-18.556",
+    "center": [
+      73.97,
+      18.556
+    ],
+    "daytimeLux": 65.0,
+    "lateNightLux": 21.0,
+    "openShopsLive": 8,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.59,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.97-18.568",
+    "center": [
+      73.97,
+      18.568
+    ],
+    "daytimeLux": 64.5,
+    "lateNightLux": 20.8,
+    "openShopsLive": 8,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.58,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.97-18.58",
+    "center": [
+      73.97,
+      18.58
+    ],
+    "daytimeLux": 63.9,
+    "lateNightLux": 20.5,
+    "openShopsLive": 8,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.58,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.97-18.592",
+    "center": [
+      73.97,
+      18.592
+    ],
+    "daytimeLux": 63.1,
+    "lateNightLux": 20.2,
+    "openShopsLive": 8,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.57,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.97-18.604",
+    "center": [
+      73.97,
+      18.604
+    ],
+    "daytimeLux": 62.3,
+    "lateNightLux": 19.9,
+    "openShopsLive": 8,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.56,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  },
+  {
+    "cellId": "cell-73.97-18.616",
+    "center": [
+      73.97,
+      18.616
+    ],
+    "daytimeLux": 61.4,
+    "lateNightLux": 19.5,
+    "openShopsLive": 7,
+    "openShopsLateNight": 1,
+    "cctvCoverageRatio": 0.55,
+    "status": "moderate_lighting",
+    "prabhag": "PMC Ward Division"
+  }
+]

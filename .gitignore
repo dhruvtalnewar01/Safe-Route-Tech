@@ -1,0 +1,46 @@
+# Dependencies
+node_modules/
+*/node_modules/
+*/*/node_modules/
+package-lock.json.bak
+
+# Production Build Artifacts
+dist/
+*/dist/
+build/
+*/build/
+
+# Environment Variables & Secrets
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Large Raw Datasets (>100MB GitHub limit)
+western-zone-261127.osm.pbf
+
+# External Reference Repositories
+_skills_ref/
+
+# Logs & Diagnostics
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor & System Artifacts
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Temporary Test Outputs
+scratch/
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/

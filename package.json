@@ -1,0 +1,19 @@
+{
+  "name": "saferoute-pune",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -k -n \"API,COMMUTER,AUTHORITY\" -c \"cyan.bold,green.bold,blue.bold\" \"npm run dev --workspace=apps/api-server\" \"npm run dev --workspace=apps/commuter-web\" \"npm run dev --workspace=apps/authority-web\"",
+    "build": "npm run build --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "lint": "npm run lint --workspaces --if-present"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "typescript": "^5.7.3"
+  }
+}

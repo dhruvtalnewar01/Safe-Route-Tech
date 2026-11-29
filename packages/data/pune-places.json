@@ -1,0 +1,602 @@
+[
+  {
+    "id": "pune-fc-road",
+    "name": "FC Road (Fergusson College)",
+    "category": "college_commercial",
+    "lng": 73.8415,
+    "lat": 18.5246,
+    "ward": "Shivajinagar"
+  },
+  {
+    "id": "pune-jm-road",
+    "name": "JM Road (Jangali Maharaj Road)",
+    "category": "commercial_arterial",
+    "lng": 73.8475,
+    "lat": 18.5284,
+    "ward": "Shivajinagar"
+  },
+  {
+    "id": "pune-shivajinagar-station",
+    "name": "Shivajinagar Railway & Bus Stand",
+    "category": "transit_hub",
+    "lng": 73.8523,
+    "lat": 18.5314,
+    "ward": "Shivajinagar"
+  },
+  {
+    "id": "pune-deccan-gymkhana",
+    "name": "Deccan Gymkhana Bus Station",
+    "category": "transit_hub",
+    "lng": 73.8412,
+    "lat": 18.5167,
+    "ward": "Deccan"
+  },
+  {
+    "id": "pune-kothrud-depot",
+    "name": "Kothrud PMPML Bus Depot",
+    "category": "transit_hub",
+    "lng": 73.8052,
+    "lat": 18.5037,
+    "ward": "Kothrud"
+  },
+  {
+    "id": "pune-paud-road",
+    "name": "Paud Road (More Vidyalaya Chowk)",
+    "category": "arterial",
+    "lng": 73.8184,
+    "lat": 18.5076,
+    "ward": "Kothrud"
+  },
+  {
+    "id": "pune-vanaz-metro",
+    "name": "Vanaz Metro Station",
+    "category": "metro_station",
+    "lng": 73.8039,
+    "lat": 18.5042,
+    "ward": "Kothrud"
+  },
+  {
+    "id": "pune-garware-metro",
+    "name": "Garware College Metro Station",
+    "category": "metro_station",
+    "lng": 73.8341,
+    "lat": 18.5147,
+    "ward": "Deccan"
+  },
+  {
+    "id": "pune-sppu-main-gate",
+    "name": "SPPU (Savitribai Phule Pune University) Main Gate",
+    "category": "university",
+    "lng": 73.8298,
+    "lat": 18.5529,
+    "ward": "Ganeshkhind"
+  },
+  {
+    "id": "pune-coep-tech",
+    "name": "COEP Technological University",
+    "category": "university",
+    "lng": 73.8582,
+    "lat": 18.5298,
+    "ward": "Shivajinagar"
+  },
+  {
+    "id": "pune-symbiosis-viman",
+    "name": "Symbiosis Law & Design Campus Viman Nagar",
+    "category": "university",
+    "lng": 73.9142,
+    "lat": 18.5638,
+    "ward": "Viman Nagar"
+  },
+  {
+    "id": "pune-mit-wpu",
+    "name": "MIT-WPU Campus Paud Road",
+    "category": "university",
+    "lng": 73.8166,
+    "lat": 18.5178,
+    "ward": "Kothrud"
+  },
+  {
+    "id": "pune-cummins-college",
+    "name": "MKSSS Cummins College for Women Karvenagar",
+    "category": "women_college",
+    "lng": 73.8187,
+    "lat": 18.4891,
+    "ward": "Karvenagar"
+  },
+  {
+    "id": "pune-hinjawadi-phase1",
+    "name": "Hinjawadi Phase 1 (Infosys Circle)",
+    "category": "it_park",
+    "lng": 73.7388,
+    "lat": 18.5912,
+    "ward": "Hinjawadi"
+  },
+  {
+    "id": "pune-hinjawadi-phase2",
+    "name": "Hinjawadi Phase 2 (Wipro Circle)",
+    "category": "it_park",
+    "lng": 73.7179,
+    "lat": 18.5969,
+    "ward": "Hinjawadi"
+  },
+  {
+    "id": "pune-hinjawadi-phase3",
+    "name": "Hinjawadi Phase 3 (Tech Mahindra / TCS)",
+    "category": "it_park",
+    "lng": 73.6882,
+    "lat": 18.5766,
+    "ward": "Hinjawadi"
+  },
+  {
+    "id": "pune-wakad-bridge",
+    "name": "Wakad Chowk & Hinjawadi Flyover",
+    "category": "transit_hub",
+    "lng": 73.7634,
+    "lat": 18.5991,
+    "ward": "Wakad"
+  },
+  {
+    "id": "pune-dange-chowk",
+    "name": "Dange Chowk Thergaon",
+    "category": "commercial_arterial",
+    "lng": 73.7842,
+    "lat": 18.6115,
+    "ward": "Thergaon"
+  },
+  {
+    "id": "pune-baner-high-street",
+    "name": "Baner High Street",
+    "category": "commercial_hub",
+    "lng": 73.7742,
+    "lat": 18.5641,
+    "ward": "Baner"
+  },
+  {
+    "id": "pune-balewadi-high-street",
+    "name": "Balewadi High Street",
+    "category": "commercial_hub",
+    "lng": 73.7725,
+    "lat": 18.5724,
+    "ward": "Balewadi"
+  },
+  {
+    "id": "pune-aundh-parihar-chowk",
+    "name": "Aundh Parihar Chowk",
+    "category": "commercial_hub",
+    "lng": 73.8078,
+    "lat": 18.5613,
+    "ward": "Aundh"
+  },
+  {
+    "id": "pune-aundh-iti-road",
+    "name": "Aundh ITI Road",
+    "category": "commercial_arterial",
+    "lng": 73.8115,
+    "lat": 18.5574,
+    "ward": "Aundh"
+  },
+  {
+    "id": "pune-koregaon-park-lane7",
+    "name": "Koregaon Park (North Main Road Lane 7)",
+    "category": "commercial_lifestyle",
+    "lng": 73.8998,
+    "lat": 18.5412,
+    "ward": "Koregaon Park"
+  },
+  {
+    "id": "pune-kalyani-nagar-joggers",
+    "name": "Kalyani Nagar Joggers Park Chowk",
+    "category": "commercial_residential",
+    "lng": 73.9048,
+    "lat": 18.5492,
+    "ward": "Kalyani Nagar"
+  },
+  {
+    "id": "pune-viman-nagar-phoenix",
+    "name": "Phoenix Marketcity Viman Nagar",
+    "category": "shopping_hub",
+    "lng": 73.9168,
+    "lat": 18.5621,
+    "ward": "Viman Nagar"
+  },
+  {
+    "id": "pune-kharadi-eon",
+    "name": "Kharadi EON Free Zone IT Park",
+    "category": "it_park",
+    "lng": 73.9515,
+    "lat": 18.5521,
+    "ward": "Kharadi"
+  },
+  {
+    "id": "pune-magarpatta-city",
+    "name": "Magarpatta City (Tower 4 / Cybercity)",
+    "category": "it_park",
+    "lng": 73.9288,
+    "lat": 18.5135,
+    "ward": "Hadapsar"
+  },
+  {
+    "id": "pune-hadapsar-gadital",
+    "name": "Hadapsar Gadital Bus Station",
+    "category": "transit_hub",
+    "lng": 73.9351,
+    "lat": 18.5028,
+    "ward": "Hadapsar"
+  },
+  {
+    "id": "pune-swargate-stand",
+    "name": "Swargate ST Bus Stand & Metro",
+    "category": "transit_hub",
+    "lng": 73.8584,
+    "lat": 18.5018,
+    "ward": "Swargate"
+  },
+  {
+    "id": "pune-katraj-bus-stand",
+    "name": "Katraj Bus Stand & Rajiv Gandhi Park",
+    "category": "transit_hub",
+    "lng": 73.8569,
+    "lat": 18.4552,
+    "ward": "Katraj"
+  },
+  {
+    "id": "pune-camp-mg-road",
+    "name": "Camp MG Road (East Street / West Street)",
+    "category": "shopping_hub",
+    "lng": 73.8791,
+    "lat": 18.5186,
+    "ward": "Camp"
+  },
+  {
+    "id": "pune-railway-station",
+    "name": "Pune Junction Railway Station",
+    "category": "transit_hub",
+    "lng": 73.8744,
+    "lat": 18.5289,
+    "ward": "Station"
+  },
+  {
+    "id": "pune-yerawada-gunjan",
+    "name": "Yerawada Gunjan Chowk & Metro",
+    "category": "transit_hub",
+    "lng": 73.8872,
+    "lat": 18.5489,
+    "ward": "Yerawada"
+  },
+  {
+    "id": "pune-pashan-sus-road",
+    "name": "Pashan Sus Road Junction",
+    "category": "residential_arterial",
+    "lng": 73.7845,
+    "lat": 18.5428,
+    "ward": "Pashan"
+  },
+  {
+    "id": "pune-sus-hospital",
+    "name": "Sus Valley (Symbiosis Lavale Approach)",
+    "category": "suburban_arterial",
+    "lng": 73.7482,
+    "lat": 18.5476,
+    "ward": "Sus"
+  },
+  {
+    "id": "pune-bavdhan-chandani-chowk",
+    "name": "Chandani Chowk NDA Road Bavdhan",
+    "category": "transit_hub",
+    "lng": 73.7865,
+    "lat": 18.5074,
+    "ward": "Bavdhan"
+  },
+  {
+    "id": "pune-karve-statue",
+    "name": "Karve Statue Chowk Kothrud",
+    "category": "commercial_arterial",
+    "lng": 73.8214,
+    "lat": 18.5021,
+    "ward": "Kothrud"
+  },
+  {
+    "id": "pune-law-college-road",
+    "name": "ILS Law College Road (Chiplunkar Road)",
+    "category": "college_residential",
+    "lng": 73.8291,
+    "lat": 18.5162,
+    "ward": "Deccan"
+  },
+  {
+    "id": "pune-sb-road",
+    "name": "Senapati Bapat Road (ICC Towers / JW Marriott)",
+    "category": "commercial_hub",
+    "lng": 73.8349,
+    "lat": 18.5338,
+    "ward": "Shivajinagar"
+  },
+  {
+    "id": "pune-bhamburda-metro",
+    "name": "Shivajinagar Metro Hub & Civil Court",
+    "category": "metro_station",
+    "lng": 73.8564,
+    "lat": 18.5278,
+    "ward": "Shivajinagar"
+  },
+  {
+    "id": "pune-pmc-bhavan",
+    "name": "PMC Main Bhavan (Shivajinagar)",
+    "category": "civic_hq",
+    "lng": 73.8548,
+    "lat": 18.5251,
+    "ward": "Shivajinagar"
+  },
+  {
+    "id": "pune-ruby-hall-clinic",
+    "name": "Ruby Hall Clinic & Metro Station",
+    "category": "hospital_transit",
+    "lng": 73.8785,
+    "lat": 18.5332,
+    "ward": "Station"
+  },
+  {
+    "id": "pune-bund-garden",
+    "name": "Bund Garden Road & Metro",
+    "category": "transit_arterial",
+    "lng": 73.8821,
+    "lat": 18.5392,
+    "ward": "Sangamwadi"
+  },
+  {
+    "id": "pune-ramwadi-metro",
+    "name": "Ramwadi Metro Station Nagar Road",
+    "category": "metro_station",
+    "lng": 73.9102,
+    "lat": 18.5558,
+    "ward": "Viman Nagar"
+  },
+  {
+    "id": "pune-marunji-hinjawadi",
+    "name": "Marunji Hinjawadi Road",
+    "category": "it_corridor",
+    "lng": 73.7121,
+    "lat": 18.6081,
+    "ward": "Hinjawadi"
+  },
+  {
+    "id": "pune-pimprigaon",
+    "name": "Pimpri Railway Station & Market",
+    "category": "transit_commercial",
+    "lng": 73.7998,
+    "lat": 18.6279,
+    "ward": "PCMC"
+  },
+  {
+    "id": "pune-chinchwad-station",
+    "name": "Chinchwad Gaon & Railway Station",
+    "category": "transit_commercial",
+    "lng": 73.7824,
+    "lat": 18.6341,
+    "ward": "PCMC"
+  },
+  {
+    "id": "pune-bhosari-midc",
+    "name": "Bhosari Pune-Nashik Highway Chowk",
+    "category": "industrial_arterial",
+    "lng": 73.8458,
+    "lat": 18.6258,
+    "ward": "PCMC"
+  },
+  {
+    "id": "pune-nigdi-pradhikaran",
+    "name": "Nigdi Bhakti Shakti Chowk",
+    "category": "transit_hub",
+    "lng": 73.7654,
+    "lat": 18.6534,
+    "ward": "PCMC"
+  },
+  {
+    "id": "pune-kondhwa-khurd",
+    "name": "Kondhwa Khurd (Salunke Vihar Road)",
+    "category": "commercial_residential",
+    "lng": 73.8962,
+    "lat": 18.4795,
+    "ward": "Kondhwa"
+  },
+  {
+    "id": "pune-nibm-road",
+    "name": "NIBM Road (Cloud 9 Junction)",
+    "category": "residential_arterial",
+    "lng": 73.9012,
+    "lat": 18.4735,
+    "ward": "Kondhwa"
+  },
+  {
+    "id": "pune-wanowrie-command",
+    "name": "Wanowrie Command Hospital",
+    "category": "hospital_residential",
+    "lng": 73.8954,
+    "lat": 18.4981,
+    "ward": "Wanowrie"
+  },
+  {
+    "id": "pune-fatima-nagar",
+    "name": "Fatima Nagar Junction Solapur Road",
+    "category": "commercial_arterial",
+    "lng": 73.9024,
+    "lat": 18.5048,
+    "ward": "Wanowrie"
+  },
+  {
+    "id": "pune-vimantal-airport",
+    "name": "Pune International Airport Lohegaon",
+    "category": "transit_hub",
+    "lng": 73.9197,
+    "lat": 18.5822,
+    "ward": "Lohegaon"
+  },
+  {
+    "id": "pune-tingre-nagar",
+    "name": "Tingre Nagar Dhanori Road",
+    "category": "residential_arterial",
+    "lng": 73.8891,
+    "lat": 18.5721,
+    "ward": "Dhanori"
+  },
+  {
+    "id": "pune-vishrantwadi-chowk",
+    "name": "Vishrantwadi Chowk Alandi Road",
+    "category": "transit_hub",
+    "lng": 73.8741,
+    "lat": 18.5684,
+    "ward": "Vishrantwadi"
+  },
+  {
+    "id": "pune-dhankawadi-balaji",
+    "name": "Dhankawadi Balaji Nagar",
+    "category": "residential_arterial",
+    "lng": 73.8542,
+    "lat": 18.4745,
+    "ward": "Dhankawadi"
+  },
+  {
+    "id": "pune-sinhagad-road-manik-baug",
+    "name": "Sinhagad Road (Manik Baug / Anand Nagar)",
+    "category": "commercial_arterial",
+    "lng": 73.8242,
+    "lat": 18.4789,
+    "ward": "Sinhagad Road"
+  },
+  {
+    "id": "pune-dhayari-phata",
+    "name": "Dhayari Phata Sinhagad Road",
+    "category": "residential_arterial",
+    "lng": 73.8091,
+    "lat": 18.4624,
+    "ward": "Sinhagad Road"
+  },
+  {
+    "id": "pune-warje-flyover",
+    "name": "Warje Malwadi Flyover Chowk",
+    "category": "transit_hub",
+    "lng": 73.7994,
+    "lat": 18.4841,
+    "ward": "Warje"
+  },
+  {
+    "id": "pmc-govt-0",
+    "name": "Post office (Lokmanya Nagar)",
+    "category": "government_civic",
+    "lng": 73.846568,
+    "lat": 18.50396,
+    "ward": "Pune"
+  },
+  {
+    "id": "pmc-govt-9",
+    "name": "Police Adhishak Karyalay Pune Gramin (Opp St Joseph High School)",
+    "category": "government_civic",
+    "lng": 73.82232,
+    "lat": 18.541438,
+    "ward": "Pune"
+  },
+  {
+    "id": "pmc-govt-20",
+    "name": "Ghorpadi Police Station (Telecom Colony)",
+    "category": "government_civic",
+    "lng": 73.895436,
+    "lat": 18.526041,
+    "ward": "Pune"
+  },
+  {
+    "id": "pmc-govt-28",
+    "name": "Hadapsar I.E Post Office, (Hadapsar Industrial Estate)",
+    "category": "government_civic",
+    "lng": 73.917297,
+    "lat": 18.507921,
+    "ward": "Pune"
+  },
+  {
+    "id": "pmc-govt-30",
+    "name": "Post Office Khadakwasala (R.S) Pune 411024 (Sinhagad Rd)",
+    "category": "government_civic",
+    "lng": 73.785595,
+    "lat": 18.445183,
+    "ward": "Pune"
+  },
+  {
+    "id": "pmc-govt-45",
+    "name": "Yeravada Post Office (Maharashtra Cooperative Housing Society)",
+    "category": "government_civic",
+    "lng": 73.891954,
+    "lat": 18.56019,
+    "ward": "Pune"
+  },
+  {
+    "id": "pmc-govt-52",
+    "name": "Shivaji Nagar Post Office (Near Telephone Exchange)",
+    "category": "government_civic",
+    "lng": 73.850589,
+    "lat": 18.527483,
+    "ward": "Pune"
+  },
+  {
+    "id": "pmc-govt-75",
+    "name": "Kondhwa Police Station (Near Shantai Bhaji Mandai Kausar Baug)",
+    "category": "government_civic",
+    "lng": 73.890889,
+    "lat": 18.465937,
+    "ward": "Pune"
+  },
+  {
+    "id": "pmc-govt-78",
+    "name": "Srpf (State Reserved Police Force) (No 2)",
+    "category": "government_civic",
+    "lng": 73.907481,
+    "lat": 18.498606,
+    "ward": "Pune"
+  },
+  {
+    "id": "pmc-govt-89",
+    "name": "Camp Police Station (Church Path)",
+    "category": "government_civic",
+    "lng": 73.875736,
+    "lat": 18.522129,
+    "ward": "Pune"
+  },
+  {
+    "id": "pmc-govt-97",
+    "name": "Nanded Post Office Pune Sinhgadh Road (138/1)",
+    "category": "government_civic",
+    "lng": 73.798096,
+    "lat": 18.456038,
+    "ward": "Pune"
+  },
+  {
+    "id": "pmc-govt-102",
+    "name": "Post Office Pune University (Pune University)",
+    "category": "government_civic",
+    "lng": 73.826324,
+    "lat": 18.55438,
+    "ward": "Pune"
+  },
+  {
+    "id": "pmc-govt-112",
+    "name": "Pune Police Commissioner Office (Sadhu Vaswani Road)",
+    "category": "government_civic",
+    "lng": 73.875083,
+    "lat": 18.521648,
+    "ward": "Pune"
+  },
+  {
+    "id": "pmc-govt-118",
+    "name": "India Post (Karve Putala)",
+    "category": "government_civic",
+    "lng": 73.814955,
+    "lat": 18.501859,
+    "ward": "Pune"
+  },
+  {
+    "id": "pmc-govt-141",
+    "name": "Assistant Commissioner Of Police Office (Swargate Division)",
+    "category": "government_civic",
+    "lng": 73.859715,
+    "lat": 18.500668,
+    "ward": "Pune"
+  }
+]

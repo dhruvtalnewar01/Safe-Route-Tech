@@ -1,0 +1,36 @@
+name: SafeRoute Pune CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: 'npm'
+
+      - name: Install Monorepo Dependencies
+        run: npm ci
+
+      - name: Build Core Geospatial Package (@saferoute/data)
+        run: npm run build --workspace=packages/data
+
+      - name: Build API Server & Realtime Engine (@saferoute/api-server)
+        run: npm run build --workspace=apps/api-server
+
+      - name: Build Commuter Web Application (@saferoute/commuter-web)
+        run: npm run build --workspace=apps/commuter-web
+
+      - name: Build Authority Command Web Application (@saferoute/authority-web)
+        run: npm run build --workspace=apps/authority-web

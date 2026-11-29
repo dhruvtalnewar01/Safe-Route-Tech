@@ -1,0 +1,452 @@
+{
+  "fc-to-kothrud": {
+    "origin": {
+      "name": "FC Road (Fergusson College)",
+      "coords": [
+        73.8415,
+        18.5246
+      ]
+    },
+    "destination": {
+      "name": "Kothrud PMPML Bus Depot",
+      "coords": [
+        73.8052,
+        18.5037
+      ]
+    },
+    "routes": [
+      {
+        "id": "route-fc-kothrud-lit",
+        "name": "High-Visibility Arterial: FC Road → Karve Road → Paud Road",
+        "corridorType": "safe",
+        "label": "High-Visibility Corridor · 94% Lit · 28 Open Shops · 3 Help Points",
+        "distanceMeters": 4620,
+        "durationSeconds": 680,
+        "lightingScore": 94,
+        "openShopsCount": 28,
+        "helpPointsCount": 3,
+        "hazardFlagsCount": 0,
+        "explanation": "Primary commercial arterial along Karve Road with continuous LED illumination, operational CCTV feeds, and active commercial storefronts open past 23:00.",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              73.8415,
+              18.5246
+            ],
+            [
+              73.8412,
+              18.5195
+            ],
+            [
+              73.8395,
+              18.5162
+            ],
+            [
+              73.8341,
+              18.5147
+            ],
+            [
+              73.8272,
+              18.5115
+            ],
+            [
+              73.8214,
+              18.5082
+            ],
+            [
+              73.8152,
+              18.5065
+            ],
+            [
+              73.8095,
+              18.5048
+            ],
+            [
+              73.8052,
+              18.5037
+            ]
+          ]
+        }
+      },
+      {
+        "id": "route-fc-kothrud-caution",
+        "name": "Canal & Backroad Alternative: Law College Rd → Rambaug Colony",
+        "corridorType": "caution",
+        "label": "Moderate Corridor · 71% Lit · 9 Open Shops · 1 Help Point",
+        "distanceMeters": 4410,
+        "durationSeconds": 650,
+        "lightingScore": 71,
+        "openShopsCount": 9,
+        "helpPointsCount": 1,
+        "hazardFlagsCount": 1,
+        "explanation": "Residential cut-through route with lower ambient pedestrian density and sporadic dark canopy spots along canal boundary.",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              73.8415,
+              18.5246
+            ],
+            [
+              73.8375,
+              18.5218
+            ],
+            [
+              73.8291,
+              18.5162
+            ],
+            [
+              73.8245,
+              18.5122
+            ],
+            [
+              73.8182,
+              18.5074
+            ],
+            [
+              73.8115,
+              18.5045
+            ],
+            [
+              73.8052,
+              18.5037
+            ]
+          ]
+        }
+      },
+      {
+        "id": "route-fc-kothrud-danger",
+        "name": "Hillside Secluded Path: Vetal Tekdi Footpath Cut",
+        "corridorType": "danger",
+        "label": "High-Caution Corridor · 36% Lit · 1 Open Shop · 0 Help Points",
+        "distanceMeters": 3980,
+        "durationSeconds": 720,
+        "lightingScore": 36,
+        "openShopsCount": 1,
+        "helpPointsCount": 0,
+        "hazardFlagsCount": 2,
+        "explanation": "Unlit unpaved hillside footpath with zero streetlighting, blind vegetation bends, and absent mobile data reception. Avoid late night.",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              73.8415,
+              18.5246
+            ],
+            [
+              73.8324,
+              18.5241
+            ],
+            [
+              73.8242,
+              18.5215
+            ],
+            [
+              73.8165,
+              18.5152
+            ],
+            [
+              73.8098,
+              18.5085
+            ],
+            [
+              73.8052,
+              18.5037
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  "hinjawadi-to-wakad": {
+    "origin": {
+      "name": "Hinjawadi Phase 2 (Wipro Circle)",
+      "coords": [
+        73.7179,
+        18.5969
+      ]
+    },
+    "destination": {
+      "name": "Wakad Chowk & Hinjawadi Flyover",
+      "coords": [
+        73.7634,
+        18.5991
+      ]
+    },
+    "routes": [
+      {
+        "id": "route-hinj-wakad-lit",
+        "name": "High-Visibility Corridor: Shivaji Chowk Main Highway",
+        "corridorType": "safe",
+        "label": "High-Visibility Corridor · 91% Lit · 32 Open Shops · 2 Help Points",
+        "distanceMeters": 5850,
+        "durationSeconds": 790,
+        "lightingScore": 91,
+        "openShopsCount": 32,
+        "helpPointsCount": 2,
+        "hazardFlagsCount": 0,
+        "explanation": "Main Hinjawadi-Wakad expressway with uninterrupted overhead sodium masts, continuous security patrols, and high vehicular visibility.",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              73.7179,
+              18.5969
+            ],
+            [
+              73.7285,
+              18.5942
+            ],
+            [
+              73.7388,
+              18.5912
+            ],
+            [
+              73.7482,
+              18.5938
+            ],
+            [
+              73.7554,
+              18.5972
+            ],
+            [
+              73.7634,
+              18.5991
+            ]
+          ]
+        }
+      },
+      {
+        "id": "route-hinj-wakad-danger",
+        "name": "Maan-Bhoirwadi Service Backroad",
+        "corridorType": "danger",
+        "label": "High-Caution Corridor · 42% Lit · 3 Open Shops · 0 Help Points",
+        "distanceMeters": 6420,
+        "durationSeconds": 910,
+        "lightingScore": 42,
+        "openShopsCount": 3,
+        "helpPointsCount": 0,
+        "hazardFlagsCount": 2,
+        "explanation": "Narrow unlit service lane with heavy construction debris, dead streetlights, and reported stray dog packs.",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              73.7179,
+              18.5969
+            ],
+            [
+              73.7212,
+              18.6045
+            ],
+            [
+              73.7345,
+              18.6092
+            ],
+            [
+              73.7505,
+              18.6085
+            ],
+            [
+              73.7592,
+              18.6032
+            ],
+            [
+              73.7634,
+              18.5991
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  "sppu-to-aundh": {
+    "origin": {
+      "name": "SPPU Main Gate",
+      "coords": [
+        73.8298,
+        18.5529
+      ]
+    },
+    "destination": {
+      "name": "Aundh Parihar Chowk",
+      "coords": [
+        73.8078,
+        18.5613
+      ]
+    },
+    "routes": [
+      {
+        "id": "route-sppu-aundh-lit",
+        "name": "High-Visibility Corridor: Ganeshkhind Rd → Parihar Chowk",
+        "corridorType": "safe",
+        "label": "High-Visibility Corridor · 95% Lit · 24 Open Shops · 2 Help Points",
+        "distanceMeters": 2840,
+        "durationSeconds": 420,
+        "lightingScore": 95,
+        "openShopsCount": 24,
+        "helpPointsCount": 2,
+        "hazardFlagsCount": 0,
+        "explanation": "Direct well-lit corridor with wide continuous footpaths, functional streetlights, and prominent police chowki oversight.",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              73.8298,
+              18.5529
+            ],
+            [
+              73.8234,
+              18.5552
+            ],
+            [
+              73.8165,
+              18.5582
+            ],
+            [
+              73.8112,
+              18.5601
+            ],
+            [
+              73.8078,
+              18.5613
+            ]
+          ]
+        }
+      },
+      {
+        "id": "route-sppu-aundh-caution",
+        "name": "University Campus Interior Woods Path",
+        "corridorType": "danger",
+        "label": "High-Caution Corridor · 28% Lit · 0 Open Shops · 0 Help Points",
+        "distanceMeters": 2520,
+        "durationSeconds": 480,
+        "lightingScore": 28,
+        "openShopsCount": 0,
+        "helpPointsCount": 0,
+        "hazardFlagsCount": 1,
+        "explanation": "Internal university wooded paths are strictly locked after 20:00 and completely unlit with zero emergency points.",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              73.8298,
+              18.5529
+            ],
+            [
+              73.8252,
+              18.5588
+            ],
+            [
+              73.8195,
+              18.5624
+            ],
+            [
+              73.8124,
+              18.5638
+            ],
+            [
+              73.8078,
+              18.5613
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  "viman-to-koregaon": {
+    "origin": {
+      "name": "Phoenix Marketcity Viman Nagar",
+      "coords": [
+        73.9168,
+        18.5621
+      ]
+    },
+    "destination": {
+      "name": "Koregaon Park (North Main Road Lane 7)",
+      "coords": [
+        73.8998,
+        18.5412
+      ]
+    },
+    "routes": [
+      {
+        "id": "route-viman-kp-lit",
+        "name": "High-Visibility Corridor: Kalyani Nagar Bridge → North Main Rd",
+        "corridorType": "safe",
+        "label": "High-Visibility Corridor · 92% Lit · 21 Open Shops · 2 Help Points",
+        "distanceMeters": 3750,
+        "durationSeconds": 560,
+        "lightingScore": 92,
+        "openShopsCount": 21,
+        "helpPointsCount": 2,
+        "hazardFlagsCount": 0,
+        "explanation": "Wide bridge corridor crossing Mula-Mutha river with modern high-mast lighting and active night dining establishments.",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              73.9168,
+              18.5621
+            ],
+            [
+              73.9112,
+              18.5574
+            ],
+            [
+              73.9055,
+              18.5512
+            ],
+            [
+              73.9032,
+              18.5468
+            ],
+            [
+              73.8998,
+              18.5412
+            ]
+          ]
+        }
+      },
+      {
+        "id": "route-viman-kp-caution",
+        "name": "Bund Garden Bund Weir Cut-Through",
+        "corridorType": "caution",
+        "label": "Moderate Corridor · 68% Lit · 6 Open Shops · 1 Help Point",
+        "distanceMeters": 4120,
+        "durationSeconds": 630,
+        "lightingScore": 68,
+        "openShopsCount": 6,
+        "helpPointsCount": 1,
+        "hazardFlagsCount": 1,
+        "explanation": "Riverbed bund approach road with occasional shadow pockets beneath tree overhangs and sparse foot-traffic late night.",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              73.9168,
+              18.5621
+            ],
+            [
+              73.9085,
+              18.5592
+            ],
+            [
+              73.8995,
+              18.5541
+            ],
+            [
+              73.8942,
+              18.5482
+            ],
+            [
+              73.8998,
+              18.5412
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

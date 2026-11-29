@@ -1,0 +1,537 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "corridor-hinjawadi-ph2-3",
+      "properties": {
+        "id": "corridor-hinjawadi-ph2-3",
+        "corridorName": "Hinjawadi Phase 2–3 Outer Connector",
+        "riskScore": 94,
+        "severity": 5,
+        "rootCause": "7 consecutive dead solar masts, unmonitored cab pick-up zones",
+        "activeReports": 18,
+        "status": "active",
+        "ward": "Hinjawadi IT Corridor"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.7179,
+            18.5969
+          ],
+          [
+            73.7121,
+            18.5932
+          ],
+          [
+            73.7045,
+            18.5885
+          ],
+          [
+            73.6962,
+            18.5832
+          ],
+          [
+            73.6882,
+            18.5766
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "corridor-sus-pashan",
+      "properties": {
+        "id": "corridor-sus-pashan",
+        "corridorName": "Sus–Pashan Bypass Foothills",
+        "riskScore": 88,
+        "severity": 4,
+        "rootCause": "Hill slope blind curves, zero overhead luminaires after 21:00",
+        "activeReports": 12,
+        "status": "active",
+        "ward": "Pashan / Sus"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.7482,
+            18.5476
+          ],
+          [
+            73.7592,
+            18.5452
+          ],
+          [
+            73.7712,
+            18.5438
+          ],
+          [
+            73.7845,
+            18.5428
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "corridor-sangamwadi-underpass",
+      "properties": {
+        "id": "corridor-sangamwadi-underpass",
+        "corridorName": "Sangamwadi–Yerawada Riverbed Underpass",
+        "riskScore": 92,
+        "severity": 5,
+        "rootCause": "Deep shadow trap beneath dual-bridge piers, flickering amber lights",
+        "activeReports": 15,
+        "status": "active",
+        "ward": "Sangamwadi / Yerawada"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.8741,
+            18.5365
+          ],
+          [
+            73.8802,
+            18.5415
+          ],
+          [
+            73.8845,
+            18.5458
+          ],
+          [
+            73.8872,
+            18.5489
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "corridor-kharadi-canal",
+      "properties": {
+        "id": "corridor-kharadi-canal",
+        "corridorName": "Kharadi Bypass Canal Road",
+        "riskScore": 86,
+        "severity": 4,
+        "rootCause": "5 failed pole lamps along service canal, absent sidewalk continuity",
+        "activeReports": 14,
+        "status": "active",
+        "ward": "Kharadi / Nagar Road"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.9412,
+            18.5445
+          ],
+          [
+            73.9482,
+            18.5489
+          ],
+          [
+            73.9515,
+            18.5521
+          ],
+          [
+            73.9568,
+            18.5562
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "corridor-katraj-kondhwa",
+      "properties": {
+        "id": "corridor-katraj-kondhwa",
+        "corridorName": "Katraj–Kondhwa Bypass Link",
+        "riskScore": 96,
+        "severity": 5,
+        "rootCause": "Heavy freight blind curves, broken high-mast junction lamps",
+        "activeReports": 22,
+        "status": "active",
+        "ward": "Katraj / Kondhwa"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.8569,
+            18.4552
+          ],
+          [
+            73.8685,
+            18.4592
+          ],
+          [
+            73.8812,
+            18.4665
+          ],
+          [
+            73.8962,
+            18.4795
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "corridor-sppu-flyover",
+      "properties": {
+        "id": "corridor-sppu-flyover",
+        "corridorName": "Pune University Flyover Blind Underbelly",
+        "riskScore": 89,
+        "severity": 4,
+        "rootCause": "Inactive underside floodlights, pedestrian subway shadow pocket",
+        "activeReports": 17,
+        "status": "active",
+        "ward": "Ganeshkhind / Aundh"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.8349,
+            18.5465
+          ],
+          [
+            73.8302,
+            18.5524
+          ],
+          [
+            73.8234,
+            18.5552
+          ],
+          [
+            73.8165,
+            18.5582
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "corridor-paud-gujrat",
+      "properties": {
+        "id": "corridor-paud-gujrat",
+        "corridorName": "Paud Road Gujrat Colony Service Cut",
+        "riskScore": 72,
+        "severity": 3,
+        "rootCause": "Broken chamber covers, dark bus shelter with overgrown tree canopy",
+        "activeReports": 8,
+        "status": "active",
+        "ward": "Kothrud"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.8184,
+            18.5076
+          ],
+          [
+            73.8122,
+            18.5068
+          ],
+          [
+            73.8075,
+            18.5052
+          ],
+          [
+            73.8052,
+            18.5037
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "corridor-hadapsar-flyover",
+      "properties": {
+        "id": "corridor-hadapsar-flyover",
+        "corridorName": "Hadapsar Magarpatta Flyover Sub-Structure",
+        "riskScore": 85,
+        "severity": 4,
+        "rootCause": "Zero functional streetlights beneath pillars, noisy heavy traffic mask",
+        "activeReports": 16,
+        "status": "active",
+        "ward": "Hadapsar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.9245,
+            18.5122
+          ],
+          [
+            73.9318,
+            18.5082
+          ],
+          [
+            73.9351,
+            18.5028
+          ],
+          [
+            73.9402,
+            18.4985
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "corridor-shivajinagar-subway",
+      "properties": {
+        "id": "corridor-shivajinagar-subway",
+        "corridorName": "Shivajinagar North Rail Subway Corridor",
+        "riskScore": 78,
+        "severity": 3,
+        "rootCause": "Recurring unauthorized loitering, flickering LED fixture",
+        "activeReports": 11,
+        "status": "patrolling",
+        "ward": "Shivajinagar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.8505,
+            18.5295
+          ],
+          [
+            73.8532,
+            18.5322
+          ],
+          [
+            73.8562,
+            18.5345
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "corridor-baner-hill-edge",
+      "properties": {
+        "id": "corridor-baner-hill-edge",
+        "corridorName": "Baner Hill Perimeter Foothills Trail",
+        "riskScore": 82,
+        "severity": 4,
+        "rootCause": "Unpaved boundary road with zero lamp poles, no mobile signal",
+        "activeReports": 9,
+        "status": "active",
+        "ward": "Baner"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.7845,
+            18.5512
+          ],
+          [
+            73.7785,
+            18.5582
+          ],
+          [
+            73.7742,
+            18.5641
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "corridor-viman-nagar-backlane",
+      "properties": {
+        "id": "corridor-viman-nagar-backlane",
+        "corridorName": "Viman Nagar Symbiosis Hostel Back-Lane",
+        "riskScore": 68,
+        "severity": 3,
+        "rootCause": "Dim yellow sodium lights, blind turn behind commercial complex",
+        "activeReports": 7,
+        "status": "active",
+        "ward": "Viman Nagar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.9105,
+            18.5682
+          ],
+          [
+            73.9142,
+            18.5638
+          ],
+          [
+            73.9168,
+            18.5621
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "corridor-swargate-subway",
+      "properties": {
+        "id": "corridor-swargate-subway",
+        "corridorName": "Swargate Jedhe Chowk Flyover Underside",
+        "riskScore": 84,
+        "severity": 4,
+        "rootCause": "Unlit pedestrian crossings amidst heavy bus turning zones",
+        "activeReports": 13,
+        "status": "active",
+        "ward": "Swargate"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.8545,
+            18.5035
+          ],
+          [
+            73.8584,
+            18.5018
+          ],
+          [
+            73.8615,
+            18.4985
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "corridor-kothrud-warje-canal",
+      "properties": {
+        "id": "corridor-kothrud-warje-canal",
+        "corridorName": "Kothrud–Warje Mutha Right Canal Trail",
+        "riskScore": 87,
+        "severity": 4,
+        "rootCause": "Narrow unbarricaded canal pathway, dense tree overhangs, no lights",
+        "activeReports": 12,
+        "status": "active",
+        "ward": "Kothrud / Warje"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.8052,
+            18.5037
+          ],
+          [
+            73.8012,
+            18.4945
+          ],
+          [
+            73.7994,
+            18.4841
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "corridor-wakad-dange-service",
+      "properties": {
+        "id": "corridor-wakad-dange-service",
+        "corridorName": "Wakad Bridge–Dange Chowk Service Strip",
+        "riskScore": 75,
+        "severity": 3,
+        "rootCause": "Unlit highway feeder lane, illegal debris dumping",
+        "activeReports": 8,
+        "status": "active",
+        "ward": "Wakad / Thergaon"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.7634,
+            18.5991
+          ],
+          [
+            73.7715,
+            18.6042
+          ],
+          [
+            73.7842,
+            18.6115
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "corridor-chandani-chowk-bypass",
+      "properties": {
+        "id": "corridor-chandani-chowk-bypass",
+        "corridorName": "Chandani Chowk NDA Hill Bypass Link",
+        "riskScore": 91,
+        "severity": 5,
+        "rootCause": "Steep unlit curves, blind merge into highway with zero lighting",
+        "activeReports": 14,
+        "status": "active",
+        "ward": "Bavdhan"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.7865,
+            18.5074
+          ],
+          [
+            73.7792,
+            18.5145
+          ],
+          [
+            73.7712,
+            18.5225
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "corridor-aundh-canal-road",
+      "properties": {
+        "id": "corridor-aundh-canal-road",
+        "corridorName": "Shivajinagar–Aundh Riverside Canal Road",
+        "riskScore": 81,
+        "severity": 4,
+        "rootCause": "Secluded riverbank stretch, dead streetlamp circuit",
+        "activeReports": 10,
+        "status": "active",
+        "ward": "Aundh"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.8291,
+            18.5412
+          ],
+          [
+            73.8214,
+            18.5492
+          ],
+          [
+            73.8115,
+            18.5574
+          ]
+        ]
+      }
+    }
+  ]
+}

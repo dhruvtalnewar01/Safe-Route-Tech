@@ -1,0 +1,2119 @@
+{
+  "hotspots": [
+    {
+      "id": "rep-photo-contrib-216568ee",
+      "title": "DARK STRETCH AUDITED · High-Visibility Corridor (via Main Arterial)",
+      "category": "broken_streetlight",
+      "severity": "high",
+      "description": "The street exhibits severe darkness with minimal illumination, posing visibility hazards. Audited via commuter street photography (~6 lux · Severe Darkness).",
+      "lng": 73.841511,
+      "lat": 18.524656,
+      "ward": "Pune Central Division",
+      "corroborationCount": 2,
+      "status": "active",
+      "source": "commuter_verified",
+      "createdAt": "2026-11-29T12:12:09.069Z",
+      "expiresAt": "2026-12-06T12:12:09.069Z",
+      "pmcTicketId": "PMC-ELEC-6309"
+    },
+    {
+      "id": "rep-e740bfd7",
+      "title": "Broken Streetlight Near FC Road",
+      "category": "broken_streetlight",
+      "severity": "medium",
+      "description": "A broken streetlight has been reported near FC Road / Deccan Corridor, leading to low visibility and potential road hazards for commuters.",
+      "lng": 73.8415,
+      "lat": 18.5246,
+      "ward": "Pune Central Division",
+      "corroborationCount": 1,
+      "status": "active",
+      "source": "commuter_verified",
+      "createdAt": "2026-11-29T12:03:28.708Z",
+      "expiresAt": "2026-12-13T12:03:28.708Z",
+      "pmcTicketId": "PMC-2026-4503"
+    },
+    {
+      "id": "hotspot-felt-off-clust-1795952034782-627",
+      "title": "COLLECTIVE PATTERN ALERT · 3+ COMMUTERS FELT UNSAFE",
+      "category": "harassment_loitering",
+      "severity": "high",
+      "description": "Discomfort quorum triggered near FC Road by 3+ independent women commuters within 60 minutes. Cues reported: Unlit Corner, Staring / Loitering, Isolated Stretch. Zero PII logged.",
+      "lng": 73.8415,
+      "lat": 18.5246,
+      "ward": "Pune Central Active Watch",
+      "corroborationCount": 3,
+      "status": "active",
+      "source": "commuter_verified",
+      "createdAt": "2026-11-29T11:34:06.538Z",
+      "expiresAt": "2026-11-30T11:34:06.538Z",
+      "pmcTicketId": "COLL-ALERT-4461"
+    },
+    {
+      "id": "rep-9b59f2d2",
+      "title": "Broken Streetlight Near FC Road",
+      "category": "broken_streetlight",
+      "severity": "medium",
+      "description": "A broken streetlight has been reported near FC Road / Deccan Corridor, leading to low visibility and potential road hazards for commuters.",
+      "lng": 73.8415,
+      "lat": 18.5246,
+      "ward": "Pune Central Division",
+      "corroborationCount": 1,
+      "status": "active",
+      "source": "commuter_verified",
+      "createdAt": "2026-11-29T10:41:05.260Z",
+      "expiresAt": "2026-12-13T10:41:05.260Z",
+      "pmcTicketId": "PMC-2026-2205"
+    },
+    {
+      "id": "hotspot-sos-sos-e3a0f723",
+      "title": "ERSS 112 DISTRESS ALERT · COMMUTER-9649",
+      "category": "harassment_loitering",
+      "severity": "critical",
+      "description": "Immediate Priority 1 Dispatch requested via Phantom Shield Stealth Trigger at coordinates [73.8415, 18.5246]. Zero PII logged.",
+      "lng": 73.8415,
+      "lat": 18.5246,
+      "ward": "Active Distress Zone",
+      "corroborationCount": 1,
+      "status": "active",
+      "source": "erss_distress",
+      "createdAt": "2026-11-29T10:37:51.822Z",
+      "expiresAt": "2026-11-30T10:37:51.824Z",
+      "pmcTicketId": "SOS-112-6110"
+    },
+    {
+      "id": "hotspot-sos-sos-8a082f33",
+      "title": "ERSS 112 DISTRESS ALERT · COMMUTER-5983",
+      "category": "harassment_loitering",
+      "severity": "critical",
+      "description": "Immediate Priority 1 Dispatch requested via Phantom Shield Stealth Trigger at coordinates [73.8415, 18.5246]. Zero PII logged.",
+      "lng": 73.8415,
+      "lat": 18.5246,
+      "ward": "Active Distress Zone",
+      "corroborationCount": 1,
+      "status": "triaged",
+      "source": "erss_distress",
+      "createdAt": "2026-11-29T10:12:14.558Z",
+      "expiresAt": "2026-11-30T10:12:14.564Z",
+      "pmcTicketId": "SOS-112-6858"
+    },
+    {
+      "id": "hotspot-sos-sos-ed386648",
+      "title": "ERSS 112 DISTRESS ALERT · COMMUTER-6070",
+      "category": "harassment_loitering",
+      "severity": "critical",
+      "description": "Immediate Priority 1 Dispatch requested via Phantom Shield Stealth Trigger at coordinates [73.8415, 18.5246]. Zero PII logged.",
+      "lng": 73.8415,
+      "lat": 18.5246,
+      "ward": "Active Distress Zone",
+      "corroborationCount": 1,
+      "status": "triaged",
+      "source": "erss_distress",
+      "createdAt": "2026-11-29T09:40:51.601Z",
+      "expiresAt": "2026-11-30T09:40:51.605Z",
+      "pmcTicketId": "SOS-112-4141"
+    },
+    {
+      "id": "rep-05f8e264",
+      "title": "Low Visibility at Dark Bus Stop in Kothrud",
+      "category": "dark_bus_stop",
+      "severity": "medium",
+      "description": "A dark bus stop has been reported near Kothrud, leading to low visibility and potential road hazards for commuters.",
+      "lng": 73.8052,
+      "lat": 18.5037,
+      "ward": "Pune Central Division",
+      "corroborationCount": 1,
+      "status": "active",
+      "source": "commuter_verified",
+      "createdAt": "2026-11-29T09:21:14.174Z",
+      "expiresAt": "2026-12-13T09:21:14.174Z",
+      "pmcTicketId": "PMC-2026-4235"
+    },
+    {
+      "id": "hotspot-sos-sos-a4ee3d85",
+      "title": "ERSS 112 DISTRESS ALERT · COMMUTER-4522",
+      "category": "harassment_loitering",
+      "severity": "critical",
+      "description": "Immediate Priority 1 Dispatch requested via Phantom Shield Stealth Trigger at coordinates [73.8415, 18.5246]. Zero PII logged.",
+      "lng": 73.8415,
+      "lat": 18.5246,
+      "ward": "Active Distress Zone",
+      "corroborationCount": 1,
+      "status": "active",
+      "source": "erss_distress",
+      "createdAt": "2026-11-29T09:21:02.562Z",
+      "expiresAt": "2026-11-30T09:21:02.563Z",
+      "pmcTicketId": "SOS-112-6745"
+    },
+    {
+      "id": "rep-ea3a8445",
+      "title": "Low Visibility at Dark Bus Stop near FC Road",
+      "category": "dark_bus_stop",
+      "severity": "medium",
+      "description": "A dark bus stop has been reported near FC Road / Deccan Corridor, leading to low visibility and potential road hazards for commuters.",
+      "lng": 73.8415,
+      "lat": 18.5246,
+      "ward": "Pune Central Division",
+      "corroborationCount": 1,
+      "status": "active",
+      "source": "commuter_verified",
+      "createdAt": "2026-11-29T09:20:22.767Z",
+      "expiresAt": "2026-12-13T09:20:22.767Z",
+      "pmcTicketId": "PMC-2026-4032"
+    },
+    {
+      "id": "rep-7cc22583",
+      "title": "Low Visibility at Bus Stop in Kothrud",
+      "category": "dark_bus_stop",
+      "severity": "medium",
+      "description": "A dark bus stop has been reported near Kothrud, leading to low visibility and potential road hazards for commuters.",
+      "lng": 73.8052,
+      "lat": 18.5037,
+      "ward": "Pune Central Division",
+      "corroborationCount": 1,
+      "status": "active",
+      "source": "commuter_verified",
+      "createdAt": "2026-11-29T09:18:53.071Z",
+      "expiresAt": "2026-12-13T09:18:53.071Z",
+      "pmcTicketId": "PMC-2026-6247"
+    },
+    {
+      "id": "hotspot-sos-sos-b8320c07",
+      "title": "ERSS 112 DISTRESS ALERT · COMMUTER-7273",
+      "category": "harassment_loitering",
+      "severity": "critical",
+      "description": "Immediate Priority 1 Dispatch requested via Phantom Shield Stealth Trigger at coordinates [73.8415, 18.5246]. Zero PII logged.",
+      "lng": 73.8415,
+      "lat": 18.5246,
+      "ward": "Active Distress Zone",
+      "corroborationCount": 1,
+      "status": "active",
+      "source": "erss_distress",
+      "createdAt": "2026-11-29T09:18:41.908Z",
+      "expiresAt": "2026-11-30T09:18:41.909Z",
+      "pmcTicketId": "SOS-112-6581"
+    },
+    {
+      "id": "hotspot-sos-sos-249cea72",
+      "title": "ERSS 112 DISTRESS ALERT · COMMUTER-2814",
+      "category": "harassment_loitering",
+      "severity": "critical",
+      "description": "Immediate Priority 1 Dispatch requested via Phantom Shield Stealth Trigger at coordinates [73.8415, 18.5246]. Zero PII logged.",
+      "lng": 73.8415,
+      "lat": 18.5246,
+      "ward": "Active Distress Zone",
+      "corroborationCount": 1,
+      "status": "active",
+      "source": "erss_distress",
+      "createdAt": "2026-11-29T09:17:36.097Z",
+      "expiresAt": "2026-11-30T09:17:36.098Z",
+      "pmcTicketId": "SOS-112-9924"
+    },
+    {
+      "id": "rep-11c56ebb",
+      "title": "Insufficient Lighting Near Garware College",
+      "category": "dark_bus_stop",
+      "severity": "medium",
+      "description": "There are no lights near Garware College, leading to poor visibility and safety concerns for commuters.",
+      "lng": 73.8415,
+      "lat": 18.5246,
+      "ward": "Pune Central",
+      "corroborationCount": 1,
+      "status": "active",
+      "source": "commuter_verified",
+      "createdAt": "2026-11-29T09:10:10.414Z",
+      "expiresAt": "2026-12-13T09:10:10.414Z",
+      "pmcTicketId": "PMC-2026-7710"
+    },
+    {
+      "id": "hotspot-sos-sos-59576bb5",
+      "title": "ERSS 112 DISTRESS ALERT · COMMUTER-2856",
+      "category": "harassment_loitering",
+      "severity": "critical",
+      "description": "Immediate Priority 1 Dispatch requested via Phantom Shield Stealth Trigger at coordinates [73.8415, 18.5246]. Zero PII logged.",
+      "lng": 73.8415,
+      "lat": 18.5246,
+      "ward": "Active Distress Zone",
+      "corroborationCount": 1,
+      "status": "active",
+      "source": "erss_distress",
+      "createdAt": "2026-11-29T09:08:45.042Z",
+      "expiresAt": "2026-11-30T09:08:45.047Z",
+      "pmcTicketId": "SOS-112-6273"
+    },
+    {
+      "id": "hotspot-sos-sos-f5496a09",
+      "title": "ERSS 112 DISTRESS ALERT · COMMUTER-4979",
+      "category": "harassment_loitering",
+      "severity": "critical",
+      "description": "Immediate Priority 1 Dispatch requested via Phantom Shield Stealth Trigger at coordinates [73.8415, 18.5246]. Zero PII logged.",
+      "lng": 73.8415,
+      "lat": 18.5246,
+      "ward": "Active Distress Zone",
+      "corroborationCount": 1,
+      "status": "triaged",
+      "source": "erss_distress",
+      "createdAt": "2026-11-29T09:00:17.117Z",
+      "expiresAt": "2026-11-30T09:00:17.117Z",
+      "pmcTicketId": "PMC-2026-4868"
+    },
+    {
+      "id": "hotspot-sos-sos-b9ab0164",
+      "title": "ERSS 112 DISTRESS ALERT · COMMUTER-5248",
+      "category": "harassment_loitering",
+      "severity": "critical",
+      "description": "Immediate Priority 1 Dispatch requested via Phantom Shield Stealth Trigger at coordinates [73.8415, 18.5246]. Zero PII logged.",
+      "lng": 73.8415,
+      "lat": 18.5246,
+      "ward": "Active Distress Zone",
+      "corroborationCount": 1,
+      "status": "active",
+      "source": "erss_distress",
+      "createdAt": "2026-11-29T08:59:59.608Z",
+      "expiresAt": "2026-11-30T08:59:59.609Z",
+      "pmcTicketId": "SOS-112-8417"
+    },
+    {
+      "id": "hotspot-sos-sos-25465594",
+      "title": "ERSS 112 DISTRESS ALERT · COMMUTER-3009",
+      "category": "harassment_loitering",
+      "severity": "critical",
+      "description": "Immediate Priority 1 Dispatch requested via Phantom Shield Stealth Trigger at coordinates [73.8415, 18.5246]. Zero PII logged.",
+      "lng": 73.8415,
+      "lat": 18.5246,
+      "ward": "Active Distress Zone",
+      "corroborationCount": 1,
+      "status": "active",
+      "source": "erss_distress",
+      "createdAt": "2026-11-29T08:59:31.063Z",
+      "expiresAt": "2026-11-30T08:59:31.065Z",
+      "pmcTicketId": "SOS-112-7621"
+    },
+    {
+      "id": "hotspot-sos-sos-bbef29d4",
+      "title": "ERSS 112 DISTRESS ALERT · COMMUTER-4974",
+      "category": "harassment_loitering",
+      "severity": "critical",
+      "description": "Immediate Priority 1 Dispatch requested via Phantom Shield Stealth Trigger at coordinates [73.8415, 18.5246]. Zero PII logged.",
+      "lng": 73.8415,
+      "lat": 18.5246,
+      "ward": "Active Distress Zone",
+      "corroborationCount": 1,
+      "status": "active",
+      "source": "erss_distress",
+      "createdAt": "2026-11-29T08:59:18.642Z",
+      "expiresAt": "2026-11-30T08:59:18.643Z",
+      "pmcTicketId": "SOS-112-7886"
+    },
+    {
+      "id": "hotspot-sos-sos-6885e989",
+      "title": "ERSS 112 DISTRESS ALERT · COMMUTER-3471",
+      "category": "harassment_loitering",
+      "severity": "critical",
+      "description": "Immediate Priority 1 Dispatch requested via Phantom Shield Stealth Trigger at coordinates [73.8415, 18.5246]. Zero PII logged.",
+      "lng": 73.8415,
+      "lat": 18.5246,
+      "ward": "Active Distress Zone",
+      "corroborationCount": 1,
+      "status": "active",
+      "source": "erss_distress",
+      "createdAt": "2026-11-29T08:58:41.867Z",
+      "expiresAt": "2026-11-30T08:58:41.868Z",
+      "pmcTicketId": "SOS-112-6017"
+    },
+    {
+      "id": "hotspot-sos-sos-8af2f4f8",
+      "title": "ERSS 112 DISTRESS ALERT · COMMUTER-3896",
+      "category": "harassment_loitering",
+      "severity": "critical",
+      "description": "Immediate Priority 1 Dispatch requested via Phantom Shield Stealth Trigger at coordinates [73.8415, 18.5246]. Zero PII logged.",
+      "lng": 73.8415,
+      "lat": 18.5246,
+      "ward": "Active Distress Zone",
+      "corroborationCount": 1,
+      "status": "active",
+      "source": "erss_distress",
+      "createdAt": "2026-11-29T08:58:20.921Z",
+      "expiresAt": "2026-11-30T08:58:20.922Z",
+      "pmcTicketId": "SOS-112-3581"
+    },
+    {
+      "id": "hotspot-sos-sos-53710827",
+      "title": "ERSS 112 DISTRESS ALERT · COMMUTER-7679",
+      "category": "harassment_loitering",
+      "severity": "critical",
+      "description": "Immediate Priority 1 Dispatch requested via Phantom Shield Stealth Trigger at coordinates [73.8415, 18.5246]. Zero PII logged.",
+      "lng": 73.8415,
+      "lat": 18.5246,
+      "ward": "Active Distress Zone",
+      "corroborationCount": 1,
+      "status": "active",
+      "source": "erss_distress",
+      "createdAt": "2026-11-29T08:57:51.062Z",
+      "expiresAt": "2026-11-30T08:57:51.063Z",
+      "pmcTicketId": "SOS-112-8401"
+    },
+    {
+      "id": "rep-b0a94c40",
+      "title": "Pedestrian Infrastructure Hazard Reported",
+      "category": "broken_footpath",
+      "severity": "medium",
+      "description": "A commuter has reported a hazard related to the pedestrian infrastructure, specifically a broken footpath that poses a risk to pedestrians.",
+      "lng": 73.8567,
+      "lat": 18.5204,
+      "ward": "Pune Central Division",
+      "corroborationCount": 1,
+      "status": "active",
+      "source": "commuter_verified",
+      "createdAt": "2026-11-29T08:57:11.269Z",
+      "expiresAt": "2026-12-13T08:57:11.269Z",
+      "pmcTicketId": "PMC-2026-1716"
+    },
+    {
+      "id": "hotspot-sos-sos-4130688b",
+      "title": "ERSS 112 DISTRESS ALERT · COMMUTER-4068",
+      "category": "harassment_loitering",
+      "severity": "critical",
+      "description": "Immediate Priority 1 Dispatch requested via Phantom Shield Stealth Trigger at coordinates [73.8415, 18.5246]. Zero PII logged.",
+      "lng": 73.8415,
+      "lat": 18.5246,
+      "ward": "Active Distress Zone",
+      "corroborationCount": 1,
+      "status": "resolved",
+      "source": "erss_distress",
+      "createdAt": "2026-11-29T08:42:00.298Z",
+      "expiresAt": "2026-11-30T08:42:00.299Z",
+      "pmcTicketId": "SOS-112-3386"
+    },
+    {
+      "id": "hotspot-sos-sos-06f43020",
+      "title": "ERSS 112 DISTRESS ALERT · COMMUTER-8104",
+      "category": "harassment_loitering",
+      "severity": "critical",
+      "description": "Immediate Priority 1 Dispatch requested via Phantom Shield Stealth Trigger at coordinates [73.8415, 18.5246]. Zero PII logged.",
+      "lng": 73.8415,
+      "lat": 18.5246,
+      "ward": "Active Distress Zone",
+      "corroborationCount": 1,
+      "status": "active",
+      "source": "erss_distress",
+      "createdAt": "2026-11-29T08:38:25.846Z",
+      "expiresAt": "2026-11-30T08:38:25.849Z",
+      "pmcTicketId": "SOS-112-5129"
+    },
+    {
+      "id": "rep-b2bfa8aa",
+      "title": "Pedestrian Infrastructure Hazard Reported",
+      "category": "broken_footpath",
+      "severity": "medium",
+      "description": "A commuter has reported a hazard related to the pedestrian infrastructure, specifically a broken footpath that poses a risk to pedestrians.",
+      "lng": 73.8567,
+      "lat": 18.5204,
+      "ward": "Pune Central Division",
+      "corroborationCount": 1,
+      "status": "triaged",
+      "source": "commuter_verified",
+      "createdAt": "2026-11-29T08:11:43.685Z",
+      "expiresAt": "2026-12-13T08:11:43.685Z",
+      "pmcTicketId": "PMC-2026-6470"
+    },
+    {
+      "id": "hotspot-sos-sos-151f5414",
+      "title": "ERSS 112 DISTRESS ALERT · COMMUTER-5040",
+      "category": "harassment_loitering",
+      "severity": "critical",
+      "description": "Immediate Priority 1 Dispatch requested via Phantom Shield Stealth Trigger at coordinates [73.8415, 18.5246]. Zero PII logged.",
+      "lng": 73.8415,
+      "lat": 18.5246,
+      "ward": "Active Distress Zone",
+      "corroborationCount": 1,
+      "status": "resolved",
+      "source": "erss_distress",
+      "createdAt": "2026-11-29T07:59:33.839Z",
+      "expiresAt": "2026-11-30T07:59:33.840Z",
+      "pmcTicketId": "SOS-112-9126"
+    },
+    {
+      "id": "rep-3475be03",
+      "title": "Broken Sodium Lamp and Unlit Bus Stand Near Fergusson College",
+      "category": "broken_streetlight",
+      "severity": "medium",
+      "description": "Near Fergusson College gate, there is a broken sodium lamp and an unlit bus stand.",
+      "lng": 73.8422,
+      "lat": 18.5238,
+      "ward": "Shivajinagar",
+      "corroborationCount": 1,
+      "status": "active",
+      "source": "commuter_verified",
+      "createdAt": "2026-11-29T07:59:33.832Z",
+      "expiresAt": "2026-12-13T07:59:33.832Z",
+      "pmcTicketId": "PMC-2026-9302"
+    },
+    {
+      "id": "hotspot-uni-underpass",
+      "title": "Pune University Flyover Blind Underpass",
+      "category": "blind_underpass",
+      "severity": "high",
+      "description": "Unlit pedestrian subway area underneath Ganeshkhind flyover junction. Inactive overhead luminaires create severe shadow trap between 21:00 and 05:00.",
+      "lng": 73.8302,
+      "lat": 18.5524,
+      "ward": "Ganeshkhind / Aundh",
+      "corroborationCount": 18,
+      "status": "active",
+      "source": "commuter_verified",
+      "createdAt": "2026-11-28T22:15:00.000Z",
+      "expiresAt": "2026-12-15T22:15:00.000Z",
+      "pmcTicketId": "PMC-2026-7841"
+    },
+    {
+      "id": "hotspot-kharadi-bypass-dark",
+      "title": "Kharadi Bypass Secluded Canal Stretch",
+      "category": "broken_streetlight",
+      "severity": "high",
+      "description": "5 consecutive failed pole lamps along the service canal road connecting Mundhwa-Kharadi bridge to EON IT Phase 2. Zero pedestrian footfall after 22:30.",
+      "lng": 73.9482,
+      "lat": 18.5489,
+      "ward": "Kharadi / Nagar Road",
+      "corroborationCount": 14,
+      "status": "active",
+      "source": "commuter_verified",
+      "createdAt": "2026-11-29T01:30:00.000Z",
+      "expiresAt": "2026-12-16T01:30:00.000Z",
+      "pmcTicketId": "PMC-2026-7892"
+    },
+    {
+      "id": "hotspot-hinjawadi-ph2-backroad",
+      "title": "Hinjawadi Phase 2 Wipro Backroad",
+      "category": "dark_bus_stop",
+      "severity": "critical",
+      "description": "Dark PMPML waiting shelter with broken solar mast lamp and dense foliage encroachment. Multiple solo female employees reported feeling unsafe waiting for cabs.",
+      "lng": 73.7145,
+      "lat": 18.5982,
+      "ward": "Hinjawadi",
+      "corroborationCount": 26,
+      "status": "active",
+      "source": "commuter_verified",
+      "createdAt": "2026-11-29T03:10:00.000Z",
+      "expiresAt": "2026-12-16T03:10:00.000Z",
+      "pmcTicketId": "PMC-2026-7910"
+    },
+    {
+      "id": "hotspot-hinjawadi-maan-turn",
+      "title": "Hinjawadi Phase 3 Maan Village Curve",
+      "category": "broken_streetlight",
+      "severity": "critical",
+      "description": "8 unpowered street lamps on high-speed bend leading to Tech Mahindra campus. Extreme low visibility after midnight shift change.",
+      "lng": 73.6924,
+      "lat": 18.5798,
+      "ward": "Hinjawadi",
+      "corroborationCount": 21,
+      "status": "active",
+      "source": "commuter_verified",
+      "createdAt": "2026-11-28T23:45:00.000Z",
+      "expiresAt": "2026-12-15T23:45:00.000Z",
+      "pmcTicketId": "PMC-2026-7922"
+    },
+    {
+      "id": "hotspot-sus-pass-trail",
+      "title": "Sus Valley Foothills Secluded Bend",
+      "category": "dark_bus_stop",
+      "severity": "high",
+      "description": "Unlit gravel shoulder with dark bus shelter. Solitary female commuters reporting loitering individuals near abandoned stall.",
+      "lng": 73.7542,
+      "lat": 18.5462,
+      "ward": "Sus",
+      "corroborationCount": 16,
+      "status": "active",
+      "source": "commuter_verified",
+      "createdAt": "2026-11-29T00:20:00.000Z",
+      "expiresAt": "2026-12-16T00:20:00.000Z",
+      "pmcTicketId": "PMC-2026-7833"
+    },
+    {
+      "id": "hotspot-sangamwadi-riverbed",
+      "title": "Sangamwadi Bridge Pedestrian Pier Underpass",
+      "category": "blind_underpass",
+      "severity": "critical",
+      "description": "Severe lighting blackout underneath bridge spans. Completely unlit 200m walkway linking Sangamwadi chowk to Yerawada Gunjan stop.",
+      "lng": 73.8824,
+      "lat": 18.5432,
+      "ward": "Sangamwadi",
+      "corroborationCount": 24,
+      "status": "active",
+      "source": "commuter_verified",
+      "createdAt": "2026-11-29T02:00:00.000Z",
+      "expiresAt": "2026-12-16T02:00:00.000Z",
+      "pmcTicketId": "PMC-2026-7935"
+    },
+    {
+      "id": "hotspot-katraj-tunnel-service",
+      "title": "Katraj Old Tunnel Service Road Stretch",
+      "category": "broken_streetlight",
+      "severity": "critical",
+      "description": "800m unlit stretch on winding downhill grade. Heavy blind curves with no mobile signal and no functional streetlamps.",
+      "lng": 73.8542,
+      "lat": 18.4502,
+      "ward": "Katraj",
+      "corroborationCount": 22,
+      "status": "active",
+      "source": "commuter_verified",
+      "createdAt": "2026-11-27T23:30:00.000Z",
+      "expiresAt": "2026-12-14T23:30:00.000Z",
+      "pmcTicketId": "PMC-2026-7788"
+    },
+    {
+      "id": "hotspot-katraj-kondhwa-junction",
+      "title": "Katraj-Kondhwa Ghat Dark Merge Point",
+      "category": "blind_underpass",
+      "severity": "high",
+      "description": "Dead sodium high-mast fixture at intersection. Freight trucks parking in unlit lanes obstructing sightlines for walking commuters.",
+      "lng": 73.8765,
+      "lat": 18.4628,
+      "ward": "Kondhwa",
+      "corroborationCount": 15,
+      "status": "active",
+      "source": "commuter_verified",
+      "createdAt": "2026-11-28T21:40:00.000Z",
+      "expiresAt": "2026-12-15T21:40:00.000Z",
+      "pmcTicketId": "PMC-2026-7871"
+    },
+    {
+      "id": "hotspot-hadapsar-flyover-base",
+      "title": "Hadapsar Magarpatta Flyover Underbelly",
+      "category": "blind_underpass",
+      "severity": "high",
+      "description": "Zero functional streetlights beneath the dual-carriage flyover pillars. High heavy vehicle noise masking surroundings.",
+      "lng": 73.9318,
+      "lat": 18.5082,
+      "ward": "Hadapsar",
+      "corroborationCount": 16,
+      "status": "active",
+      "source": "commuter_verified",
+      "createdAt": "2026-11-28T21:05:00.000Z",
+      "expiresAt": "2026-12-15T21:05:00.000Z",
+      "pmcTicketId": "PMC-2026-7856"
+    },
+    {
+      "id": "hotspot-shivaji-subway",
+      "title": "Shivajinagar Station North Subway Corridor",
+      "category": "harassment_loitering",
+      "severity": "medium",
+      "description": "Recurring unauthorized loitering near unmonitored ticket exit gate towards Wakdewadi. Flickering LED strip causing intermittent dark periods.",
+      "lng": 73.8532,
+      "lat": 18.5322,
+      "ward": "Shivajinagar",
+      "corroborationCount": 11,
+      "status": "triaged",
+      "source": "osint_prior",
+      "createdAt": "2026-11-27T19:45:00.000Z",
+      "expiresAt": "2026-12-14T19:45:00.000Z",
+      "pmcTicketId": "PMC-2026-7721"
+    },
+    {
+      "id": "hotspot-kothrud-paud-footpath",
+      "title": "Paud Road Gujrat Colony Uneven Broken Footpath",
+      "category": "broken_footpath",
+      "severity": "medium",
+      "description": "Chamber slab displaced causing trip hazard into road lane. Open construction pit with no reflective barricades.",
+      "lng": 73.8122,
+      "lat": 18.5068,
+      "ward": "Kothrud",
+      "corroborationCount": 8,
+      "status": "active",
+      "source": "commuter_verified",
+      "createdAt": "2026-11-28T16:20:00.000Z",
+      "expiresAt": "2026-12-15T16:20:00.000Z",
+      "pmcTicketId": "PMC-2026-7815"
+    },
+    {
+      "id": "hotspot-kothrud-warje-canal",
+      "title": "Kothrud-Warje Right Bank Canal Pathway",
+      "category": "broken_streetlight",
+      "severity": "high",
+      "description": "Narrow pedestrian walkway along canal with zero illumination. Heavy vegetation overgrowth, isolated after 20:30.",
+      "lng": 73.8025,
+      "lat": 18.4982,
+      "ward": "Kothrud",
+      "corroborationCount": 14,
+      "status": "active",
+      "source": "commuter_verified",
+      "createdAt": "2026-11-28T18:15:00.000Z",
+      "expiresAt": "2026-12-15T18:15:00.000Z",
+      "pmcTicketId": "PMC-2026-7848"
+    },
+    {
+      "id": "hotspot-baner-hill-foothills",
+      "title": "Baner Hill Access Road Dark Corner",
+      "category": "dark_bus_stop",
+      "severity": "high",
+      "description": "Unlit corner near biodiversity park approach. Zero public transit presence after 21:00.",
+      "lng": 73.7762,
+      "lat": 18.5612,
+      "ward": "Baner",
+      "corroborationCount": 10,
+      "status": "active",
+      "source": "commuter_verified",
+      "createdAt": "2026-11-29T00:45:00.000Z",
+      "expiresAt": "2026-12-16T00:45:00.000Z",
+      "pmcTicketId": "PMC-2026-7880"
+    },
+    {
+      "id": "hotspot-viman-symbiosis-alley",
+      "title": "Symbiosis Hostel to CCD Lane Viman Nagar",
+      "category": "broken_streetlight",
+      "severity": "medium",
+      "description": "Flickering sodium lamp near student residential lane intersection. Triage in progress by PMC electrical team.",
+      "lng": 73.9128,
+      "lat": 18.5645,
+      "ward": "Viman Nagar",
+      "corroborationCount": 9,
+      "status": "triaged",
+      "source": "commuter_verified",
+      "createdAt": "2026-11-28T20:00:00.000Z",
+      "expiresAt": "2026-12-15T20:00:00.000Z",
+      "pmcTicketId": "PMC-2026-7860"
+    },
+    {
+      "id": "hotspot-viman-airport-perimeter",
+      "title": "Viman Nagar Air Force Perimeter Service Lane",
+      "category": "broken_streetlight",
+      "severity": "high",
+      "description": "6 dead street lamps bordering airport boundary wall. Extremely dark and unmonitored pedestrian path.",
+      "lng": 73.9185,
+      "lat": 18.5712,
+      "ward": "Viman Nagar",
+      "corroborationCount": 13,
+      "status": "active",
+      "source": "commuter_verified",
+      "createdAt": "2026-11-28T22:30:00.000Z",
+      "expiresAt": "2026-12-15T22:30:00.000Z",
+      "pmcTicketId": "PMC-2026-7889"
+    },
+    {
+      "id": "hotspot-swargate-jedhe-subway",
+      "title": "Swargate Jedhe Chowk Flyover Dark Cut",
+      "category": "blind_underpass",
+      "severity": "high",
+      "description": "Unlit gap between bus terminal exit and metro feeder path. Commuters report tripping over broken pavement.",
+      "lng": 73.8562,
+      "lat": 18.5022,
+      "ward": "Swargate",
+      "corroborationCount": 17,
+      "status": "active",
+      "source": "commuter_verified",
+      "createdAt": "2026-11-29T01:15:00.000Z",
+      "expiresAt": "2026-12-16T01:15:00.000Z",
+      "pmcTicketId": "PMC-2026-7901"
+    },
+    {
+      "id": "hotspot-swargate-market-lane",
+      "title": "Swargate Laxmi Road Cross Connector",
+      "category": "harassment_loitering",
+      "severity": "medium",
+      "description": "Secluded narrow lane connecting parking depot. Reported loitering and absent illumination after 21:30.",
+      "lng": 73.8595,
+      "lat": 18.5055,
+      "ward": "Swargate",
+      "corroborationCount": 8,
+      "status": "active",
+      "source": "commuter_verified",
+      "createdAt": "2026-11-28T19:50:00.000Z",
+      "expiresAt": "2026-12-15T19:50:00.000Z",
+      "pmcTicketId": "PMC-2026-7829"
+    },
+    {
+      "id": "hotspot-wakad-bridge-underbelly",
+      "title": "Wakad Hinjawadi Flyover Underpass Loop",
+      "category": "blind_underpass",
+      "severity": "critical",
+      "description": "High-mast lights completely non-functional. Dark pedestrian crossing under expressway ramp where solo commuters change transport.",
+      "lng": 73.7652,
+      "lat": 18.5985,
+      "ward": "Wakad",
+      "corroborationCount": 23,
+      "status": "active",
+      "source": "commuter_verified",
+      "createdAt": "2026-11-29T02:40:00.000Z",
+      "expiresAt": "2026-12-16T02:40:00.000Z",
+      "pmcTicketId": "PMC-2026-7928"
+    },
+    {
+      "id": "hotspot-dange-chowk-feeder",
+      "title": "Dange Chowk Thergaon Canal Bank Path",
+      "category": "broken_footpath",
+      "severity": "medium",
+      "description": "Broken sidewalk slabs, open storm drain with no warning markers, unlit at night.",
+      "lng": 73.7812,
+      "lat": 18.6085,
+      "ward": "Thergaon",
+      "corroborationCount": 7,
+      "status": "active",
+      "source": "commuter_verified",
+      "createdAt": "2026-11-28T17:30:00.000Z",
+      "expiresAt": "2026-12-15T17:30:00.000Z",
+      "pmcTicketId": "PMC-2026-7819"
+    },
+    {
+      "id": "hotspot-chandani-chowk-tunnel",
+      "title": "Chandani Chowk NDA Road Service Bypass",
+      "category": "broken_streetlight",
+      "severity": "critical",
+      "description": "Under-construction flyover ramps left without lighting. Debris on unpaved footpath creating hazard for commuters.",
+      "lng": 73.7825,
+      "lat": 18.5105,
+      "ward": "Bavdhan",
+      "corroborationCount": 19,
+      "status": "active",
+      "source": "commuter_verified",
+      "createdAt": "2026-11-28T22:00:00.000Z",
+      "expiresAt": "2026-12-15T22:00:00.000Z",
+      "pmcTicketId": "PMC-2026-7878"
+    },
+    {
+      "id": "hotspot-aundh-canal-trail",
+      "title": "Aundh Parihar Chowk to University Canal Trail",
+      "category": "harassment_loitering",
+      "severity": "high",
+      "description": "Dense riverside trees with dead streetlight wiring. Commuters report groups loitering near secluded bridge footing.",
+      "lng": 73.8165,
+      "lat": 18.5528,
+      "ward": "Aundh",
+      "corroborationCount": 14,
+      "status": "active",
+      "source": "commuter_verified",
+      "createdAt": "2026-11-29T01:00:00.000Z",
+      "expiresAt": "2026-12-16T01:00:00.000Z",
+      "pmcTicketId": "PMC-2026-7898"
+    },
+    {
+      "id": "hotspot-fc-goodluck-subway",
+      "title": "FC Road to Deccan Gymkhana Back-Alley",
+      "category": "broken_footpath",
+      "severity": "low",
+      "description": "Uneven paving stones near bus stop shelter. Tripped commuter reported earlier; well illuminated by adjacent cafes.",
+      "lng": 73.8432,
+      "lat": 18.5188,
+      "ward": "Deccan",
+      "corroborationCount": 4,
+      "status": "active",
+      "source": "commuter_verified",
+      "createdAt": "2026-11-29T08:30:00.000Z",
+      "expiresAt": "2026-12-16T08:30:00.000Z",
+      "pmcTicketId": "PMC-2026-7940"
+    },
+    {
+      "id": "hotspot-jm-balgandharva-lane",
+      "title": "JM Road Balgandharva Riverside Footpath",
+      "category": "broken_streetlight",
+      "severity": "medium",
+      "description": "Three ornamental post lamps out of order along riverfront promenade.",
+      "lng": 73.8495,
+      "lat": 18.5242,
+      "ward": "Shivajinagar",
+      "corroborationCount": 6,
+      "status": "triaged",
+      "source": "commuter_verified",
+      "createdAt": "2026-11-28T19:10:00.000Z",
+      "expiresAt": "2026-12-15T19:10:00.000Z",
+      "pmcTicketId": "PMC-2026-7822"
+    },
+    {
+      "id": "hotspot-camp-east-street-lane",
+      "title": "Camp East Street Secluded Parking Stretch",
+      "category": "harassment_loitering",
+      "severity": "medium",
+      "description": "Dark stretch behind government dispensary. Solitary parking with inactive sodium lights.",
+      "lng": 73.8825,
+      "lat": 18.5145,
+      "ward": "Camp",
+      "corroborationCount": 9,
+      "status": "active",
+      "source": "commuter_verified",
+      "createdAt": "2026-11-28T21:15:00.000Z",
+      "expiresAt": "2026-12-15T21:15:00.000Z",
+      "pmcTicketId": "PMC-2026-7865"
+    },
+    {
+      "id": "hotspot-kondhwa-salunke-vihar",
+      "title": "Salunke Vihar Road Secluded Curve",
+      "category": "broken_streetlight",
+      "severity": "medium",
+      "description": "Intermittent streetlight blackouts near defense colony boundary.",
+      "lng": 73.8985,
+      "lat": 18.4842,
+      "ward": "Kondhwa",
+      "corroborationCount": 7,
+      "status": "active",
+      "source": "commuter_verified",
+      "createdAt": "2026-11-28T20:40:00.000Z",
+      "expiresAt": "2026-12-15T20:40:00.000Z",
+      "pmcTicketId": "PMC-2026-7852"
+    },
+    {
+      "id": "hotspot-ruby-hall-station-cut",
+      "title": "Ruby Hall to Pune Station Rail Cut",
+      "category": "blind_underpass",
+      "severity": "high",
+      "description": "Narrow pedestrian subway with damaged LED casing. Dense late-night train passenger movement.",
+      "lng": 73.8748,
+      "lat": 18.5305,
+      "ward": "Station",
+      "corroborationCount": 15,
+      "status": "active",
+      "source": "commuter_verified",
+      "createdAt": "2026-11-29T01:50:00.000Z",
+      "expiresAt": "2026-12-16T01:50:00.000Z",
+      "pmcTicketId": "PMC-2026-7915"
+    },
+    {
+      "id": "hotspot-kharadi-eon-ph2-backgate",
+      "title": "Kharadi EON Phase 2 East Perimeter Gate",
+      "category": "dark_bus_stop",
+      "severity": "high",
+      "description": "Unlit auto stand and bus waiting shelter outside tech park perimeter. Female IT professionals report zero lighting after 22:00.",
+      "lng": 73.9582,
+      "lat": 18.5575,
+      "ward": "Kharadi",
+      "corroborationCount": 19,
+      "status": "active",
+      "source": "commuter_verified",
+      "createdAt": "2026-11-28T23:10:00.000Z",
+      "expiresAt": "2026-12-15T23:10:00.000Z",
+      "pmcTicketId": "PMC-2026-7885"
+    },
+    {
+      "id": "hotspot-magarpatta-tower4-alley",
+      "title": "Magarpatta South Gate Service Road",
+      "category": "broken_footpath",
+      "severity": "low",
+      "description": "Dislodged paving blocks near boundary wall pedestrian gate.",
+      "lng": 73.9265,
+      "lat": 18.5095,
+      "ward": "Hadapsar",
+      "corroborationCount": 5,
+      "status": "resolved",
+      "source": "commuter_verified",
+      "createdAt": "2026-11-27T16:00:00.000Z",
+      "expiresAt": "2026-12-14T16:00:00.000Z",
+      "pmcTicketId": "PMC-2026-7710"
+    }
+  ],
+  "distressAlerts": [
+    {
+      "id": "sos-e3a0f723",
+      "type": "sos_distress",
+      "timestamp": "2026-11-29T10:37:51.822Z",
+      "lng": 73.8415,
+      "lat": 18.5246,
+      "accuracyMeters": 8,
+      "emergencyType": "Phantom Shield Stealth Corner Trigger (WhatsApp Dispatched)",
+      "hashSignature": "0x2237596ce2883b66",
+      "status": "active",
+      "anonymousId": "COMMUTER-9649"
+    },
+    {
+      "id": "sos-8a082f33",
+      "type": "sos_distress",
+      "timestamp": "2026-11-29T10:12:14.558Z",
+      "lng": 73.8415,
+      "lat": 18.5246,
+      "accuracyMeters": 8,
+      "emergencyType": "Phantom Shield Stealth Corner Trigger (WhatsApp Dispatched)",
+      "hashSignature": "0xc937342ed5e85689",
+      "status": "active",
+      "anonymousId": "COMMUTER-5983"
+    },
+    {
+      "id": "sos-ed386648",
+      "type": "sos_distress",
+      "timestamp": "2026-11-29T09:40:51.601Z",
+      "lng": 73.8415,
+      "lat": 18.5246,
+      "accuracyMeters": 8,
+      "emergencyType": "Phantom Shield Stealth Corner Trigger (WhatsApp Dispatched)",
+      "hashSignature": "0x54b129fef65c58dc",
+      "status": "active",
+      "anonymousId": "COMMUTER-6070"
+    },
+    {
+      "id": "sos-a4ee3d85",
+      "type": "sos_distress",
+      "timestamp": "2026-11-29T09:21:02.562Z",
+      "lng": 73.8415,
+      "lat": 18.5246,
+      "accuracyMeters": 8,
+      "emergencyType": "Phantom Shield Stealth Corner Trigger (WhatsApp Dispatched)",
+      "hashSignature": "0x6c98a1ca845c8a2e",
+      "status": "active",
+      "anonymousId": "COMMUTER-4522"
+    },
+    {
+      "id": "sos-b8320c07",
+      "type": "sos_distress",
+      "timestamp": "2026-11-29T09:18:41.908Z",
+      "lng": 73.8415,
+      "lat": 18.5246,
+      "accuracyMeters": 8,
+      "emergencyType": "Phantom Shield Stealth Corner Trigger (WhatsApp Dispatched)",
+      "hashSignature": "0x229fb176f77cd4d1",
+      "status": "active",
+      "anonymousId": "COMMUTER-7273"
+    },
+    {
+      "id": "sos-249cea72",
+      "type": "sos_distress",
+      "timestamp": "2026-11-29T09:17:36.097Z",
+      "lng": 73.8415,
+      "lat": 18.5246,
+      "accuracyMeters": 8,
+      "emergencyType": "Phantom Shield Stealth Corner Trigger (WhatsApp Dispatched)",
+      "hashSignature": "0xba30eddbc486d9c5",
+      "status": "active",
+      "anonymousId": "COMMUTER-2814"
+    },
+    {
+      "id": "sos-59576bb5",
+      "type": "sos_distress",
+      "timestamp": "2026-11-29T09:08:45.042Z",
+      "lng": 73.8415,
+      "lat": 18.5246,
+      "accuracyMeters": 8,
+      "emergencyType": "Phantom Shield Stealth Corner Trigger (WhatsApp Dispatched)",
+      "hashSignature": "0x0aa77fc45021ce46",
+      "status": "active",
+      "anonymousId": "COMMUTER-2856"
+    },
+    {
+      "id": "sos-f5496a09",
+      "type": "sos_distress",
+      "timestamp": "2026-11-29T09:00:17.117Z",
+      "lng": 73.8415,
+      "lat": 18.5246,
+      "accuracyMeters": 8,
+      "emergencyType": "Phantom Shield Stealth Corner Trigger (WhatsApp Dispatched)",
+      "hashSignature": "0xac6b109b15797b68",
+      "status": "active",
+      "anonymousId": "COMMUTER-4979"
+    },
+    {
+      "id": "sos-b9ab0164",
+      "type": "sos_distress",
+      "timestamp": "2026-11-29T08:59:59.608Z",
+      "lng": 73.8415,
+      "lat": 18.5246,
+      "accuracyMeters": 8,
+      "emergencyType": "Phantom Shield Stealth Corner Trigger (WhatsApp Dispatched)",
+      "hashSignature": "0x97cedb4b8c00445b",
+      "status": "active",
+      "anonymousId": "COMMUTER-5248"
+    },
+    {
+      "id": "sos-25465594",
+      "type": "sos_distress",
+      "timestamp": "2026-11-29T08:59:31.063Z",
+      "lng": 73.8415,
+      "lat": 18.5246,
+      "accuracyMeters": 8,
+      "emergencyType": "Phantom Shield Stealth Corner Trigger (WhatsApp Dispatched)",
+      "hashSignature": "0x5f7ce73b21a7df0d",
+      "status": "active",
+      "anonymousId": "COMMUTER-3009"
+    },
+    {
+      "id": "sos-bbef29d4",
+      "type": "sos_distress",
+      "timestamp": "2026-11-29T08:59:18.642Z",
+      "lng": 73.8415,
+      "lat": 18.5246,
+      "accuracyMeters": 8,
+      "emergencyType": "Phantom Shield Stealth Corner Trigger (WhatsApp Dispatched)",
+      "hashSignature": "0xc47106870305b6f2",
+      "status": "active",
+      "anonymousId": "COMMUTER-4974"
+    },
+    {
+      "id": "sos-6885e989",
+      "type": "sos_distress",
+      "timestamp": "2026-11-29T08:58:41.867Z",
+      "lng": 73.8415,
+      "lat": 18.5246,
+      "accuracyMeters": 8,
+      "emergencyType": "Phantom Shield Stealth Corner Trigger (WhatsApp Dispatched)",
+      "hashSignature": "0x7502ed2add9c6ed6",
+      "status": "active",
+      "anonymousId": "COMMUTER-3471"
+    },
+    {
+      "id": "sos-8af2f4f8",
+      "type": "sos_distress",
+      "timestamp": "2026-11-29T08:58:20.921Z",
+      "lng": 73.8415,
+      "lat": 18.5246,
+      "accuracyMeters": 8,
+      "emergencyType": "Phantom Shield Stealth Corner Trigger (WhatsApp Dispatched)",
+      "hashSignature": "0xadfe58247aa5f2cf",
+      "status": "active",
+      "anonymousId": "COMMUTER-3896"
+    },
+    {
+      "id": "sos-53710827",
+      "type": "sos_distress",
+      "timestamp": "2026-11-29T08:57:51.062Z",
+      "lng": 73.8415,
+      "lat": 18.5246,
+      "accuracyMeters": 8,
+      "emergencyType": "Phantom Shield Stealth Corner Trigger (WhatsApp Dispatched)",
+      "hashSignature": "0x0be8e583960fa0ae",
+      "status": "active",
+      "anonymousId": "COMMUTER-7679"
+    },
+    {
+      "id": "sos-4130688b",
+      "type": "sos_distress",
+      "timestamp": "2026-11-29T08:42:00.298Z",
+      "lng": 73.8415,
+      "lat": 18.5246,
+      "accuracyMeters": 8,
+      "emergencyType": "Phantom Shield Stealth Corner Trigger (WhatsApp Dispatched)",
+      "hashSignature": "0x125565ee4c1b44a4",
+      "status": "active",
+      "anonymousId": "COMMUTER-4068"
+    },
+    {
+      "id": "sos-06f43020",
+      "type": "sos_distress",
+      "timestamp": "2026-11-29T08:38:25.846Z",
+      "lng": 73.8415,
+      "lat": 18.5246,
+      "accuracyMeters": 8,
+      "emergencyType": "Phantom Shield Stealth Corner Trigger (WhatsApp Dispatched)",
+      "hashSignature": "0xc218680500372ac0",
+      "status": "active",
+      "anonymousId": "COMMUTER-8104"
+    },
+    {
+      "id": "sos-151f5414",
+      "type": "sos_distress",
+      "timestamp": "2026-11-29T07:59:33.839Z",
+      "lng": 73.8415,
+      "lat": 18.5246,
+      "accuracyMeters": 8,
+      "emergencyType": "Phantom Shield Corner Double-Tap Trigger",
+      "hashSignature": "0x9482fba8934",
+      "status": "active",
+      "anonymousId": "COMMUTER-5040"
+    },
+    {
+      "id": "sos-19dd0169",
+      "type": "sos_distress",
+      "timestamp": "2026-11-29T07:17:21.804Z",
+      "lng": 73.8415,
+      "lat": 18.5246,
+      "accuracyMeters": 8,
+      "emergencyType": "Phantom Shield Corner Double-Tap Trigger",
+      "hashSignature": "0x9482fba8934",
+      "status": "active",
+      "anonymousId": "COMMUTER-8450"
+    },
+    {
+      "id": "sos-2e080657",
+      "type": "sos_distress",
+      "timestamp": "2026-11-29T07:03:31.745Z",
+      "lng": 73.8415,
+      "lat": 18.5246,
+      "accuracyMeters": 8,
+      "emergencyType": "Phantom Shield Corner Double-Tap Trigger",
+      "hashSignature": "0x9482fba8934",
+      "status": "active",
+      "anonymousId": "COMMUTER-6606"
+    }
+  ],
+  "checkins": [
+    {
+      "id": "chk-6b109cf2",
+      "timestamp": "2026-11-29T10:12:28.625Z",
+      "lng": 73.8415,
+      "lat": 18.5246,
+      "shareToken": "0b5d14f7-330",
+      "expiresAt": "2026-11-29T12:12:28.625Z",
+      "hashSignature": "0xda6f7279a3a9082f"
+    },
+    {
+      "id": "chk-1d4081b6",
+      "timestamp": "2026-11-29T08:57:38.875Z",
+      "lng": 73.8415,
+      "lat": 18.5246,
+      "shareToken": "784a8f17-ada",
+      "expiresAt": "2026-11-29T10:57:38.873Z",
+      "hashSignature": "0x87a180191583d468"
+    },
+    {
+      "id": "chk-55278154",
+      "timestamp": "2026-11-29T07:31:43.219Z",
+      "lng": 73.8415,
+      "lat": 18.5246,
+      "shareToken": "88159f93-9e9",
+      "expiresAt": "2026-11-29T09:31:43.217Z",
+      "hashSignature": "0x8b72436d913360a7"
+    }
+  ],
+  "dispatches": [
+    {
+      "id": "disp-ff3305f9",
+      "unitId": "damini-02",
+      "hotspotId": "hotspot-sos-sos-8a082f33",
+      "dispatchedAt": "2026-11-29T10:40:12.432Z",
+      "status": "en_route"
+    },
+    {
+      "id": "disp-67860d04",
+      "unitId": "damini-04",
+      "hotspotId": "hotspot-sos-sos-8a082f33",
+      "dispatchedAt": "2026-11-29T10:36:35.743Z",
+      "status": "en_route"
+    },
+    {
+      "id": "disp-0178302f",
+      "unitId": "damini-01",
+      "hotspotId": "hotspot-sos-sos-ed386648",
+      "dispatchedAt": "2026-11-29T10:07:52.236Z",
+      "status": "en_route"
+    },
+    {
+      "id": "disp-77f803dc",
+      "unitId": "damini-02",
+      "hotspotId": "hotspot-sos-sos-4130688b",
+      "dispatchedAt": "2026-11-29T08:52:40.474Z",
+      "status": "en_route"
+    },
+    {
+      "id": "disp-cd768aa8",
+      "unitId": "damini-02",
+      "hotspotId": "hotspot-sos-sos-4130688b",
+      "dispatchedAt": "2026-11-29T08:52:35.704Z",
+      "status": "en_route"
+    },
+    {
+      "id": "disp-a6c2e27c",
+      "unitId": "damini-01",
+      "hotspotId": "hotspot-sos-sos-4130688b",
+      "dispatchedAt": "2026-11-29T08:52:30.756Z",
+      "status": "en_route"
+    },
+    {
+      "id": "disp-6612f5dc",
+      "unitId": "damini-01",
+      "hotspotId": "rep-b2bfa8aa",
+      "dispatchedAt": "2026-11-29T08:13:08.542Z",
+      "status": "en_route"
+    },
+    {
+      "id": "disp-3b988207",
+      "unitId": "damini-01",
+      "hotspotId": "hotspot-sos-sos-19dd0169",
+      "dispatchedAt": "2026-11-29T07:20:47.765Z",
+      "status": "en_route"
+    }
+  ],
+  "corridors": [
+    {
+      "type": "Feature",
+      "id": "corridor-hinjawadi-ph2-3",
+      "properties": {
+        "id": "corridor-hinjawadi-ph2-3",
+        "corridorName": "Hinjawadi Phase 2–3 Outer Connector",
+        "riskScore": 94,
+        "severity": 5,
+        "rootCause": "7 consecutive dead solar masts, unmonitored cab pick-up zones",
+        "activeReports": 18,
+        "status": "patrolling",
+        "ward": "Hinjawadi IT Corridor"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.7179,
+            18.5969
+          ],
+          [
+            73.7121,
+            18.5932
+          ],
+          [
+            73.7045,
+            18.5885
+          ],
+          [
+            73.6962,
+            18.5832
+          ],
+          [
+            73.6882,
+            18.5766
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "corridor-sus-pashan",
+      "properties": {
+        "id": "corridor-sus-pashan",
+        "corridorName": "Sus–Pashan Bypass Foothills",
+        "riskScore": 88,
+        "severity": 4,
+        "rootCause": "Hill slope blind curves, zero overhead luminaires after 21:00",
+        "activeReports": 12,
+        "status": "active",
+        "ward": "Pashan / Sus"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.7482,
+            18.5476
+          ],
+          [
+            73.7592,
+            18.5452
+          ],
+          [
+            73.7712,
+            18.5438
+          ],
+          [
+            73.7845,
+            18.5428
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "corridor-sangamwadi-underpass",
+      "properties": {
+        "id": "corridor-sangamwadi-underpass",
+        "corridorName": "Sangamwadi–Yerawada Riverbed Underpass",
+        "riskScore": 92,
+        "severity": 5,
+        "rootCause": "Deep shadow trap beneath dual-bridge piers, flickering amber lights",
+        "activeReports": 15,
+        "status": "active",
+        "ward": "Sangamwadi / Yerawada"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.8741,
+            18.5365
+          ],
+          [
+            73.8802,
+            18.5415
+          ],
+          [
+            73.8845,
+            18.5458
+          ],
+          [
+            73.8872,
+            18.5489
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "corridor-kharadi-canal",
+      "properties": {
+        "id": "corridor-kharadi-canal",
+        "corridorName": "Kharadi Bypass Canal Road",
+        "riskScore": 86,
+        "severity": 4,
+        "rootCause": "5 failed pole lamps along service canal, absent sidewalk continuity",
+        "activeReports": 14,
+        "status": "active",
+        "ward": "Kharadi / Nagar Road"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.9412,
+            18.5445
+          ],
+          [
+            73.9482,
+            18.5489
+          ],
+          [
+            73.9515,
+            18.5521
+          ],
+          [
+            73.9568,
+            18.5562
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "corridor-katraj-kondhwa",
+      "properties": {
+        "id": "corridor-katraj-kondhwa",
+        "corridorName": "Katraj–Kondhwa Bypass Link",
+        "riskScore": 96,
+        "severity": 5,
+        "rootCause": "Heavy freight blind curves, broken high-mast junction lamps",
+        "activeReports": 22,
+        "status": "active",
+        "ward": "Katraj / Kondhwa"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.8569,
+            18.4552
+          ],
+          [
+            73.8685,
+            18.4592
+          ],
+          [
+            73.8812,
+            18.4665
+          ],
+          [
+            73.8962,
+            18.4795
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "corridor-sppu-flyover",
+      "properties": {
+        "id": "corridor-sppu-flyover",
+        "corridorName": "Pune University Flyover Blind Underbelly",
+        "riskScore": 89,
+        "severity": 4,
+        "rootCause": "Inactive underside floodlights, pedestrian subway shadow pocket",
+        "activeReports": 17,
+        "status": "active",
+        "ward": "Ganeshkhind / Aundh"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.8349,
+            18.5465
+          ],
+          [
+            73.8302,
+            18.5524
+          ],
+          [
+            73.8234,
+            18.5552
+          ],
+          [
+            73.8165,
+            18.5582
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "corridor-paud-gujrat",
+      "properties": {
+        "id": "corridor-paud-gujrat",
+        "corridorName": "Paud Road Gujrat Colony Service Cut",
+        "riskScore": 72,
+        "severity": 3,
+        "rootCause": "Broken chamber covers, dark bus shelter with overgrown tree canopy",
+        "activeReports": 8,
+        "status": "active",
+        "ward": "Kothrud"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.8184,
+            18.5076
+          ],
+          [
+            73.8122,
+            18.5068
+          ],
+          [
+            73.8075,
+            18.5052
+          ],
+          [
+            73.8052,
+            18.5037
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "corridor-hadapsar-flyover",
+      "properties": {
+        "id": "corridor-hadapsar-flyover",
+        "corridorName": "Hadapsar Magarpatta Flyover Sub-Structure",
+        "riskScore": 85,
+        "severity": 4,
+        "rootCause": "Zero functional streetlights beneath pillars, noisy heavy traffic mask",
+        "activeReports": 16,
+        "status": "active",
+        "ward": "Hadapsar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.9245,
+            18.5122
+          ],
+          [
+            73.9318,
+            18.5082
+          ],
+          [
+            73.9351,
+            18.5028
+          ],
+          [
+            73.9402,
+            18.4985
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "corridor-shivajinagar-subway",
+      "properties": {
+        "id": "corridor-shivajinagar-subway",
+        "corridorName": "Shivajinagar North Rail Subway Corridor",
+        "riskScore": 78,
+        "severity": 3,
+        "rootCause": "Recurring unauthorized loitering, flickering LED fixture",
+        "activeReports": 11,
+        "status": "patrolling",
+        "ward": "Shivajinagar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.8505,
+            18.5295
+          ],
+          [
+            73.8532,
+            18.5322
+          ],
+          [
+            73.8562,
+            18.5345
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "corridor-baner-hill-edge",
+      "properties": {
+        "id": "corridor-baner-hill-edge",
+        "corridorName": "Baner Hill Perimeter Foothills Trail",
+        "riskScore": 82,
+        "severity": 4,
+        "rootCause": "Unpaved boundary road with zero lamp poles, no mobile signal",
+        "activeReports": 9,
+        "status": "active",
+        "ward": "Baner"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.7845,
+            18.5512
+          ],
+          [
+            73.7785,
+            18.5582
+          ],
+          [
+            73.7742,
+            18.5641
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "corridor-viman-nagar-backlane",
+      "properties": {
+        "id": "corridor-viman-nagar-backlane",
+        "corridorName": "Viman Nagar Symbiosis Hostel Back-Lane",
+        "riskScore": 68,
+        "severity": 3,
+        "rootCause": "Dim yellow sodium lights, blind turn behind commercial complex",
+        "activeReports": 7,
+        "status": "active",
+        "ward": "Viman Nagar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.9105,
+            18.5682
+          ],
+          [
+            73.9142,
+            18.5638
+          ],
+          [
+            73.9168,
+            18.5621
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "corridor-swargate-subway",
+      "properties": {
+        "id": "corridor-swargate-subway",
+        "corridorName": "Swargate Jedhe Chowk Flyover Underside",
+        "riskScore": 84,
+        "severity": 4,
+        "rootCause": "Unlit pedestrian crossings amidst heavy bus turning zones",
+        "activeReports": 13,
+        "status": "active",
+        "ward": "Swargate"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.8545,
+            18.5035
+          ],
+          [
+            73.8584,
+            18.5018
+          ],
+          [
+            73.8615,
+            18.4985
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "corridor-kothrud-warje-canal",
+      "properties": {
+        "id": "corridor-kothrud-warje-canal",
+        "corridorName": "Kothrud–Warje Mutha Right Canal Trail",
+        "riskScore": 87,
+        "severity": 4,
+        "rootCause": "Narrow unbarricaded canal pathway, dense tree overhangs, no lights",
+        "activeReports": 12,
+        "status": "active",
+        "ward": "Kothrud / Warje"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.8052,
+            18.5037
+          ],
+          [
+            73.8012,
+            18.4945
+          ],
+          [
+            73.7994,
+            18.4841
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "corridor-wakad-dange-service",
+      "properties": {
+        "id": "corridor-wakad-dange-service",
+        "corridorName": "Wakad Bridge–Dange Chowk Service Strip",
+        "riskScore": 75,
+        "severity": 3,
+        "rootCause": "Unlit highway feeder lane, illegal debris dumping",
+        "activeReports": 8,
+        "status": "active",
+        "ward": "Wakad / Thergaon"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.7634,
+            18.5991
+          ],
+          [
+            73.7715,
+            18.6042
+          ],
+          [
+            73.7842,
+            18.6115
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "corridor-chandani-chowk-bypass",
+      "properties": {
+        "id": "corridor-chandani-chowk-bypass",
+        "corridorName": "Chandani Chowk NDA Hill Bypass Link",
+        "riskScore": 91,
+        "severity": 5,
+        "rootCause": "Steep unlit curves, blind merge into highway with zero lighting",
+        "activeReports": 14,
+        "status": "active",
+        "ward": "Bavdhan"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.7865,
+            18.5074
+          ],
+          [
+            73.7792,
+            18.5145
+          ],
+          [
+            73.7712,
+            18.5225
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "corridor-aundh-canal-road",
+      "properties": {
+        "id": "corridor-aundh-canal-road",
+        "corridorName": "Shivajinagar–Aundh Riverside Canal Road",
+        "riskScore": 81,
+        "severity": 4,
+        "rootCause": "Secluded riverbank stretch, dead streetlamp circuit",
+        "activeReports": 10,
+        "status": "active",
+        "ward": "Aundh"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.8291,
+            18.5412
+          ],
+          [
+            73.8214,
+            18.5492
+          ],
+          [
+            73.8115,
+            18.5574
+          ]
+        ]
+      }
+    }
+  ],
+  "visualContributions": [
+    {
+      "id": "contrib-216568ee",
+      "lat": 18.524656,
+      "lng": 73.841511,
+      "corridorName": "High-Visibility Corridor (via Main Arterial)",
+      "imageDataUrl": "data:image/jpeg;base64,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",
+      "captureMode": "upload",
+      "pixelMeanLuma": 16,
+      "darkPixelRatio": 86,
+      "brightSpotRatio": 0,
+      "aiBrightnessScore": 10,
+      "estimatedLuxBand": "~6 lux · Severe Darkness",
+      "visibilityVerdict": "LOW_VISIBILITY_HAZARD",
+      "detectedStreetlights": "working",
+      "detectedSignals": [
+        "Working LED Poles",
+        "Inactive Shops",
+        "Dark Shadows",
+        "Limited Pedestrian Activity"
+      ],
+      "aiSummary": "The street exhibits severe darkness with minimal illumination, posing visibility hazards.",
+      "recommendedDepartment": "PMC Electrical",
+      "createdAt": "2026-11-29T12:12:09.069Z",
+      "expiresAt": "2026-12-06T12:12:09.069Z",
+      "status": "active"
+    },
+    {
+      "id": "contrib-pune-01",
+      "lat": 18.5246,
+      "lng": 73.8415,
+      "corridorName": "FC Road (Fergusson College Main Arterial)",
+      "imageDataUrl": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='260' viewBox='0 0 400 260'><rect width='400' height='260' fill='%23111827'/><rect y='170' width='400' height='90' fill='%231f2937'/><line x1='0' y1='215' x2='400' y2='215' stroke='%23fef08a' stroke-dasharray='15,10' stroke-width='3'/><circle cx='80' cy='80' r='30' fill='%23fef08a' opacity='0.35'/><circle cx='80' cy='80' r='12' fill='%23fef08a'/><line x1='80' y1='80' x2='80' y2='170' stroke='%2394a3b8' stroke-width='4'/><circle cx='320' cy='80' r='30' fill='%23fef08a' opacity='0.35'/><circle cx='320' cy='80' r='12' fill='%23fef08a'/><line x1='320' y1='80' x2='320' y2='170' stroke='%2394a3b8' stroke-width='4'/><rect x='150' y='120' width='90' height='50' fill='%23065f46' rx='4'/><text x='160' y='150' fill='white' font-family='sans-serif' font-size='12' font-weight='bold'>FC CAFE</text><text x='20' y='30' fill='%234ade80' font-family='sans-serif' font-size='13' font-weight='bold'>LIVE AUDIT · FC ROAD</text></svg>",
+      "captureMode": "live_camera",
+      "pixelMeanLuma": 168,
+      "darkPixelRatio": 12,
+      "brightSpotRatio": 28,
+      "aiBrightnessScore": 88,
+      "estimatedLuxBand": "~52 lux · Well-Lit",
+      "visibilityVerdict": "HIGH_VISIBILITY",
+      "detectedStreetlights": "working",
+      "detectedSignals": [
+        "Continuous LED Streetlights",
+        "Active Commercial Frontage",
+        "Clear Concrete Sidewalk",
+        "High Foot Traffic"
+      ],
+      "aiSummary": "Vibrant commercial corridor with uninterrupted LED lighting, wide footpaths, and active shopfronts up to midnight.",
+      "recommendedDepartment": "None",
+      "createdAt": "2026-11-29T10:45:00.000Z",
+      "expiresAt": "2026-12-06T10:45:00.000Z",
+      "status": "active"
+    },
+    {
+      "id": "contrib-pune-02",
+      "lat": 18.5037,
+      "lng": 73.8052,
+      "corridorName": "Paud Road & Kothrud Depot Link",
+      "imageDataUrl": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='260' viewBox='0 0 400 260'><rect width='400' height='260' fill='%230f172a'/><rect y='180' width='400' height='80' fill='%231e293b'/><circle cx='110' cy='90' r='22' fill='%23fef08a' opacity='0.25'/><circle cx='110' cy='90' r='8' fill='%23fef08a'/><line x1='110' y1='90' x2='110' y2='180' stroke='%2364748b' stroke-width='3'/><line x1='280' y1='90' x2='280' y2='180' stroke='%23475569' stroke-width='3'/><circle cx='280' cy='90' r='4' fill='%23ef4444'/><text x='20' y='30' fill='%23fbbf24' font-family='sans-serif' font-size='13' font-weight='bold'>LIVE AUDIT · PAUD ROAD</text></svg>",
+      "captureMode": "upload",
+      "pixelMeanLuma": 95,
+      "darkPixelRatio": 38,
+      "brightSpotRatio": 10,
+      "aiBrightnessScore": 58,
+      "estimatedLuxBand": "~24 lux · Moderate Caution",
+      "visibilityVerdict": "MODERATE_CAUTION",
+      "detectedStreetlights": "flickering",
+      "detectedSignals": [
+        "Alternating Working Poles",
+        "Single Flickering Luminaire",
+        "Open Pharmacy Nearby"
+      ],
+      "aiSummary": "Moderate illumination with intermittent shadows; commercial activity thins after Kothrud depot junction.",
+      "recommendedDepartment": "PMC Electrical",
+      "createdAt": "2026-11-29T09:30:00.000Z",
+      "expiresAt": "2026-12-06T09:30:00.000Z",
+      "status": "active"
+    },
+    {
+      "id": "contrib-pune-03",
+      "lat": 18.5969,
+      "lng": 73.7179,
+      "corridorName": "Hinjawadi Phase 2 Outer Bypass Lane",
+      "imageDataUrl": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='260' viewBox='0 0 400 260'><rect width='400' height='260' fill='%23050811'/><rect y='190' width='400' height='70' fill='%23090d16'/><line x1='140' y1='100' x2='140' y2='190' stroke='%23334155' stroke-width='3'/><circle cx='140' cy='100' r='3' fill='%23475569'/><line x1='300' y1='100' x2='300' y2='190' stroke='%23334155' stroke-width='3'/><circle cx='300' cy='100' r='3' fill='%23475569'/><text x='20' y='30' fill='%23f87171' font-family='sans-serif' font-size='13' font-weight='bold'>LIVE AUDIT · HINJAWADI PH 2</text><text x='20' y='230' fill='%23ef4444' font-family='sans-serif' font-size='14' font-weight='bold'>UNLIT POCKET · ZERO ACTIVE SHOPS</text></svg>",
+      "captureMode": "live_camera",
+      "pixelMeanLuma": 24,
+      "darkPixelRatio": 76,
+      "brightSpotRatio": 2,
+      "aiBrightnessScore": 22,
+      "estimatedLuxBand": "~4 lux · Severe Darkness",
+      "visibilityVerdict": "LOW_VISIBILITY_HAZARD",
+      "detectedStreetlights": "none_visible",
+      "detectedSignals": [
+        "Completely Dark Stretch",
+        "Heavy Tree Canopy Blockage",
+        "Unpaved Shoulder",
+        "Zero Open Frontage"
+      ],
+      "aiSummary": "Severe darkness on outer tech park connector; non-functioning streetlights create extended blind corridor.",
+      "recommendedDepartment": "PMC Electrical",
+      "createdAt": "2026-11-29T11:15:00.000Z",
+      "expiresAt": "2026-12-06T11:15:00.000Z",
+      "status": "active"
+    },
+    {
+      "id": "contrib-pune-04",
+      "lat": 18.5592,
+      "lng": 73.7885,
+      "corridorName": "Baner High Street (Balewadi Phata Section)",
+      "imageDataUrl": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='260' viewBox='0 0 400 260'><rect width='400' height='260' fill='%230f172a'/><rect y='170' width='400' height='90' fill='%231e293b'/><circle cx='70' cy='75' r='32' fill='%23fef08a' opacity='0.4'/><circle cx='70' cy='75' r='14' fill='%23fde047'/><line x1='70' y1='75' x2='70' y2='170' stroke='%23cbd5e1' stroke-width='4'/><circle cx='200' cy='75' r='32' fill='%23fef08a' opacity='0.4'/><circle cx='200' cy='75' r='14' fill='%23fde047'/><line x1='200' y1='75' x2='200' y2='170' stroke='%23cbd5e1' stroke-width='4'/><circle cx='330' cy='75' r='32' fill='%23fef08a' opacity='0.4'/><circle cx='330' cy='75' r='14' fill='%23fde047'/><line x1='330' y1='75' x2='330' y2='170' stroke='%23cbd5e1' stroke-width='4'/><text x='20' y='30' fill='%234ade80' font-family='sans-serif' font-size='13' font-weight='bold'>LIVE AUDIT · BANER HIGH ST</text></svg>",
+      "captureMode": "live_camera",
+      "pixelMeanLuma": 182,
+      "darkPixelRatio": 8,
+      "brightSpotRatio": 32,
+      "aiBrightnessScore": 92,
+      "estimatedLuxBand": "~58 lux · Well-Lit",
+      "visibilityVerdict": "HIGH_VISIBILITY",
+      "detectedStreetlights": "working",
+      "detectedSignals": [
+        "Modern High-Output LEDs",
+        "Wide Paved Sidewalk",
+        "Active Cafes & Grocery",
+        "CCTV Surveillance Signs"
+      ],
+      "aiSummary": "Consistently well-lit high street corridor with high visibility and continuous pedestrian surveillance.",
+      "recommendedDepartment": "None",
+      "createdAt": "2026-11-29T10:00:00.000Z",
+      "expiresAt": "2026-12-06T10:00:00.000Z",
+      "status": "active"
+    },
+    {
+      "id": "contrib-pune-05",
+      "lat": 18.5529,
+      "lng": 73.8298,
+      "corridorName": "SPPU Main Gate (Ganeshkhind Road)",
+      "imageDataUrl": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='260' viewBox='0 0 400 260'><rect width='400' height='260' fill='%23111827'/><rect y='170' width='400' height='90' fill='%231f2937'/><circle cx='120' cy='80' r='28' fill='%23fef08a' opacity='0.35'/><circle cx='120' cy='80' r='10' fill='%23fef08a'/><line x1='120' y1='80' x2='120' y2='170' stroke='%2394a3b8' stroke-width='4'/><circle cx='280' cy='80' r='28' fill='%23fef08a' opacity='0.35'/><circle cx='280' cy='80' r='10' fill='%23fef08a'/><line x1='280' y1='80' x2='280' y2='170' stroke='%2394a3b8' stroke-width='4'/><rect x='170' y='130' width='60' height='40' fill='%231e3a8a' rx='3'/><text x='176' y='155' fill='white' font-family='sans-serif' font-size='10' font-weight='bold'>POLICE</text><text x='20' y='30' fill='%234ade80' font-family='sans-serif' font-size='13' font-weight='bold'>LIVE AUDIT · SPPU GATE</text></svg>",
+      "captureMode": "upload",
+      "pixelMeanLuma": 152,
+      "darkPixelRatio": 16,
+      "brightSpotRatio": 22,
+      "aiBrightnessScore": 84,
+      "estimatedLuxBand": "~48 lux · Well-Lit",
+      "visibilityVerdict": "HIGH_VISIBILITY",
+      "detectedStreetlights": "working",
+      "detectedSignals": [
+        "Arterial Road High-Mast",
+        "Police Chowky Across Gate",
+        "Bus Stop Sheltered",
+        "Clear Signage"
+      ],
+      "aiSummary": "Strong public lighting infrastructure adjacent to University Gate and active 24x7 traffic beat.",
+      "recommendedDepartment": "None",
+      "createdAt": "2026-11-29T08:50:00.000Z",
+      "expiresAt": "2026-12-06T08:50:00.000Z",
+      "status": "active"
+    },
+    {
+      "id": "contrib-pune-06",
+      "lat": 18.5412,
+      "lng": 73.8998,
+      "corridorName": "Koregaon Park North Main Road Lane 7",
+      "imageDataUrl": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='260' viewBox='0 0 400 260'><rect width='400' height='260' fill='%230b0f19'/><rect y='180' width='400' height='80' fill='%231e293b'/><circle cx='100' cy='85' r='18' fill='%23fde047' opacity='0.25'/><circle cx='100' cy='85' r='7' fill='%23fde047'/><line x1='100' y1='85' x2='100' y2='180' stroke='%2364748b' stroke-width='3'/><circle cx='300' cy='85' r='18' fill='%23fde047' opacity='0.25'/><circle cx='300' cy='85' r='7' fill='%23fde047'/><line x1='300' y1='85' x2='300' y2='180' stroke='%2364748b' stroke-width='3'/><text x='20' y='30' fill='%23fbbf24' font-family='sans-serif' font-size='13' font-weight='bold'>LIVE AUDIT · KOREGAON PARK</text></svg>",
+      "captureMode": "live_camera",
+      "pixelMeanLuma": 105,
+      "darkPixelRatio": 34,
+      "brightSpotRatio": 14,
+      "aiBrightnessScore": 64,
+      "estimatedLuxBand": "~28 lux · Dim",
+      "visibilityVerdict": "MODERATE_CAUTION",
+      "detectedStreetlights": "working",
+      "detectedSignals": [
+        "Overhanging Banyan Branches",
+        "Low Sodium Vapor Lamps",
+        "Residential Security Guards"
+      ],
+      "aiSummary": "Tree canopy creates localized shadow pools despite working lamps; cautious pacing recommended.",
+      "recommendedDepartment": "PMC Roads",
+      "createdAt": "2026-11-29T10:10:00.000Z",
+      "expiresAt": "2026-12-06T10:10:00.000Z",
+      "status": "active"
+    }
+  ],
+  "feltOffSignals": [
+    {
+      "id": "sig-1795953796969-5805",
+      "lat": 18.524656,
+      "lng": 73.841511,
+      "corridorName": "High-Visibility Corridor (via Main Arterial)",
+      "anonymousSessionHash": "anon_commuter_uf9g",
+      "optionalCue": "Gut Feeling",
+      "createdAt": "2026-11-29T12:03:16.969Z",
+      "expiresAt": "2026-11-29T13:03:16.969Z"
+    },
+    {
+      "id": "sig-1795953794552-2836",
+      "lat": 18.524656,
+      "lng": 73.841511,
+      "corridorName": "High-Visibility Corridor (via Main Arterial)",
+      "anonymousSessionHash": "anon_commuter_d70v",
+      "optionalCue": "Gut Feeling",
+      "createdAt": "2026-11-29T12:03:14.552Z",
+      "expiresAt": "2026-11-29T13:03:14.552Z"
+    },
+    {
+      "id": "sig-1795953591902-7511",
+      "lat": 18.524656,
+      "lng": 73.841511,
+      "corridorName": "High-Visibility Corridor (via Main Arterial)",
+      "anonymousSessionHash": "anon_commuter_t4yj",
+      "optionalCue": "Unlit Corner",
+      "createdAt": "2026-11-29T11:59:51.902Z",
+      "expiresAt": "2026-11-29T12:59:51.902Z"
+    },
+    {
+      "id": "sig-1795953590011-8831",
+      "lat": 18.524656,
+      "lng": 73.841511,
+      "corridorName": "High-Visibility Corridor (via Main Arterial)",
+      "anonymousSessionHash": "anon_commuter_ar85",
+      "optionalCue": "Unlit Corner",
+      "createdAt": "2026-11-29T11:59:50.010Z",
+      "expiresAt": "2026-11-29T12:59:50.010Z"
+    },
+    {
+      "id": "sig-1795953586998-9581",
+      "lat": 18.524656,
+      "lng": 73.841511,
+      "corridorName": "High-Visibility Corridor (via Main Arterial)",
+      "anonymousSessionHash": "anon_commuter_rfxv",
+      "optionalCue": "Unlit Corner",
+      "createdAt": "2026-11-29T11:59:46.998Z",
+      "expiresAt": "2026-11-29T12:59:46.998Z"
+    },
+    {
+      "id": "sig-1795953537614-6718",
+      "lat": 18.524656,
+      "lng": 73.841511,
+      "corridorName": "High-Visibility Corridor (via Main Arterial)",
+      "anonymousSessionHash": "anon_commuter_1kxe",
+      "optionalCue": "Unlit Corner",
+      "createdAt": "2026-11-29T11:58:57.614Z",
+      "expiresAt": "2026-11-29T12:58:57.614Z"
+    },
+    {
+      "id": "sig-1795953535988-7746",
+      "lat": 18.524656,
+      "lng": 73.841511,
+      "corridorName": "High-Visibility Corridor (via Main Arterial)",
+      "anonymousSessionHash": "anon_commuter_q71b",
+      "optionalCue": "Unlit Corner",
+      "createdAt": "2026-11-29T11:58:55.988Z",
+      "expiresAt": "2026-11-29T12:58:55.988Z"
+    },
+    {
+      "id": "sig-1795953534427-1469",
+      "lat": 18.524656,
+      "lng": 73.841511,
+      "corridorName": "High-Visibility Corridor (via Main Arterial)",
+      "anonymousSessionHash": "anon_commuter_knwc",
+      "optionalCue": "Unlit Corner",
+      "createdAt": "2026-11-29T11:58:54.427Z",
+      "expiresAt": "2026-11-29T12:58:54.427Z"
+    },
+    {
+      "id": "sig-1795952046538-3924",
+      "lat": 18.5246,
+      "lng": 73.8415,
+      "corridorName": "FC Road",
+      "anonymousSessionHash": "anon_commuter_w8ir",
+      "optionalCue": "Isolated Stretch",
+      "createdAt": "2026-11-29T11:34:06.538Z",
+      "expiresAt": "2026-11-29T12:34:06.538Z"
+    },
+    {
+      "id": "sig-1795952040466-2764",
+      "lat": 18.5246,
+      "lng": 73.8415,
+      "corridorName": "FC Road",
+      "anonymousSessionHash": "anon_commuter_6mgu",
+      "optionalCue": "Staring / Loitering",
+      "createdAt": "2026-11-29T11:34:00.466Z",
+      "expiresAt": "2026-11-29T12:34:00.466Z"
+    },
+    {
+      "id": "sig-1795952034782-8322",
+      "lat": 18.5246,
+      "lng": 73.8415,
+      "corridorName": "FC Road",
+      "anonymousSessionHash": "anon_commuter_kv2h",
+      "optionalCue": "Unlit Corner",
+      "createdAt": "2026-11-29T11:33:54.782Z",
+      "expiresAt": "2026-11-29T12:33:54.782Z"
+    }
+  ],
+  "feltOffClusters": [
+    {
+      "clusterId": "clust-1795952034782-627",
+      "lat": 18.5246,
+      "lng": 73.8415,
+      "corridorName": "FC Road",
+      "uniqueCount": 11,
+      "sessionHashes": [
+        "anon_commuter_kv2h",
+        "anon_commuter_6mgu",
+        "anon_commuter_w8ir",
+        "anon_commuter_knwc",
+        "anon_commuter_q71b",
+        "anon_commuter_1kxe",
+        "anon_commuter_rfxv",
+        "anon_commuter_ar85",
+        "anon_commuter_t4yj",
+        "anon_commuter_d70v",
+        "anon_commuter_uf9g"
+      ],
+      "status": "escalated_authority_3",
+      "cues": [
+        "Unlit Corner",
+        "Staring / Loitering",
+        "Isolated Stretch",
+        "Gut Feeling"
+      ],
+      "updatedAt": "2026-11-29T12:03:16.969Z",
+      "escalatedAt": "2026-11-29T12:03:16.969Z",
+      "linkedHotspotId": "hotspot-felt-off-clust-1795952034782-627"
+    }
+  ],
+  "corridorFootsteps": {
+    "fc-road": {
+      "count": 18,
+      "lastPassage": "2026-11-29T12:07:48.218Z",
+      "trend": 1
+    },
+    "sppu-aundh": {
+      "count": 13,
+      "lastPassage": "2026-11-29T12:08:28.231Z",
+      "trend": -1
+    },
+    "kothrud-main": {
+      "count": 14,
+      "lastPassage": "2026-11-29T12:05:48.174Z",
+      "trend": 1
+    },
+    "hinjawadi-ph2": {
+      "count": 2,
+      "lastPassage": "2026-11-29T12:10:48.277Z",
+      "trend": 1
+    },
+    "sus-pashan": {
+      "count": 2,
+      "lastPassage": "2026-11-29T12:11:48.296Z",
+      "trend": 1
+    },
+    "baner-high-st": {
+      "count": 16,
+      "lastPassage": "2026-11-29T12:11:08.282Z",
+      "trend": -1
+    },
+    "viman-nagar": {
+      "count": 9,
+      "lastPassage": "2026-11-29T12:09:08.246Z",
+      "trend": -1
+    },
+    "swargate": {
+      "count": 15,
+      "lastPassage": "2026-11-29T12:12:08.307Z",
+      "trend": -1
+    }
+  }
+}
