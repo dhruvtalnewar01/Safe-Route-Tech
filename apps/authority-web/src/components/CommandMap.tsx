@@ -1,6 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import maplibregl from 'maplibre-gl';
 import { Hotspot, PatrolUnit, PuneHelpPoint, VisualContribution, FeltOffCluster } from '@saferoute/data';
+import { getApiUrl } from '../config';
 
 interface CommandMapProps {
   hotspots: Hotspot[];
@@ -51,7 +52,7 @@ export const CommandMap: React.FC<CommandMapProps> = ({
 
   // Fetch risk corridors GeoJSON once
   useEffect(() => {
-    fetch('http://localhost:4000/api/authority/risk-corridors')
+    fetch(`${getApiUrl()}/api/authority/risk-corridors`)
       .then(res => res.json())
       .then(data => setCorridorsData(data))
       .catch(err => console.warn('Could not fetch risk corridors:', err));

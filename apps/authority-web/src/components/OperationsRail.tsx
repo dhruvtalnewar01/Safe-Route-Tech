@@ -26,6 +26,7 @@ import {
   Lightbulb
 } from 'lucide-react';
 import { Hotspot, VisualContribution, FeltOffCluster } from '@saferoute/data';
+import { getApiUrl } from '../config';
 
 interface OperationsRailProps {
   hotspots: Hotspot[];
@@ -115,7 +116,7 @@ export const OperationsRail: React.FC<OperationsRailProps> = ({
     setActionLoadingId(`${hotspotId}-${action}`);
 
     try {
-      const res = await fetch(`http://localhost:4000/api/authority/hotspots/${hotspotId}/action`, {
+      const res = await fetch(`${getApiUrl()}/api/authority/hotspots/${hotspotId}/action`, {
         method: 'PATCH',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ action })
@@ -140,7 +141,7 @@ export const OperationsRail: React.FC<OperationsRailProps> = ({
     setActionLoadingId(`${contribId}-${action}`);
 
     try {
-      const res = await fetch(`http://localhost:4000/api/contributions/${contribId}/action`, {
+      const res = await fetch(`${getApiUrl()}/api/contributions/${contribId}/action`, {
         method: 'PATCH',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ action })
@@ -168,7 +169,7 @@ export const OperationsRail: React.FC<OperationsRailProps> = ({
 
     try {
       const hotspotId = cluster.linkedHotspotId || `hotspot-felt-off-${cId}`;
-      const res = await fetch(`http://localhost:4000/api/authority/hotspots/${hotspotId}/action`, {
+      const res = await fetch(`${getApiUrl()}/api/authority/hotspots/${hotspotId}/action`, {
         method: 'PATCH',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ action })

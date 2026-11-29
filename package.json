@@ -9,10 +9,12 @@
   "scripts": {
     "dev": "concurrently -k -n \"API,COMMUTER,AUTHORITY\" -c \"cyan.bold,green.bold,blue.bold\" \"npm run dev --workspace=apps/api-server\" \"npm run dev --workspace=apps/commuter-web\" \"npm run dev --workspace=apps/authority-web\"",
     "build": "npm run build --workspaces --if-present",
+    "build:vercel": "npm run build --workspace=packages/data && npm run build --workspace=apps/authority-web && npm run build --workspace=apps/commuter-web && node -e \"const fs=require('fs'); fs.cpSync('apps/authority-web/dist', 'apps/commuter-web/dist/authority', {recursive: true});\"",
     "test": "npm run test --workspaces --if-present",
     "lint": "npm run lint --workspaces --if-present"
   },
   "devDependencies": {
+    "@vercel/node": "^34.0.0",
     "concurrently": "^9.1.2",
     "typescript": "^5.7.3"
   }

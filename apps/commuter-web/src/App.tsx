@@ -9,6 +9,7 @@ import { StreetPhotoAuditDrawer } from './components/StreetPhotoAuditDrawer';
 import { SomethingFeltOffModal } from './components/SomethingFeltOffModal';
 import { HeroLanding } from './components/HeroLanding';
 import { Layers, Shield, Moon, Sun, AlertTriangle, Home, Camera, ShieldAlert } from 'lucide-react';
+import { getApiUrl, getWsUrl } from './config';
 
 export function App() {
   const [currentView, setCurrentView] = useState<'hero' | 'map'>('hero');
@@ -63,27 +64,32 @@ export function App() {
   }, []);
 
   // Fetch initial hotspots, help points, visual contributions, and felt-off clusters
-  useEffect(() => {
-    fetch('http://localhost:4000/api/reports')
+  const refreshData = useCallback(() => {
+    const api = getApiUrl();
+    fetch(`${api}/api/reports`)
       .then(res => res.json())
       .then(data => setHotspots(data))
       .catch(err => console.warn('Could not load reports:', err));
 
-    fetch('http://localhost:4000/api/help-points')
+    fetch(`${api}/api/help-points`)
       .then(res => res.json())
       .then(data => setHelpPoints(data))
       .catch(err => console.warn('Could not load help points:', err));
 
-    fetch('http://localhost:4000/api/contributions')
+    fetch(`${api}/api/contributions`)
       .then(res => res.json())
       .then(data => setVisualContributions(data))
       .catch(err => console.warn('Could not load visual contributions:', err));
 
-    fetch('http://localhost:4000/api/felt-off/clusters')
+    fetch(`${api}/api/felt-off/clusters`)
       .then(res => res.json())
       .then(data => setFeltOffClusters(data))
       .catch(err => console.warn('Could not load felt-off clusters:', err));
   }, []);
+
+  useEffect(() => {
+    refreshData();
+  }, [refreshData]);
 
   // Calculate routes function
   const handleSearchRoutes = useCallback(async (params: {
@@ -98,7 +104,7 @@ export function App() {
     setLastRouteParams(params);
 
     try {
-      const res = await fetch('http://localhost:4000/api/routes', {
+      const res = await fetch(`${getApiUrl()}/api/routes`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(params)
@@ -119,74 +125,89 @@ export function App() {
     }
   }, []);
 
-  // WebSocket Live Subscription (for immediate cross-app sync and re-routing!)
+  // WebSocket Live Subscription with graceful fallback
   useEffect(() => {
     let ws: WebSocket | null = null;
     let reconnectTimer: any = null;
+    const pollTimer = setInterval(refreshData, 30000);
 
     const connect = () => {
-      ws = new WebSocket('ws://localhost:4000');
+      try {
+        ws = new WebSocket(getWsUrl());
 
-      ws.onopen = () => {
-        console.log('[Commuter-Web] Connected to SafeRoute Pune Realtime WebSocket.');
-      };
+        ws.onopen = () => {
+          console.log('[Commuter-Web] Connected to SafeRoute Pune Realtime WebSocket.');
+        };
 
-      ws.onmessage = (event) => {
-        try {
-          const msg = JSON.parse(event.data);
-          if (msg.type === 'report:created') {
-            setHotspots(prev => [msg.data, ...prev]);
-            if (lastRouteParams) {
-              handleSearchRoutes(lastRouteParams);
+        ws.onmessage = (event) => {
+          try {
+            const msg = JSON.parse(event.data);
+            if (msg.type === 'report:created') {
+              setHotspots(prev => [msg.data, ...prev]);
+              if (lastRouteParams) {
+                handleSearchRoutes(lastRouteParams);
+              }
             }
-          }
-          if (msg.type === 'hotspot:resolved') {
-            setHotspots(prev => prev.map(h => (h.id === msg.data.id ? msg.data : h)));
-            if (lastRouteParams) {
-              handleSearchRoutes(lastRouteParams);
+            if (msg.type === 'hotspot:resolved') {
+              setHotspots(prev => prev.map(h => (h.id === msg.data.id ? msg.data : h)));
+              if (lastRouteParams) {
+                handleSearchRoutes(lastRouteParams);
+              }
             }
-          }
-          if (msg.type === 'contribution:new') {
-            setVisualContributions(prev => [msg.data, ...prev.filter(c => c.id !== msg.data.id)]);
-            if (lastRouteParams) {
-              handleSearchRoutes(lastRouteParams);
+            if (msg.type === 'contribution:new') {
+              setVisualContributions(prev => [msg.data, ...prev.filter(c => c.id !== msg.data.id)]);
+              if (lastRouteParams) {
+                handleSearchRoutes(lastRouteParams);
+              }
             }
-          }
-          if (msg.type === 'felt-off:caution') {
-            setFeltOffClusters(prev => [msg.data, ...prev.filter(c => (c.clusterId || c.id) !== (msg.data.clusterId || msg.data.id))]);
-            setFeltOffCautionBanner(msg.data.cautionBanner || `Caution: 2 commuters reported discomfort near ${msg.data.corridorName} in the last hour.`);
-            setTimeout(() => setFeltOffCautionBanner(null), 8000);
-          }
-          if (msg.type === 'felt-off:escalated') {
-            setFeltOffClusters(prev => [msg.data.cluster, ...prev.filter(c => (c.clusterId || c.id) !== (msg.data.cluster.clusterId || msg.data.cluster.id))]);
-            if (msg.data.hotspot) {
-              setHotspots(prev => [msg.data.hotspot, ...prev.filter(h => h.id !== msg.data.hotspot.id)]);
+            if (msg.type === 'felt-off:caution') {
+              setFeltOffClusters(prev => [msg.data, ...prev.filter(c => (c.clusterId || c.id) !== (msg.data.clusterId || msg.data.id))]);
+              setFeltOffCautionBanner(msg.data.cautionBanner || `Caution: 2 commuters reported discomfort near ${msg.data.corridorName} in the last hour.`);
+              setTimeout(() => setFeltOffCautionBanner(null), 8000);
             }
-            if (lastRouteParams) {
-              handleSearchRoutes(lastRouteParams);
+            if (msg.type === 'felt-off:escalated') {
+              setFeltOffClusters(prev => [msg.data.cluster, ...prev.filter(c => (c.clusterId || c.id) !== (msg.data.cluster.clusterId || msg.data.cluster.id))]);
+              if (msg.data.hotspot) {
+                setHotspots(prev => [msg.data.hotspot, ...prev.filter(h => h.id !== msg.data.hotspot.id)]);
+              }
+              if (lastRouteParams) {
+                handleSearchRoutes(lastRouteParams);
+              }
             }
-          }
-          if (msg.type === 'footsteps:updated') {
-            if (lastRouteParams) {
-              handleSearchRoutes(lastRouteParams);
+            if (msg.type === 'footsteps:updated') {
+              if (lastRouteParams) {
+                handleSearchRoutes(lastRouteParams);
+              }
             }
+            if (msg.type === 'initial:snapshot') {
+              if (msg.data.hotspots) setHotspots(msg.data.hotspots);
+              if (msg.data.visualContributions) setVisualContributions(msg.data.visualContributions);
+              if (msg.data.feltOffClusters) setFeltOffClusters(msg.data.feltOffClusters);
+            }
+          } catch {
+            // ignore
           }
-          if (msg.type === 'initial:snapshot') {
-            if (msg.data.hotspots) setHotspots(msg.data.hotspots);
-            if (msg.data.visualContributions) setVisualContributions(msg.data.visualContributions);
-            if (msg.data.feltOffClusters) setFeltOffClusters(msg.data.feltOffClusters);
-          }
-        } catch {
-          // ignore
-        }
-      };
+        };
 
-      ws.onclose = () => {
-        reconnectTimer = setTimeout(connect, 2500);
-      };
+        ws.onerror = () => {
+          // Graceful fallback to HTTP polling
+        };
+
+        ws.onclose = () => {
+          reconnectTimer = setTimeout(connect, 5000);
+        };
+      } catch {
+        // Fallback silently if WebSockets unsupported
+      }
     };
 
     connect();
+
+    return () => {
+      if (ws) ws.close();
+      if (reconnectTimer) clearTimeout(reconnectTimer);
+      clearInterval(pollTimer);
+    };
 
     return () => {
       if (ws) ws.close();
@@ -357,10 +378,7 @@ export function App() {
             pinSelectorMode={pinSelectorMode}
             onReportSubmitted={() => {
               // Immediately refetch live reports from server
-              fetch('http://localhost:4000/api/reports')
-                .then(res => res.json())
-                .then(data => setHotspots(data))
-                .catch(err => console.warn('Could not reload reports:', err));
+              refreshData();
               if (lastRouteParams) handleSearchRoutes(lastRouteParams);
             }}
           />

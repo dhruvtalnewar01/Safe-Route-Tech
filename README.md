@@ -8,6 +8,7 @@
 [![Express](https://img.shields.io/badge/Backend-Node.js_&_Express-000000.svg)](https://expressjs.com/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 [![PMRDA](https://img.shields.io/badge/Region-Pune_Metropolitan_Area-065f46.svg)](#)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fdhruvtalnewar01%2FSafe-Route-Tech)
 
 > **"The city is yours, walk without fear."**  
 > Getting home shouldn't depend on guesswork, constant detours, or quiet fear. SafeRoute Pune combines live photometric street lighting, active commercial density, and collective community quorum with discreet stealth protection—empowering women commuters to navigate with verifiable clarity while driving accountability for municipal infrastructure.
@@ -227,6 +228,21 @@ Visit:
 - **Commuter Web:** `http://localhost:3000`
 - **Authority Command:** `http://localhost:3001`
 - **API Health:** `http://localhost:4000/health`
+
+---
+
+## Deploy to Vercel (1-Click or CLI)
+
+SafeRoute Pune is production-ready for deployment on **Vercel** with a pre-configured [`vercel.json`](./vercel.json) monorepo setup:
+
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fdhruvtalnewar01%2FSafe-Route-Tech)
+
+- **Commuter Web:** Served at `/`
+- **Authority Operations Rail:** Bundled and served at `/authority`
+- **Serverless API:** Mounted via `@vercel/node` at `/api/*` and `/health`
+- **Automated Fallback:** Real-time data gracefully falls back to resilient HTTP polling if serverless WebSockets are unavailable.
+
+For step-by-step instructions, multi-project domain configuration, and environment variables, see the [Vercel Production Deployment Guide](./DEPLOY_VERCEL.md).
 
 ---
 

@@ -11,6 +11,7 @@ import {
   UserCheck
 } from 'lucide-react';
 import { Hotspot } from '@saferoute/data';
+import { getApiUrl } from '../config';
 
 interface CivicTriageModalProps {
   hotspot: Hotspot | null;
@@ -41,7 +42,7 @@ export const CivicTriageModal: React.FC<CivicTriageModalProps> = ({
     }
 
     setLoadingBrief(true);
-    fetch('http://localhost:4000/api/authority/brief', {
+    fetch(`${getApiUrl()}/api/authority/brief`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ hotspotId: hotspot.id })
@@ -59,7 +60,7 @@ export const CivicTriageModal: React.FC<CivicTriageModalProps> = ({
     setActionSuccess(null);
 
     try {
-      const res = await fetch(`http://localhost:4000/api/authority/hotspots/${hotspot.id}/action`, {
+      const res = await fetch(`${getApiUrl()}/api/authority/hotspots/${hotspot.id}/action`, {
         method: 'PATCH',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ action })

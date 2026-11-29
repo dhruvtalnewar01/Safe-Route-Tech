@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { ArrowRight, Shield, Navigation, ExternalLink, Menu, X } from 'lucide-react';
+import { getAuthorityUrl } from '../config';
 
 interface HeroLandingProps {
   onEnterMap: (initialQuery?: string) => void;
@@ -119,7 +120,7 @@ export const HeroLanding: React.FC<HeroLandingProps> = ({ onEnterMap, onOpenStea
                   Live Heatmap
                 </button>
                 <a
-                  href="http://localhost:3001"
+                  href={getAuthorityUrl()}
                   target="_blank"
                   rel="noreferrer"
                   className="inline-flex items-center gap-1.5 hover:text-[#0f172a] transition-colors"
@@ -178,7 +179,7 @@ export const HeroLanding: React.FC<HeroLandingProps> = ({ onEnterMap, onOpenStea
                   Explore Corridors
                 </button>
                 <a
-                  href="http://localhost:3001"
+                  href={getAuthorityUrl()}
                   target="_blank"
                   rel="noreferrer"
                   className="flex items-center justify-between py-2 px-3 rounded-lg hover:bg-black/5"

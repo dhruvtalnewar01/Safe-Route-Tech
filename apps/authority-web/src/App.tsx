@@ -4,6 +4,7 @@ import { CommandMap } from './components/CommandMap';
 import { OperationsRail } from './components/OperationsRail';
 import { CivicTriageModal } from './components/CivicTriageModal';
 import { Shield, Radio, AlertOctagon, CheckCircle2, ShieldAlert } from 'lucide-react';
+import { getApiUrl, getWsUrl } from './config';
 
 function playEscalationChime() {
   try {
@@ -57,17 +58,18 @@ export function App() {
 
   // Fetch initial hotspots, help points, visual audits, and felt-off clusters
   const refreshHotspots = useCallback(() => {
-    fetch('http://localhost:4000/api/reports')
+    const api = getApiUrl();
+    fetch(`${api}/api/reports`)
       .then(res => res.json())
       .then(data => setHotspots(data))
       .catch(err => console.warn('Could not load reports:', err));
 
-    fetch('http://localhost:4000/api/help-points')
+    fetch(`${api}/api/help-points`)
       .then(res => res.json())
       .then(data => setHelpPoints(data))
       .catch(err => console.warn('Could not load help points:', err));
 
-    fetch('http://localhost:4000/health')
+    fetch(`${api}/health`)
       .then(res => res.json())
       .then(data => {
         if (data.stats) setStats(data.stats);
@@ -76,12 +78,13 @@ export function App() {
   }, []);
 
   const refreshContributions = useCallback(() => {
-    fetch('http://localhost:4000/api/contributions')
+    const api = getApiUrl();
+    fetch(`${api}/api/contributions`)
       .then(res => res.json())
       .then(data => setVisualContributions(data))
       .catch(err => console.warn('Could not load visual contributions:', err));
 
-    fetch('http://localhost:4000/api/felt-off/clusters')
+    fetch(`${api}/api/felt-off/clusters`)
       .then(res => res.json())
       .then(data => setFeltOffClusters(data))
       .catch(err => console.warn('Could not load felt-off clusters:', err));
@@ -96,14 +99,19 @@ export function App() {
   useEffect(() => {
     let ws: WebSocket | null = null;
     let reconnectTimer: any = null;
+    const pollTimer = setInterval(() => {
+      refreshHotspots();
+      refreshContributions();
+    }, 20000);
 
     const connect = () => {
-      ws = new WebSocket('ws://localhost:4000');
+      try {
+        ws = new WebSocket(getWsUrl());
 
-      ws.onopen = () => {
-        setWsConnected(true);
-        console.log('[Authority-Web] Connected to SafeRoute Pune Realtime WebSocket.');
-      };
+        ws.onopen = () => {
+          setWsConnected(true);
+          console.log('[Authority-Web] Connected to SafeRoute Pune Realtime WebSocket.');
+        };
 
       ws.onmessage = (event) => {
         try {
@@ -185,18 +193,26 @@ export function App() {
         }
       };
 
+      ws.onerror = () => {
+        setWsConnected(false);
+      };
+
       ws.onclose = () => {
         setWsConnected(false);
-        reconnectTimer = setTimeout(connect, 2000);
+        reconnectTimer = setTimeout(connect, 3000);
       };
-    };
+    } catch {
+      setWsConnected(false);
+    }
+  };
 
-    connect();
+  connect();
 
-    return () => {
-      if (ws) ws.close();
-      if (reconnectTimer) clearTimeout(reconnectTimer);
-    };
+  return () => {
+    if (ws) ws.close();
+    if (reconnectTimer) clearTimeout(reconnectTimer);
+    clearInterval(pollTimer);
+  };
   }, []);
 
   return (

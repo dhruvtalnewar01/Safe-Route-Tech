@@ -10,6 +10,7 @@ import {
   Send,
   Users
 } from 'lucide-react';
+import { getApiUrl } from '../config';
 
 interface SomethingFeltOffModalProps {
   isOpen: boolean;
@@ -50,7 +51,7 @@ export const SomethingFeltOffModal: React.FC<SomethingFeltOffModalProps> = ({
   const handleLogSignal = async () => {
     setIsSubmitting(true);
     try {
-      const res = await fetch('http://localhost:4000/api/felt-off', {
+      const res = await fetch(`${getApiUrl()}/api/felt-off`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({

@@ -15,6 +15,7 @@ import {
   Navigation,
   Sparkles
 } from 'lucide-react';
+import { getApiUrl } from '../config';
 
 interface ConditionReporterDrawerProps {
   isOpen: boolean;
@@ -152,7 +153,7 @@ export const ConditionReporterDrawer: React.FC<ConditionReporterDrawerProps> = (
       : `${catObj.label} reported near ${activeLocationLabel}. Low visibility or road hazard reported by commuter.`;
 
     try {
-      const res = await fetch('http://localhost:4000/api/reports', {
+      const res = await fetch(`${getApiUrl()}/api/reports`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({

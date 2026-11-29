@@ -34,7 +34,18 @@ const PORT = process.env.PORT || 4000;
 
 // Enable CORS and JSON parsing (20MB limit for base64 street photos)
 app.use(cors({
-  origin: ['http://localhost:3000', 'http://localhost:3001', 'http://127.0.0.1:3000', 'http://127.0.0.1:3001'],
+  origin: (origin, callback) => {
+    if (!origin) return callback(null, true);
+    if (
+      origin.includes('localhost') ||
+      origin.includes('127.0.0.1') ||
+      origin.endsWith('.vercel.app') ||
+      (process.env.ALLOWED_ORIGINS && process.env.ALLOWED_ORIGINS.split(',').includes(origin))
+    ) {
+      return callback(null, true);
+    }
+    return callback(null, true);
+  },
   credentials: true
 }));
 app.use(express.json({ limit: '20mb' }));
@@ -643,11 +654,16 @@ app.post('/api/ai/converse', async (req: Request, res: Response) => {
 const httpServer = http.createServer(app);
 wsServer.init(httpServer);
 
-httpServer.listen(PORT, () => {
-  console.log(`====================================================`);
-  console.log(` SafeRoute Pune Realtime API Server running on:`);
-  console.log(` REST: http://localhost:${PORT}`);
-  console.log(` WS:   ws://localhost:${PORT}`);
-  console.log(` Environment: ${process.env.NODE_ENV || 'development'}`);
-  console.log(`====================================================`);
-});
+if (!process.env.VERCEL) {
+  httpServer.listen(PORT, () => {
+    console.log(`====================================================`);
+    console.log(` SafeRoute Pune Realtime API Server running on:`);
+    console.log(` REST: http://localhost:${PORT}`);
+    console.log(` WS:   ws://localhost:${PORT}`);
+    console.log(` Environment: ${process.env.NODE_ENV || 'development'}`);
+    console.log(`====================================================`);
+  });
+}
+
+export default app;
+export { app, httpServer };

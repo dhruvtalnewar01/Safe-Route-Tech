@@ -25,6 +25,7 @@ import {
   ShieldAlert
 } from 'lucide-react';
 import { RouteOption, PunePlace, punePlaces } from '@saferoute/data';
+import { getApiUrl } from '../config';
 
 interface ChatMessage {
   id: string;
@@ -186,7 +187,7 @@ export const RouteSearchPanel: React.FC<RouteSearchPanelProps> = ({
     setIsAiLoading(true);
 
     try {
-      const res = await fetch('http://localhost:4000/api/ai/converse', {
+      const res = await fetch(`${getApiUrl()}/api/ai/converse`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
@@ -297,7 +298,7 @@ export const RouteSearchPanel: React.FC<RouteSearchPanelProps> = ({
     }
     const timer = setTimeout(async () => {
       try {
-        const res = await fetch(`http://localhost:4000/api/places?q=${encodeURIComponent(originQuery)}`);
+        const res = await fetch(`${getApiUrl()}/api/places?q=${encodeURIComponent(originQuery)}`);
         if (res.ok) {
           const data = await res.json();
           setOriginResults(data);
@@ -318,7 +319,7 @@ export const RouteSearchPanel: React.FC<RouteSearchPanelProps> = ({
     }
     const timer = setTimeout(async () => {
       try {
-        const res = await fetch(`http://localhost:4000/api/places?q=${encodeURIComponent(destQuery)}`);
+        const res = await fetch(`${getApiUrl()}/api/places?q=${encodeURIComponent(destQuery)}`);
         if (res.ok) {
           const data = await res.json();
           setDestResults(data);
@@ -1063,7 +1064,7 @@ export const RouteSearchPanel: React.FC<RouteSearchPanelProps> = ({
                     onClick={(e) => {
                       e.stopPropagation();
                       // Log route start / passage tick to backend
-                      fetch('http://localhost:4000/api/routes/start', {
+                      fetch(`${getApiUrl()}/api/routes/start`, {
                         method: 'POST',
                         headers: { 'Content-Type': 'application/json' },
                         body: JSON.stringify({ corridorKey: route.name })

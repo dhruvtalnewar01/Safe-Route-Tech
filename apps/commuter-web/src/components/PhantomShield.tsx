@@ -8,6 +8,7 @@ import {
   Shield,
   HelpCircle
 } from 'lucide-react';
+import { getApiUrl } from '../config';
 
 interface PhantomShieldProps {
   isOpen: boolean;
@@ -75,7 +76,7 @@ export const PhantomShield: React.FC<PhantomShieldProps> = ({
     const hash = `0x${Array.from({ length: 16 }, () => Math.floor(Math.random() * 16).toString(16)).join('')}`;
 
     try {
-      await fetch('http://localhost:4000/api/checkin', {
+      await fetch(`${getApiUrl()}/api/checkin`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
@@ -166,7 +167,7 @@ export const PhantomShield: React.FC<PhantomShieldProps> = ({
 
     // Send to SafeRoute backend (syncs live to Authority Command on port 3001)
     try {
-      await fetch('http://localhost:4000/api/sos', {
+      await fetch(`${getApiUrl()}/api/sos`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({

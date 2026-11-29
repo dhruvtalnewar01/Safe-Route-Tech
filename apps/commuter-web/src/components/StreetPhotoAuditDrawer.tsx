@@ -16,6 +16,7 @@ import {
   Send
 } from 'lucide-react';
 import { VisualContribution, punePlaces } from '@saferoute/data';
+import { getApiUrl } from '../config';
 
 interface StreetPhotoAuditDrawerProps {
   isOpen: boolean;
@@ -246,7 +247,7 @@ export const StreetPhotoAuditDrawer: React.FC<StreetPhotoAuditDrawerProps> = ({
         userNote: userNote.trim() || undefined
       };
 
-      const res = await fetch('http://localhost:4000/api/contributions/image', {
+      const res = await fetch(`${getApiUrl()}/api/contributions/image`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(payload)
