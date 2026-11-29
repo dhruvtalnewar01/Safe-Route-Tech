@@ -20,17 +20,8 @@ jobs:
           node-version: 20
           cache: 'npm'
 
-      - name: Install Monorepo Dependencies
+      - name: Install Dependencies
         run: npm ci
 
-      - name: Build Core Geospatial Package (@saferoute/data)
-        run: npm run build --workspace=packages/data
-
-      - name: Build API Server & Realtime Engine (@saferoute/api-server)
-        run: npm run build --workspace=apps/api-server
-
-      - name: Build Commuter Web Application (@saferoute/commuter-web)
-        run: npm run build --workspace=apps/commuter-web
-
-      - name: Build Authority Command Web Application (@saferoute/authority-web)
-        run: npm run build --workspace=apps/authority-web
+      - name: Build Full-Stack Production Bundle (Vite)
+        run: npm run build
